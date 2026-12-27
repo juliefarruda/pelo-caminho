@@ -5,8 +5,6 @@
 .ajuda{color:var(--cinza);font-size:.875rem;margin:6px 0 14px}
 #corpo .verso{font-size:1.0625rem}
 summary{cursor:pointer;font-weight:500;margin-bottom:12px}
-.termo{text-decoration:underline dotted 2px;text-underline-offset:4px}
-.def{display:block;background:#f5f5f5;border-radius:10px;padding:8px 12px;margin:6px 0;font-size:.875rem}
 .legenda{display:flex;flex-wrap:wrap;gap:8px 18px;margin-bottom:12px;font-size:.8125rem;color:var(--cinza)}
 .legenda div{display:flex;align-items:center;gap:7px}
 .cenas{list-style:none;counter-reset:c}

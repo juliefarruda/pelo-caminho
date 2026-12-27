@@ -1,14 +1,6 @@
 // Camada didática: Evangelho na íntegra, cena a cena e "A fundo". Os dados dos episódios vêm de dados.js.
-const TERMOS={
-"discípulos":"Quem segue um mestre para aprender com ele.",
-"metretas":"Medida antiga de líquidos. Cada uma tinha perto de 40 litros.",
-"purificação":"O costume judaico de lavar as mãos e os utensílios antes de comer.",
-"mestre do banquete":"Quem cuidava da comida e da bebida na festa.",
-"fariseu":"Membro de um grupo religioso judaico muito atento à lei.",
-"parábola":"História simples que ensina algo maior."};
-const explica=t=>Object.keys(TERMOS).reduce((s,k)=>s.replace(k,`<button type="button" class="termo" data-t="${k}" aria-expanded="false">${k}</button>`),t);
 const ETIQUETA={ok:"No texto",dif:"Diferente",cri:"Criado pela série"};
-const versos=(lista,de=1)=>lista.map((v,i)=>`<p class="verso"><sup>${i+de}</sup>${explica(v)}</p>`).join("");
+const versos=(lista,de=1)=>lista.map((v,i)=>`<p class="verso"><sup>${i+de}</sup>${v}</p>`).join("");
 const parte=(titulo,ajuda,miolo)=>`<section><h3>${titulo}</h3>${ajuda?`<p class="ajuda">${ajuda}</p>`:""}${miolo}</section>`;
 const linha1=(t,d)=>`<div class="lin"><div><b>${t}</b><span class="sub">${d}</span></div></div>`;
 
@@ -51,7 +43,7 @@ Object.entries(CENAS).forEach(([k,c])=>{
 CENAS.sabado.versos=[["8","O quarto mandamento pede que o sábado seja lembrado e guardado como um dia santo."]];
 
 const COMUM={serie:ABAS.serie};
-const versiculos=l=>l.map(v=>`<p class="verso"><sup>${v[0]}</sup>${explica(v[1])}</p>`).join("");
+const versiculos=l=>l.map(v=>`<p class="verso"><sup>${v[0]}</sup>${v[1]}</p>`).join("");
 const chave=c=>Object.keys(CENAS).find(k=>CENAS[k]===c);
 const TEMP1=[...SERIE];
 const episodio=c=>EPISODIOS[chave(c)]||EPISODIOS[TEMP1.indexOf(chave(c))+1];
@@ -62,7 +54,7 @@ ABAS.evangelho=c=>{const k=chave(c),ref=doEvangelho[k],e=eco[k];return ""+
   (e?parte("Para ligar os pontos",e[0],`<p>${e[1]}</p>`):"")+
   (k==="cana"?parte("Para entender","",linha1("Onde fica Caná","Um povoado da Galileia, a mesma região de Nazaré.")+linha1("Só João conta","Mateus, Marcos e Lucas não narram este casamento.")+linha1("Por que havia talhas de pedra","Guardavam a água do costume judaico de purificação.")+linha1("Por que o vinho importava","Faltar vinho na festa era uma vergonha para a família do noivo.")):"")};
 ABAS.serie=c=>{const e=episodio(c);if(!e)return COMUM.serie(c);return ""+
-  parte("Cena a cena",`${c.ep}. São ${e.cenas.length} cenas, na ordem em que aparecem.`,`<dl class="legenda">${Object.entries(ETIQUETA).filter(([t])=>e.cenas.some(s=>s[2]===t)).map(([t,n])=>`<div><dt class="pill ${t}">${n}</dt><dd>${{ok:"está no Evangelho",dif:"a série mudou algo",cri:"a Bíblia não conta"}[t]}</dd></div>`).join("")}</dl><ol class="cenas">${e.cenas.map(s=>`<li><b>${s[0]}</b><p>${explica(s[1])}</p><span class="pill ${s[2]}">${ETIQUETA[s[2]]}</span>${s[3]?` <span class="sub">${s[3]}</span>`:""}</li>`).join("")}</ol>`)+
+  parte("Cena a cena",`${c.ep}. São ${e.cenas.length} cenas, na ordem em que aparecem.`,`<dl class="legenda">${Object.entries(ETIQUETA).filter(([t])=>e.cenas.some(s=>s[2]===t)).map(([t,n])=>`<div><dt class="pill ${t}">${n}</dt><dd>${{ok:"está no Evangelho",dif:"a série mudou algo",cri:"a Bíblia não conta"}[t]}</dd></div>`).join("")}</dl><ol class="cenas">${e.cenas.map(s=>`<li><b>${s[0]}</b><p>${s[1]}</p><span class="pill ${s[2]}">${ETIQUETA[s[2]]}</span>${s[3]?` <span class="sub">${s[3]}</span>`:""}</li>`).join("")}</ol>`)+
   (c.pessoas?parte("Quem está na cena","Personagem e quem interpreta.",`<div class="pills">${c.pessoas.map(p=>`<span class="pill">${p}</span>`).join("")}</div>`):"")+
   (c.curio?parte("Curiosidade","",`<p>${c.curio}</p>`):"")};
 ABAS.espirita=c=>parte("O que Kardec escreveu","Allan Kardec organizou a doutrina espírita.",`<blockquote class="cit">“${c.kardec[0]}”</blockquote><p class="sub">${c.kardec[1]}</p><p class="explicado">${c.kardec[2]}</p>`);
@@ -77,11 +69,7 @@ abasDe=c=>abasTodas(c).filter(a=>a==="alem"?!!episodio(c):true);
 
 corpo.addEventListener("click",e=>{
   const a=e.target.closest("[data-a]");
-  if(a){const barra=$(".abas"),topo=$("#miolo").offsetTop-barra.offsetHeight-18;if(painel.scrollTop>topo)painel.scrollTop=topo;return}
-  const t=e.target.closest(".termo");if(!t)return;
-  const aberta=t.nextElementSibling?.matches(".def");
-  if(aberta)t.nextElementSibling.remove();else t.insertAdjacentHTML("afterend",`<span class="def" role="note">${TERMOS[t.dataset.t]}</span>`);
-  t.setAttribute("aria-expanded",!aberta);
+  if(a){const barra=$(".abas"),topo=$("#miolo").offsetTop-barra.offsetHeight-18;if(painel.scrollTop>topo)painel.scrollTop=topo}
 });
 
 
