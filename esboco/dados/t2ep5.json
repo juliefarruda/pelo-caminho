@@ -1,15 +1,17 @@
 {
 "cenas":[
-["Maria foge de um soldado romano","Maria recita um salmo enquanto colhe frutas, vê um cavaleiro romano e corre. Ela se assusta e some do grupo.","cri"],
+["Maria foge de um soldado romano","Maria recita uma bênção e um salmo enquanto colhe frutas, vê um cavaleiro romano, larga a cesta e corre, abalada.","cri"],
 ["Shmuel e Yanni pressionam Jesse","Em Jerusalém, Shmuel e Yanni questionam Jesse sobre o homem que o curou. Atticus descobre que o irmão de Jesse acredita que Jesus é o Messias.","cri"],
 ["Simão, o zelote, encontra Caleb","Simão, o zelote, procura Jesus e encontra Caleb, um homem possuído que pede para ser morto. Simão se recusa.","dif","Marcos 5,1-20"],
 ["João e Jesus conversam","Às margens do Jordão, Jesus e o primo João conversam. João diz que vai enfrentar Herodes por causa do casamento dele, e Jesus diz que prepara um grande sermão.","dif","Marcos 6,17-18"],
+["Maria ensina e desabafa","Maria tenta ensinar Ramá, irrita-se por esquecer uma regra e conta que o cavaleiro romano a deixou apavorada.","cri"],
 ["Caleb chama Maria de Lilith","O demônio dentro de Caleb chama Maria de “Lilith”. Maria se mantém firme, e Jesus expulsa o demônio.","dif","Marcos 5,1-20"],
+["Inquérito encerrado","Shmuel tenta atualizar a denúncia e descobre que um membro importante do Sinédrio, Nicodemos, encerrou a investigação.","cri"],
 ["Jesus e Simão no rio","Jesus joga no rio a adaga de Simão e diz que o quer ao seu lado.","cri"],
-["Sinédrio encerra o inquérito","Shmuel fica sabendo que Nicodemos encerrou a investigação. Yanni propõe colocar as escolas de Shammai e Hillel uma contra a outra.","cri"],
-["Jesus se despede de João","Jesus pede que João ouça bem a voz de Deus antes de ir a Jerusalém.","cri"],
-["Maria na taverna de Jericó","Abalada, Maria vai a uma taverna em Jericó. Lá, Jetro a recebe como “Lilly”, e ela oferece pagar a conta.","cri"],
-["Acampamento procura Maria","Ramá percebe que Maria sumiu. Jesus manda Simão e Mateus procurá-la e lembra Mateus do salmo.","cri"]
+["Maria na taverna de Jericó","Abalada, Maria vai a uma taverna em Jericó. Jetro a recebe como “Lilly”, e ela diz que desta vez tem dinheiro para pagar.","cri"],
+["Jesus se despede de João","Jesus se despede do primo e pede que, ao enfrentar Herodes, João continue ouvindo a voz de Deus.","cri"],
+["Plano de Yanni","Yanni propõe usar a rivalidade entre as escolas de Shammai e Hillel para levar o caso adiante.","cri"],
+["Acampamento procura Maria","Simão apresenta o novo discípulo ao grupo, e Ramá percebe que Maria sumiu. Jesus manda Simão e Mateus procurá-la e lembra Mateus do salmo.","cri"]
 ],
 "temas":[
 ["serie","Simão, o zelote, e Caleb","<p>Na série, Simão, o zelote, procura Jesus e encontra Caleb, um homem possuído. Os zelotes eram um grupo judeu que lutava contra Roma, e a série mostra Simão armado. Os Evangelhos não contam essa cena com Caleb: a história é criação da série. Segundo Peter Chattaway, a cena lembra o homem geraseno de Marcos 5, mas com mudanças.</p>",["chattaway_ep5","wiki_lista"]],

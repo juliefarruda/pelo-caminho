@@ -1,0 +1,89 @@
+{
+"cenas": [
+[
+"O presente de Joana",
+"Joana envia tecidos, joias e prata para sustentar o grupo.",
+"cri"
+],
+[
+"Debates no conselho",
+"Em Jerusalém, fariseus e saduceus discutem a ressurreição, e Yussif chega com o dinheiro do pai e o apoio de Anás.",
+"cri"
+],
+[
+"A segunda milha",
+"Soldados obrigam os discípulos a carregar armaduras. Jesus leva o peso por uma milha a mais.",
+"dif",
+"Mateus 5,41"
+],
+[
+"Em Betânia",
+"Lázaro e as irmãs recebem o grupo, e Jesus conta a parábola dos trabalhadores da vinha.",
+"dif",
+"Mateus 20,1-16"
+],
+[
+"Marta e Maria",
+"Marta reclama que a irmã só escuta, e Jesus diz que ela escolheu a boa parte.",
+"ok",
+"Lucas 10,38-42"
+],
+[
+"Mãe e filho",
+"A mãe de Jesus lava os cabelos dele e o aconselha a falar claramente com os seguidores.",
+"cri"
+],
+[
+"Judas pede conselho",
+"Judas procura o antigo patrão, que o aconselha a tirar uma parte para si, investir e empurrar Jesus a agir como rei.",
+"cri"
+],
+[
+"A bolsa",
+"Judas tira em segredo dinheiro do grupo.",
+"cri"
+],
+[
+"A pressão contra Jesus",
+"Yussif conhece um homem cujo comitê quer a morte de Jesus para chamar atenção à própria causa.",
+"cri"
+]
+],
+"temas": [
+[
+"texto",
+"Ir a segunda milha",
+"<p>Em Mateus 5,41, Jesus diz: se alguém te obrigar a caminhar uma milha, vai com ele duas. A série transforma a frase numa cena vivida na estrada.</p>",
+[
+"bib_mt5",
+"tr"
+]
+],
+[
+"texto",
+"Marta e Maria",
+"<p>Em Lucas 10,38-42, Marta se ocupa com os afazeres e Maria senta para ouvir. Jesus diz que Marta se preocupa com muitas coisas e que Maria escolheu a boa parte.</p>",
+[
+"bib_lc10",
+"tr"
+]
+]
+],
+"fontes": {
+"bib_mt5": [
+"Bíblia Online, Mateus 5 (Almeida Corrigida Fiel)",
+"Bíblia · português",
+"https://www.bibliaonline.com.br/acf/mt/5"
+],
+"bib_lc10": [
+"Bíblia Online, Lucas 10 (Almeida Corrigida Fiel)",
+"Bíblia · português",
+"https://www.bibliaonline.com.br/acf/lc/10"
+],
+"tr": [
+"Transcrição do episódio 5 da 4ª temporada (Scraps from the Loft)",
+"transcrição · inglês",
+"https://scrapsfromtheloft.com/tv-series/the-chosen-s04e05-sitting-serving-scheming-transcript/"
+]
+}
+}

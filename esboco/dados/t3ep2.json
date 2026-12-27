@@ -1,0 +1,71 @@
+{
+"cenas": [
+[
+"A cidade de tendas",
+"Peregrinos acampam perto de Cafarnaum esperando Jesus, e os romanos se incomodam.",
+"cri"
+],
+[
+"Mateus faz as pazes com os pais",
+"Na casa dos pais, eles pedem perdão uns aos outros. O pai diz que o perdoa, e Mateus é convidado a ficar.",
+"cri"
+],
+[
+"Quintus quer cobrar imposto",
+"A conselho de Atticus, o governante pensa em mudar o limite da cidade para taxar os peregrinos.",
+"cri"
+],
+[
+"Tomé quer casar",
+"Na casa de Zebedeu, Tomé conta que pretende pedir a mão de Ramá.",
+"cri"
+],
+[
+"Os doze apóstolos",
+"Jesus nomeia os doze, e Mateus explica que apóstolo quer dizer enviado.",
+"ok",
+"Mateus 10,1-4"
+],
+[
+"Enviados de dois em dois",
+"Eles recebem autoridade para curar e devem ir sem pão, sacola nem dinheiro.",
+"ok",
+"Marcos 6,7-13"
+],
+[
+"Tiago Menor e a cura",
+"Tiago pergunta por que não foi curado. Jesus diz que ele mostrará força mesmo assim, e que um dia será curado.",
+"cri"
+]
+],
+"temas": [
+[
+"serie",
+"Por que Tiago não é curado",
+"<p>A série enfrenta uma pergunta delicada: como alguém pode curar os outros e continuar doente? A resposta de Jesus aponta para a paciência e para o exemplo que essa vida pode dar.</p>",
+[
+"transc"
+]
+],
+[
+"texto",
+"A missão dos doze",
+"<p>Mateus 10 e Marcos 6 contam que Jesus deu aos doze poder para curar e expulsar espíritos maus e pediu que não levassem provisões. A conversa com Tiago Menor é criação da série.</p>",
+[
+"bib_mt10"
+]
+]
+],
+"fontes": {
+"transc": [
+"Transcrição do episódio (Scraps from the Loft)",
+"transcrição · inglês",
+"https://scrapsfromtheloft.com/tv-series/the-chosen-s03e02-two-by-two-transcript/"
+],
+"bib_mt10": [
+"Bíblia Online, Mateus 10 (Almeida Corrigida Fiel)",
+"Bíblia · português",
+"https://www.bibliaonline.com.br/acf/mt/10"
+]
+}
+}

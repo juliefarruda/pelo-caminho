@@ -1,0 +1,113 @@
+{
+"cenas": [
+[
+"O cordeiro de Davi",
+"Muito tempo antes, o rei Davi volta a Jerusalém e unge os pés de um cordeiro para a Páscoa.",
+"cri"
+],
+[
+"Testemunhas e romanos",
+"Verônica e Jessé defendem as suas curas diante de fariseus, e Pilatos ouve falar do \"fantasma de Betânia\".",
+"cri"
+],
+[
+"O perfume de Maria",
+"Maria de Betânia paga o salário de um ano por um frasco de nardo puro.",
+"cri"
+],
+[
+"A decisão do conselho",
+"Caifás conclui que um homem deve morrer pelo povo e quer que Roma o execute.",
+"dif",
+"João 11,47-53"
+],
+[
+"Ovelhas e cabritos",
+"A Shmuel, que espera um reino como o de Davi, Jesus fala dos famintos, presos e doentes.",
+"dif",
+"Mateus 25,31-46"
+],
+[
+"O mandamento novo",
+"Ainda na casa de Lázaro, Jesus pede que se amem como ele os amou.",
+"dif",
+"João 13,34-35"
+],
+[
+"A unção",
+"No jantar, Maria derrama o perfume nos pés de Jesus, e Judas reclama do gasto. Jesus diz que ela o preparou para o sepultamento.",
+"dif",
+"João 12,1-8"
+],
+[
+"Shmuel e Judas",
+"Shmuel sai indignado, e Judas vai conversar com ele do lado de fora.",
+"cri"
+],
+[
+"Um plano contra Lázaro",
+"Num jantar oficial com Herodes e Pilatos, surge a ideia de matar Lázaro.",
+"dif",
+"João 12,9-11"
+],
+[
+"O jumentinho",
+"Jesus manda buscar um jumentinho em que ninguém montou.",
+"dif",
+"Marcos 11,1-7"
+],
+[
+"Mãe e filho",
+"A mãe de Jesus sofre ao ouvir falar em sepultamento e entrega a ele uma lembrança de José.",
+"cri"
+],
+[
+"A entrada em Jerusalém",
+"A multidão grita \"Hosana\", e Joana deixa o marido para seguir Jesus.",
+"dif",
+"João 12,12-15"
+],
+[
+"Vocês vêm comigo?",
+"Jesus convida os seus a ir com ele e promete amá-los até o fim. A série junta frases de João 6,68 e 13,1.",
+"cri"
+]
+],
+"temas": [
+[
+"texto",
+"A unção em Betânia",
+"<p>Em João 12,1-8, seis dias antes da Páscoa, Maria unge os pés de Jesus com nardo e os enxuga com os cabelos. Judas diz que o dinheiro poderia ir para os pobres, e Jesus a defende.</p>",
+[
+"bib_jo12",
+"tr"
+]
+],
+[
+"texto",
+"O que se faz aos pequeninos",
+"<p>Em Mateus 25,31-46, o que se faz a quem tem fome, sede, está doente ou preso é feito ao próprio Jesus.</p>",
+[
+"bib_mt25",
+"tr"
+]
+]
+],
+"fontes": {
+"bib_jo12": [
+"Bíblia Online, João 12 (Almeida Corrigida Fiel)",
+"Bíblia · português",
+"https://www.bibliaonline.com.br/acf/jo/12"
+],
+"bib_mt25": [
+"Bíblia Online, Mateus 25 (Almeida Corrigida Fiel)",
+"Bíblia · português",
+"https://www.bibliaonline.com.br/acf/mt/25"
+],
+"tr": [
+"Transcrição do episódio 8 da 4ª temporada (Scraps from the Loft)",
+"transcrição · inglês",
+"https://scrapsfromtheloft.com/tv-series/the-chosen-s04e08-humble-transcript/"
+]
+}
+}

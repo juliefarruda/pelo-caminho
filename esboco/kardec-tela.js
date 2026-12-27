@@ -27,30 +27,30 @@ function trechoK(ref){
 const K_EXPLICA={nicodemos:{
   pergunta:["Como pode nascer um homem já velho?","Nicodemos, um fariseu (grupo religioso que estudava a Lei), procura Jesus à noite e faz essa pergunta."],
   ideias:[
-    ["Nascer de novo é reencarnar","Para Kardec, o Espírito volta à vida em outro corpo. Os judeus chamavam essa ideia, de um jeito vago, de ressurreição.","4.4"],
-    ["A água representa o corpo","Os antigos viam a água como origem da matéria. Por isso Kardec não lê “nascer da água” como o batismo, e sim como nascer com corpo e alma.","4.8"],
-    ["O corpo vem dos pais, o Espírito não","“O que é nascido da carne é carne”: os pais geram o corpo, mas o Espírito não procede deles.","4.8"]],
+    ["Nascer de novo é reencarnar","Para Kardec, Jesus confirma a ideia de que se volta a viver na Terra e a põe como condição para ver o reino de Deus.","4.6","k"],
+    ["A água representa o corpo","Os antigos viam a água como origem da matéria. Por isso Kardec não toma a água ao pé da letra: “nascer da água e do Espírito” é renascer com corpo e alma.","4.8","k"],
+    ["O corpo vem dos pais, o Espírito não","“O que é nascido da carne é carne”: os pais geram o corpo, mas o Espírito não procede deles.","4.8","k"]],
   ler:[["A conversa inteira, como está no livro","4.5"],["Por que Kardec diz que Jesus confirma a ideia","4.6"],["O que é nascer da água e do Espírito","4.7"]]}};
 
 // [título, explicação, "capítulo.item" ou "g:Nome"]; as frases são nossas, conferidas com o trecho.
 Object.assign(K_EXPLICA,{
-  madalena:{ideias:[["O que Kardec chama de obsessão","A ação insistente de um Espírito mau sobre alguém, da simples influência até a perturbação completa. A prece é o maior auxílio.","28.81"]]},
+  madalena:{ideias:[["O que Kardec chama de obsessão","A ação insistente de um Espírito mau sobre alguém, da simples influência até a perturbação completa. A prece é o maior auxílio.","28.81","nossa"]]},
   criancas:{ideias:[
-    ["A criança é o símbolo da pureza","Pureza de coração anda junto com simplicidade e humildade, sem egoísmo nem orgulho.","8.3"],
-    ["Mas o Espírito da criança já viveu","A infância é um tempo em que ele fica mais aberto à educação. Por isso os pais têm tanta importância.","8.4"],
-    ["O chamado vale também para os adultos","Uma mensagem assinada por João Evangelista diz que Jesus chama também os fracos e os que perderam a esperança.","8.18"]],ler:[["A passagem das crianças, como está no livro","8.2"]]},
-  pesca:{ideias:[["Quem pede recebe, quem procura acha","O livro traz a promessa de que o Pai dá coisas boas a quem pede. A ligação com a pesca é nossa.","25.1"]]},
+    ["A criança é o símbolo da pureza","Pureza de coração anda junto com simplicidade e humildade, sem egoísmo nem orgulho.","8.3","k"],
+    ["Mas o Espírito da criança já viveu","A infância é um tempo em que ele fica mais aberto à educação. Por isso os pais têm tanta importância.","8.4","k"],
+    ["O chamado vale também para os adultos","Uma mensagem assinada por João Evangelista diz que Jesus chama também os fracos e os que perderam a esperança.","8.18","nossa"]],ler:[["A passagem das crianças, como está no livro","8.2"]]},
+  pesca:{ideias:[["Quem pede recebe, quem procura acha","O livro traz a promessa de que o Pai dá coisas boas a quem pede. A ligação com a pesca é nossa.","25.1","nossa"]]},
   paralitico:{ideias:[
-    ["O dom de curar veio de graça","Jesus manda curar os doentes. Para Kardec, essa capacidade foi dada por Deus aos discípulos.","26.1"],
-    ["Por isso não se cobra","Não se deve fazer dela comércio nem meio de vida.","26.2"]]},
+    ["O dom de curar veio de graça","Jesus manda curar os doentes. Para Kardec, essa capacidade foi dada por Deus aos discípulos.","26.1","nossa"],
+    ["Por isso não se cobra","Não se deve fazer dela comércio nem meio de vida.","26.2","nossa"]]},
   samaritana:{ideias:[
-    ["Quem eram os samaritanos","Um povo desprezado pelos judeus por divergência religiosa, embora as crenças tivessem a mesma origem.","g:Samaritanos"],
-    ["Jesus pensava na humanidade toda","Ele pediu aos apóstolos que começassem pelos judeus, que já esperavam o Messias. Os outros povos viriam a seu tempo.","24.9"]],ler:[["A ordem de não entrar nas cidades samaritanas","24.8"]]},
+    ["Quem eram os samaritanos","Um povo desprezado pelos judeus por divergência religiosa, embora as crenças tivessem a mesma origem.","g:Samaritanos","nossa"],
+    ["Jesus pensava na humanidade toda","Ele pediu aos apóstolos que começassem pelos judeus, que já esperavam o Messias. Os outros povos viriam a seu tempo.","24.9","nossa"]],ler:[["A ordem de não entrar nas cidades samaritanas","24.8"]]},
   nascimento:{ideias:[["Jesus veio completar a lei","Ele não veio destruir a lei de Deus, e sim desenvolvê-la. E ela vale para todos, não para um só povo.","1.3"]]},
   batismo:{ideias:[["João Batista e o profeta Elias","Jesus diz que Elias já veio, e os discípulos entendem que falava de João. Kardec lê isso como reencarnação.","4.3"]],ler:[["O que se dizia sobre quem era Jesus","4.2"]]},
   mateus:{ideias:[
-    ["Quem eram os publicanos","Cobradores de impostos. Muitos enriqueciam com abusos, e por isso eram malvistos.","g:Publicanos"],
-    ["Quem precisa de médico é o doente","Jesus se aproxima de quem mais precisa de consolo, e não dos orgulhosos que acham que já sabem tudo.","24.12"]],ler:[["A refeição na casa de Mateus","24.11"]]},
+    ["Quem eram os publicanos","Cobradores de impostos. Alguns enriqueciam com abusos, e por isso eram malvistos.","g:Publicanos","nossa"],
+    ["Quem precisa de médico é o doente","Jesus se aproxima de quem mais precisa de consolo, e não dos orgulhosos que acham que já sabem tudo.","24.12","nossa"]],ler:[["A refeição na casa de Mateus","24.11"]]},
   sermao:{ideias:[
     ["A promessa olha para a vida futura","Sem ela, dizer que os aflitos serão consolados não faria sentido.","5.3"],
     ["O sofrimento tem uma causa justa","Como Deus é justo, o que parece desigual tem um motivo, que o Espiritismo procura explicar.","5.3"]],ler:[["As bem-aventuranças em Mateus","5.1"],["As bem-aventuranças em Lucas","5.2"]]},

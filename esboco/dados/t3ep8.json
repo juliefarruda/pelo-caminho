@@ -1,0 +1,79 @@
+{
+"cenas": [
+[
+"O salmo de Asafe",
+"Na época do rei Davi, um salmo de lamento é apresentado.",
+"cri"
+],
+[
+"Povos em conflito",
+"Jesus se senta com gregos, judeus e outros povos que estão irritados.",
+"cri"
+],
+[
+"O semeador",
+"Ele responde à multidão com a parábola das sementes e dos terrenos.",
+"dif",
+"Marcos 4,3-9"
+],
+[
+"Pães e peixes",
+"No segundo dia de ensino, cinco pães e dois peixes oferecidos por Telêmaco alimentam a multidão, e sobram doze cestos.",
+"dif",
+"Marcos 6,35-44"
+],
+[
+"Éden e a mágoa",
+"Yussif lê para Éden o salmo, que começa em queixa e termina em confiança.",
+"cri"
+],
+[
+"Tempestade e Simão",
+"No mar, Simão desabafa a mágoa, pede para ir até Jesus, anda sobre a água, afunda e é segurado.",
+"dif",
+"Mateus 14,24-33"
+]
+],
+"temas": [
+[
+"serie",
+"“Não me solte”",
+"<p>Na tempestade, Simão finalmente desabafa a dor pela perda do bebê. A cena transforma o milagre numa conversa sobre confiança.</p>",
+[
+"transc"
+]
+],
+[
+"texto",
+"A multidão estrangeira",
+"<p>Marcos 6 conta a multiplicação de cinco pães e dois peixes, com doze cestos de sobra. Marcos 8 conta outra, com sete pães, que costuma ser situada em região estrangeira. A série usa os números da primeira no cenário da segunda. Depois vem a caminhada sobre o mar, como em Mateus 14.</p>",
+[
+"bib_mc6",
+"bib_mc8",
+"bib_mt14"
+]
+]
+],
+"fontes": {
+"transc": [
+"Transcrição do episódio (Scraps from the Loft)",
+"transcrição · inglês",
+"https://scrapsfromtheloft.com/tv-series/the-chosen-s03e08-sustenance-transcript/"
+],
+"bib_mc8": [
+"Bíblia Online, Marcos 8 (Almeida Corrigida Fiel)",
+"Bíblia · português",
+"https://www.bibliaonline.com.br/acf/mc/8"
+],
+"bib_mt14": [
+"Bíblia Online, Mateus 14 (Almeida Corrigida Fiel)",
+"Bíblia · português",
+"https://www.bibliaonline.com.br/acf/mt/14"
+],
+"bib_mc6": [
+"Bíblia Online, Marcos 6 (Almeida Corrigida Fiel)",
+"Bíblia · português",
+"https://www.bibliaonline.com.br/acf/mc/6"
+]
+}
+}

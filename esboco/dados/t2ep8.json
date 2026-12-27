@@ -1,18 +1,19 @@
 {
 "cenas":[
-["Compra do terreno rochoso","Um empresário e seu aprendiz fingem hesitar sobre o preço de um terreno árido, que pode ter sal. Eles fecham a compra por 49 talentos com o proprietário Husham.","cri"],
+["Compra do terreno rochoso","Um empresário e seu aprendiz, sabendo que um terreno árido tem sal, fingem hesitar no preço. Compram a terra de Husham por 49 talentos.","cri"],
 ["Dúvida do aprendiz","Numa taverna, o aprendiz admite que enganar o dono foi errado e diz que quer uma vida que faça diferença. O empresário lhe paga adiantado e manda que ele descanse por algumas semanas.","cri"],
-["Tarefas da manhã no acampamento","Os homens brigam por lenha, exercício e pelas ausências frequentes de Jesus. Simão anuncia que aquela é a última noite no acampamento.","cri"],
-["Decorando o salmo","Na tenda das mulheres, Maria Madalena, ainda abalada, decora o resto do salmo de Davi, enquanto Ramá estuda com ela. Tâmar diz que quer aprender a ler.","cri"],
+["Tarefas da manhã no acampamento","Os homens discutem por causa de lenha, exercícios e das ausências de Jesus. Eles lembram que aquela é a última noite naquele acampamento.","cri"],
+["Decorando o salmo","Na tenda das mulheres, Maria Madalena, ainda abalada, recita o resto do salmo de Davi que vem decorando, e Ramá estuda. Tâmar diz que, se for preciso, aprende a ler.","cri"],
 ["Damascos para as mulheres","Do lado de fora das tendas, Tomé traz damascos e conta que Maria escreve avisos e que Ramá está absorta nos estudos.","cri"],
-["Procurando um lugar","Little James, Tadeu e Natanael procuram colinas perto de Corazim e do rio Nahal Kur, com vista para o mar da Galileia e perto das cidades. Acham um pasto promissor.","cri"],
-["Convencendo o dono do terreno","O dono do pasto, que não gosta de pregadores nem de multidões, recusa no começo. O empresário e o aprendiz o convencem de que os peregrinos vão aumentar as vendas, e ele aluga a terra.","cri"],
+["Procurando um lugar","Tiago Menor, Tadeu e Natanael procuram um lugar para o sermão, com vista para o mar da Galileia e perto das cidades. Chegam a um pasto promissor, cujo dono não os quer ali.","cri"],
 ["Shammai contra Jesus","Shmuel e Yanni apresentam a Shammai a lista de acusações contra Jesus. Shammai promete denunciá-lo no próximo sermão de sábado.","cri"],
 ["Revisando o sermão","Jesus e Mateus revisam as partes do sermão. Jesus defende as frases duras como um chamado a mudar de vida, e os dois concordam em não começar pelo sal.","cri"],
+["Convencendo o dono do terreno","O dono do pasto não gosta de pregadores nem de multidões. O empresário e o aprendiz o convencem de que os peregrinos vão aumentar as vendas, e ele libera o uso da terra.","cri"],
+["Os discípulos se preocupam","Na véspera, com Jesus ainda ausente, alguns temem que nada aconteça. Simão diz que é melhor descansar.","cri"],
 ["As bem-aventuranças","À noite, Jesus acorda Mateus com a abertura que encontrou: uma sequência de bênçãos que, segundo ele, mostra onde as pessoas devem procurá-lo.","dif","Mateus 5,3-12"],
 ["Multidão no planalto","Milhares de pessoas chegam à encosta, entre elas amigos e familiares de Cafarnaum. Simão se preocupa com o controle da multidão e se está tudo pronto.","cri"],
 ["Debate sobre a faixa","Na área de preparação, as mulheres discutem a cor da faixa de Jesus. Maria, mãe de Jesus, diz a ele que tem orgulho dele.","cri"],
-["Judas se junta a Simão","Na multidão, Judas, o aprendiz que ajudou a fechar a compra da terra, se apresenta a Simão, que o recebe no encontro.","cri"],
+["Judas se junta a Simão","Judas, o aprendiz que ajudou a conseguir o pasto, se apresenta a Simão, que o recebe no grupo para ouvir o sermão.","cri"],
 ["Começa o Sermão","No planalto de Corazim, Jesus caminha até a multidão para começar o Sermão do Monte.","dif","Mateus 5,1-2"]
 ],
 "temas":[

@@ -1,0 +1,72 @@
+{
+"cenas": [
+[
+"A volta a Nazaré",
+"Jesus vai sozinho passar o Ano Novo judaico com a mãe.",
+"cri"
+],
+[
+"Jantar com Maria",
+"Ele conta sobre os discípulos e pede uma caixa que guarda em casa.",
+"cri"
+],
+[
+"Os amigos de infância",
+"Lázaro, Marta e Maria querem saber se os milagres são verdade. Há um jogo de bola, e Jesus perde.",
+"cri"
+],
+[
+"A leitura na sinagoga",
+"Jesus lê Isaías sobre boas notícias aos pobres e diz que aquilo se cumpre hoje.",
+"ok",
+"Lucas 4,16-21"
+],
+[
+"A viúva e o sírio",
+"Ele lembra que Elias e Eliseu ajudaram estrangeiros, e os vizinhos se revoltam.",
+"ok",
+"Lucas 4,24-28"
+],
+[
+"A sentença",
+"O rabino Benjamim o chama de falso profeta e anuncia a pena de morte pela Lei de Moisés. Jesus responde que não será naquele dia.",
+"dif",
+"Lucas 4,28-30"
+],
+[
+"Lembrança de José",
+"Jesus recorda José ensinando a pregar um prego e entregando um freio de mula, passado na família desde a saída do Egito.",
+"cri"
+]
+],
+"temas": [
+[
+"serie",
+"O freio da mula",
+"<p>O objeto que José entrega é invenção da série. Jesus deixa no ar que ele ainda vai ter uso.</p>",
+[
+"transc"
+]
+],
+[
+"texto",
+"Lucas 4: rejeitado em casa",
+"<p>Lucas 4,16-30 conta a leitura na sinagoga e a expulsão. No Evangelho, o povo leva Jesus até a beira de um monte para jogá-lo, e ele passa pelo meio deles. A série mostra o confronto de outro jeito.</p>",
+[
+"bib_lc4"
+]
+]
+],
+"fontes": {
+"transc": [
+"Transcrição do episódio (Scraps from the Loft)",
+"transcrição · inglês",
+"https://scrapsfromtheloft.com/tv-series/the-chosen-s03e03-physician-heal-yourself-transcript/"
+],
+"bib_lc4": [
+"Bíblia Online, Lucas 4 (Almeida Corrigida Fiel)",
+"Bíblia · português",
+"https://www.bibliaonline.com.br/acf/lc/4"
+]
+}
+}

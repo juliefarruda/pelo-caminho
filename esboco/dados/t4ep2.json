@@ -1,0 +1,93 @@
+{
+"cenas": [
+[
+"Luto pelo Batista",
+"Jesus e os discípulos guardam os dias de luto por João caminhando pela estrada, que era a casa dele.",
+"cri"
+],
+[
+"Pressão em Cafarnaum",
+"O romano Quintus quer arrecadar mais e cobra Gaio sobre Jesus e o acampamento. Gaio resiste.",
+"cri"
+],
+[
+"O pedido de Tomé e Ramá",
+"Eles pedem que Jesus faça o papel do pai de Ramá no noivado.",
+"cri"
+],
+[
+"Não a paz, mas a espada",
+"Jesus avisa que a sua mensagem vai dividir até famílias.",
+"dif",
+"Mateus 10,34-37"
+],
+[
+"O conselho em Jerusalém",
+"Os líderes religiosos decidem vigiar Jesus e tentar pegá-lo em suas próprias palavras.",
+"cri"
+],
+[
+"Quem vocês dizem que eu sou?",
+"Diante de templos pagãos, Simão responde que Jesus é o Cristo e recebe o nome de Pedro.",
+"dif",
+"Mateus 16,13-19"
+],
+[
+"A mágoa de Mateus",
+"Mateus conta a Jesus que se sente ferido por Pedro. Jesus lhe mostra que falta um pedido de desculpas.",
+"cri"
+],
+[
+"O pedido de desculpas",
+"Mateus reconhece o mal que fez e pede perdão. Pedro ainda não responde.",
+"cri"
+],
+[
+"Setenta vezes sete",
+"À noite, Pedro pergunta sobre o perdão, e Jesus diz que não há um limite pequeno.",
+"dif",
+"Mateus 18,21-22"
+],
+[
+"A expulsão dos peregrinos",
+"Quintus manda tirar os peregrinos, e Gaio avisa Mateus.",
+"cri"
+],
+[
+"Eu perdoo você",
+"Pedro finalmente perdoa Mateus.",
+"cri"
+]
+],
+"temas": [
+[
+"texto",
+"A confissão em Mateus 16",
+"<p>Em Mateus 16,13-19, Jesus pergunta quem os discípulos dizem que ele é. Simão responde: o Cristo, o Filho do Deus vivo. Jesus o chama de Pedro (pedra) e fala das chaves do reino.</p>",
+[
+"bib_mt16",
+"tr"
+]
+],
+[
+"serie",
+"Perdão entre dois discípulos",
+"<p>A briga entre Pedro e Mateus, vinda das temporadas anteriores, não está no Evangelho. A série a resolve depois do novo nome de Pedro, usando o ensino de Mateus 18,21-22 sobre perdoar muitas vezes.</p>",
+[
+"tr"
+]
+]
+],
+"fontes": {
+"bib_mt16": [
+"Bíblia Online, Mateus 16 (Almeida Corrigida Fiel)",
+"Bíblia · português",
+"https://www.bibliaonline.com.br/acf/mt/16"
+],
+"tr": [
+"Transcrição do episódio 2 da 4ª temporada (Scraps from the Loft)",
+"transcrição · inglês",
+"https://scrapsfromtheloft.com/tv-series/the-chosen-s04e02-confessions-transcript/"
+]
+}
+}

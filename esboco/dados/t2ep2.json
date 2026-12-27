@@ -1,17 +1,20 @@
 {
 "cenas":[
-["Obra em Cesareia de Filipe","Nathanael discute com o capataz Leontes sobre a água do mar necessária ao cimento. A estrutura desaba, e Nathanael perde a comissão romana.","cri"],
-["Lenha em Bashan","Simão, João e Tomé juntam lenha. Surge um estranho à procura de Jesus. Simão desconfia dele até André reconhecer Filipe, velho amigo de Betsaida.","cri"],
-["Filipe ensina Mateus a afiar a lâmina","No acampamento, Filipe ensina Mateus a afiar uma lâmina e diz que o passado não o define, porque Jesus o escolheu.","cri"],
-["Lenha úmida e a profecia","Mateus encontra lenha úmida. Filipe, André e os outros recitam a profecia de Ezequiel sobre armas que viram lenha.","cri"],
-["Nathanael no bar e sob a figueira","Nathanael diz ao barman que se sente um homem morto. Sob uma figueira, reza salmos, pergunta a Deus se Ele o vê e queima seus desenhos.","cri"],
-["Filipe leva a mensagem de João Batista","À noite, Filipe leva a Jesus a mensagem de João Batista. Jesus responde com duas palavras: “Siga-me”.","dif","João 1,43"],
-["Simão quer uma estrutura para o grupo","Simão pede que Mateus pare de anotar tudo e quer uma estrutura para as decisões do grupo. Jesus diz que ela virá só quando Ele não estiver mais com eles.","cri"],
-["Maria Madalena oferece ensinar Ramá","Maria pede a Mateus um tablete de escrita para ensinar Ramá a ler e estudar a Torá.","cri"],
-["Filipe encontra Nathanael","Filipe encontra Nathanael deitado e o convida a conhecer Jesus de Nazaré. Nathanael zomba de Nazaré, mas aceita ir.","dif","João 1,45-46"],
-["Jesus reconhece Nathanael","Jesus chama Nathanael de verdadeiro israelita, sem engano, e diz que o viu sob a figueira. Nathanael o reconhece como Filho de Deus e Rei de Israel.","ok","João 1,47-49"],
+["Obra em Cesareia de Filipe","Natanael discute com o capataz Leontes sobre a água do mar necessária ao cimento. A estrutura desaba, e Natanael perde o trabalho para os romanos.","cri"],
+["Um estranho na estrada","Em Basã, enquanto o grupo fala sobre lenha, surge um estranho à procura de Jesus. Simão desconfia dele até André reconhecer Filipe, velho amigo de Betsaida.","cri"],
+["Lenha úmida e a profecia","Filipe se apresenta como quem sabe secar lenha, e ele, André e os outros recitam a profecia de Ezequiel sobre armas que viram lenha.","cri"],
+["Natanael no bar","Natanael conta ao homem do balcão sobre um arquiteto que morreu de orgulho, e revela que fala de si mesmo.","cri"],
+["Filipe e Mateus","Mateus diz que era cobrador de impostos e que Simão o vê como inimigo. Filipe responde que, depois de conhecer o Messias, o que importa é quem se é agora.","cri"],
+["Sob a figueira","Sob uma figueira, Natanael reza salmos, pergunta a Deus se Ele o vê e queima seus desenhos.","cri"],
+["Filipe ensina Mateus a afiar a lâmina","Filipe mostra a Mateus como afiar uma lâmina e diz que, se Jesus o chamou, ele já tem o que precisa por agora.","cri"],
+["Filipe e Jesus","À noite, Filipe diz que traz um recado de João Batista a seu favor. Jesus também tem um recado curto: “Siga-me”. Filipe aceita.","dif","João 1,43"],
+["Maria Madalena oferece ensinar Ramá","De manhã, Maria se oferece para ensinar Ramá a ler e escrever.","cri"],
+["Simão quer uma estrutura para o grupo","Simão é contra Mateus anotar tudo, por medo dos inimigos. Depois pede a Jesus regras para as decisões; Jesus elogia sua liderança e diz que isso virá quando não estiver mais ali.","cri"],
+["Um tablete para estudar","Maria pede a Mateus um tablete de escrita, porque ela e Ramá querem estudar a Torá. Mateus se oferece para copiar os textos.","cri"],
+["Filipe encontra Natanael","Filipe encontra Natanael deitado e o convida a conhecer Jesus de Nazaré. Natanael zomba de Nazaré, mas aceita ir.","dif","João 1,45-46"],
+["Jesus reconhece Natanael","Jesus chama Natanael de verdadeiro israelita, sem engano, e diz que o viu sob a figueira. Natanael o reconhece como Filho de Deus e Rei de Israel.","ok","João 1,47-51"],
 ["João chega da Síria","João chega com a notícia de multidões à espera de Jesus, muitas delas com doenças.","cri"],
-["Pergunta sobre a construção","Jesus pergunta a Nathanael se ele pode começar a construir amanhã.","cri"]
+["Pergunta sobre a construção","Jesus pergunta a Natanael se ele pode começar a construir amanhã.","cri"]
 ],
 "temas":[
 ["serie","Nathanael, um personagem criado para a série","<p>Segundo Peter Chattaway, a história de fundo de Nathanael, um arquiteto que sofre um revés profissional, é inventada, e o conteúdo da oração dele também. Chattaway observa que o episódio dá forma específica a uma oração que o Evangelho de João não descreve.</p>",["chattaway_s2e2"]],

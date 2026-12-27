@@ -1,0 +1,65 @@
+{
+"cenas": [
+[
+"Mateus deserdado",
+"Numa lembrança do passado, Mateus vai cobrar o imposto atrasado do próprio pai, que diz não ter mais filho.",
+"cri"
+],
+[
+"Fim do Sermão do Monte",
+"Jesus termina de falar diante de milhares de pessoas.",
+"ok",
+"Mateus 7,28-29"
+],
+[
+"Judas pede para seguir Jesus",
+"Judas deixa o trabalho antigo e é recebido no grupo, avisado de que terá de fazer coisas difíceis.",
+"cri"
+],
+[
+"Descanso em casa",
+"Jesus manda os discípulos voltarem para casa. Joana traz notícias de João Batista e faz uma doação.",
+"cri"
+],
+[
+"André visita João na prisão",
+"João pede a André que não se angustie e que viva o que ouviu de Jesus.",
+"cri"
+],
+[
+"Mateus bate à porta",
+"Depois do sermão, Mateus vai à casa dos pais, e o pai o recebe chamando-o de filho.",
+"cri"
+]
+],
+"temas": [
+[
+"serie",
+"Um episódio sobre voltar",
+"<p>Depois da multidão, a história fica pequena: cada um volta para a própria casa. Quando Mateus bate à porta dos pais, uma ferida antiga começa a ser cuidada. A conversa vem no episódio seguinte.</p>",
+[
+"transc"
+]
+],
+[
+"texto",
+"O fim do Sermão do Monte",
+"<p>Mateus 7 encerra o sermão contando que o povo se admirou, porque Jesus ensinava como quem tem autoridade. As histórias da volta para casa são criação da série.</p>",
+[
+"bib_mt7"
+]
+]
+],
+"fontes": {
+"transc": [
+"Transcrição do episódio (Scraps from the Loft)",
+"transcrição · inglês",
+"https://scrapsfromtheloft.com/tv-series/the-chosen-s03e01-homecoming-transcript/"
+],
+"bib_mt7": [
+"Bíblia Online, Mateus 7 (Almeida Corrigida Fiel)",
+"Bíblia · português",
+"https://www.bibliaonline.com.br/acf/mt/7"
+]
+}
+}

@@ -1,0 +1,72 @@
+{
+"cenas": [
+[
+"Festa de Purim",
+"Em Cafarnaum, o povo ouve a história da rainha Ester.",
+"cri"
+],
+[
+"Briga na Decápole",
+"André e Filipe contam que a parábola do banquete causou tumulto entre judeus e gregos.",
+"dif",
+"Lucas 14,16-24"
+],
+[
+"Simão foge de casa",
+"Evitando voltar para casa, ele vai parar no bairro romano, e o oficial Gaius o esconde em casa.",
+"cri"
+],
+[
+"As franjas de Mateus",
+"Maria acha as franjas de oração guardadas por Mateus. Ele conta que as ganhou de um velho pastor que prendeu por dívida de imposto, e passa a usá-las.",
+"cri"
+],
+[
+"Jesus vai à Decápole",
+"Ele parte com os discípulos para a terra de maioria estrangeira e manda João esperar para levar Simão.",
+"ok",
+"Marcos 7,31"
+],
+[
+"Abra-se",
+"Jesus cura um homem surdo e pede que não espalhem.",
+"ok",
+"Marcos 7,32-36"
+],
+[
+"Simão desabafa",
+"No caminho, Simão conta a João que Éden perdeu o bebê e que está com raiva de Jesus.",
+"cri"
+]
+],
+"temas": [
+[
+"serie",
+"Uma parábola que incomoda",
+"<p>Os convidados “das estradas” podem ser entendidos como os não judeus. Por isso a história mexe com os dois lados.</p>",
+[
+"transc"
+]
+],
+[
+"texto",
+"Marcos 7: o surdo da Decápole",
+"<p>Marcos 7,31-37 conta a cura com a palavra “Efatá”, que quer dizer “abra-se”. A briga por causa da parábola é criação da série.</p>",
+[
+"bib_mc7"
+]
+]
+],
+"fontes": {
+"transc": [
+"Transcrição do episódio (Scraps from the Loft)",
+"transcrição · inglês",
+"https://scrapsfromtheloft.com/tv-series/the-chosen-s03e07-ears-to-hear-transcript/"
+],
+"bib_mc7": [
+"Bíblia Online, Marcos 7 (Almeida Corrigida Fiel)",
+"Bíblia · português",
+"https://www.bibliaonline.com.br/acf/mc/7"
+]
+}
+}

@@ -1,0 +1,84 @@
+{
+"cenas": [
+[
+"O luto de Davi",
+"Há muitos séculos, o rei Davi jejua e reza pelo filho doente e, depois da morte dele, continua a adorar a Deus.",
+"dif",
+"2 Samuel 12,15-23"
+],
+[
+"Quintus aperta o povo",
+"Com a arrecadação em queda, o romano persegue o povo e manda encolher o acampamento a cada dia.",
+"cri"
+],
+[
+"O pedido de Salomé",
+"A mãe de Tiago e João insiste para que os filhos peçam lugares de honra.",
+"cri"
+],
+[
+"Os preparativos",
+"Tomé entrega a Ramá um relógio de sol como presente de noivado.",
+"cri"
+],
+[
+"O decreto",
+"Akiva lê a decisão do Sinédrio que chama Jesus de herege.",
+"cri"
+],
+[
+"A cura do cego",
+"Num sábado, Jesus faz barro e cura Uzias, cego de nascença.",
+"dif",
+"João 9,1-7"
+],
+[
+"O interrogatório",
+"Os fariseus questionam Uzias e os pais e o expulsam da sinagoga.",
+"dif",
+"João 9,13-34"
+],
+[
+"Confronto na praça",
+"Jesus critica a religião de aparências, e a multidão se agita.",
+"dif",
+"Lucas 11,29-44"
+],
+[
+"A morte de Ramá",
+"Quintus manda prender Jesus. Gaio se recusa e é preso. Na fuga, Quintus fere Ramá, que morre nos braços de Tomé. Jesus diz que não é a hora dela voltar.",
+"cri"
+]
+],
+"temas": [
+[
+"texto",
+"O cego de nascença",
+"<p>Em João 9, os discípulos perguntam quem pecou para o homem nascer cego. Jesus responde que não foi isso, e o cura. Os líderes o interrogam, e ele diz: eu era cego e agora vejo.</p>",
+[
+"bib_jo9",
+"tr"
+]
+],
+[
+"serie",
+"Ramá",
+"<p>Ramá e a sua morte são criações da série. O episódio deixa uma pergunta difícil: por que Jesus, que curava, não impediu essa perda?</p>",
+[
+"tr"
+]
+]
+],
+"fontes": {
+"bib_jo9": [
+"Bíblia Online, João 9 (Almeida Corrigida Fiel)",
+"Bíblia · português",
+"https://www.bibliaonline.com.br/acf/jo/9"
+],
+"tr": [
+"Transcrição do episódio 3 da 4ª temporada (Scraps from the Loft)",
+"transcrição · inglês",
+"https://scrapsfromtheloft.com/tv-series/the-chosen-s04e03-moon-to-blood-transcript/"
+]
+}
+}

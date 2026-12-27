@@ -1,0 +1,94 @@
+{
+"cenas": [
+[
+"Uma cena do que vem",
+"O episódio abre com os discípulos carregando Tiago Maior ferido até um abrigo na Pereia.",
+"cri"
+],
+[
+"A Festa da Dedicação",
+"O grupo celebra o Chanucá com teatro, presentes e canto.",
+"cri"
+],
+[
+"O dinheiro que falta",
+"Mateus descobre que metade do presente sumiu das contas e cobra Judas.",
+"cri"
+],
+[
+"Conversa sobre o luto",
+"Pedro procura Tomé para falar da dor.",
+"cri"
+],
+[
+"Lázaro está doente",
+"Chega o recado. Jesus diz que a doença não terminará em morte e espera.",
+"dif",
+"João 11,3-6"
+],
+[
+"A trama",
+"Em Cafarnaum, Jairo descobre por uma carta um plano contra Jesus, e Zebedeu viaja para avisar, usando a venda do azeite ao Templo como desculpa.",
+"cri"
+],
+[
+"Preste atenção",
+"Judas sugere criar pontos de doação, e Jesus pede que ele ouça com atenção o sermão.",
+"cri"
+],
+[
+"O bom pastor",
+"No Pórtico de Salomão, no Templo, Jesus diz que dá a vida pelas ovelhas.",
+"dif",
+"João 10,1-18"
+],
+[
+"As pedras",
+"Ao ouvirem que ele e o Pai são um, tentam apedrejá-lo. O grupo foge para além do Jordão.",
+"dif",
+"João 10,22-40"
+],
+[
+"Lázaro morreu",
+"Zebedeu chega com o aviso, e outro recado conta que o amigo morreu. Jesus decide voltar à Judeia, e Tomé diz que irá para morrer com ele.",
+"dif",
+"João 11,7-16"
+]
+],
+"temas": [
+[
+"texto",
+"O pórtico de Salomão",
+"<p>João 10,22-39 situa a conversa na Festa da Dedicação, no inverno. Perguntam se Jesus é o Cristo; ele responde que as suas obras falam por ele, e tentam apedrejá-lo.</p>",
+[
+"bib_jo10",
+"tr"
+]
+],
+[
+"serie",
+"O que a série acrescenta",
+"<p>A festa entre amigos, o dinheiro desaparecido, a viagem de Zebedeu e o ferimento de Tiago são criações da série.</p>",
+[
+"tr"
+]
+]
+],
+"fontes": {
+"bib_jo10": [
+"Bíblia Online, João 10 (Almeida Corrigida Fiel)",
+"Bíblia · português",
+"https://www.bibliaonline.com.br/acf/jo/10"
+],
+"bib_jo11": [
+"Bíblia Online, João 11 (Almeida Corrigida Fiel)",
+"Bíblia · português",
+"https://www.bibliaonline.com.br/acf/jo/11"
+],
+"tr": [
+"Transcrição do episódio 6 da 4ª temporada (Scraps from the Loft)",
+"transcrição · inglês",
+"https://scrapsfromtheloft.com/tv-series/the-chosen-s04e06-dedication-transcript/"
+]
+}
+}

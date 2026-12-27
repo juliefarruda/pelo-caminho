@@ -1,0 +1,90 @@
+{
+"cenas": [
+[
+"Gaio no lugar de Quintus",
+"Quintus é considerado culpado e perde o posto, e Gaio vira o chefe romano da região.",
+"cri"
+],
+[
+"Ficar perto de Tomé",
+"Os discípulos tentam consolar o amigo. Quem viu a filha de Jairo voltar à vida se pergunta por que Ramá não, e Tiago admite ciúme da amizade de João com Tomé.",
+"cri"
+],
+[
+"O enterro de Ramá",
+"O pai dela, Kafni, não deixa o grupo entrar na cidade e promete se vingar.",
+"cri"
+],
+[
+"Meses depois",
+"A vida segue em Cafarnaum, e Jesus avisa que logo irão a Jerusalém.",
+"cri"
+],
+[
+"O aviso de Gaio",
+"Gaio alerta Pedro e Mateus de que há gente vigiando e conta que tem um filho doente, nascido fora do casamento.",
+"cri"
+],
+[
+"A fé do centurião",
+"Gaio pede a cura do filho e diz que basta uma palavra. Jesus se admira.",
+"dif",
+"Mateus 8,5-13"
+],
+[
+"À direita e à esquerda",
+"Empurrados pela mãe, Tiago e João pedem os lugares de honra. Jesus pergunta se podem beber do mesmo cálice.",
+"dif",
+"Marcos 10,35-40"
+],
+[
+"Quem quiser ser grande",
+"Jesus anuncia a própria morte e ensina que o maior é quem serve.",
+"dif",
+"Mateus 20,24-28"
+]
+],
+"temas": [
+[
+"texto",
+"Uma palavra basta",
+"<p>Em Mateus 8,5-13, um oficial romano pede a cura de um servo e diz não ser digno de receber Jesus em casa. Jesus afirma não ter visto fé assim em Israel. A série faz do doente um filho de Gaio.</p>",
+[
+"bib_mt8",
+"tr"
+]
+],
+[
+"texto",
+"O pedido dos filhos de Zebedeu",
+"<p>Em Mateus 20,20-28, é a mãe deles quem pede os lugares ao lado de Jesus. Em Marcos 10,35-45, são os dois que pedem. A série junta os dois relatos: a mãe insiste, e eles fazem o pedido.</p>",
+[
+"bib_mt20",
+"bib_mc10",
+"tr"
+]
+]
+],
+"fontes": {
+"bib_mt8": [
+"Bíblia Online, Mateus 8 (Almeida Corrigida Fiel)",
+"Bíblia · português",
+"https://www.bibliaonline.com.br/acf/mt/8"
+],
+"bib_mt20": [
+"Bíblia Online, Mateus 20 (Almeida Corrigida Fiel)",
+"Bíblia · português",
+"https://www.bibliaonline.com.br/acf/mt/20"
+],
+"tr": [
+"Transcrição do episódio 4 da 4ª temporada (Scraps from the Loft)",
+"transcrição · inglês",
+"https://scrapsfromtheloft.com/tv-series/the-chosen-s04e04-calm-before-transcript/"
+],
+"bib_mc10": [
+"Bíblia Online, Marcos 10 (Almeida Corrigida Fiel)",
+"Bíblia · português",
+"https://www.bibliaonline.com.br/acf/mc/10"
+]
+}
+}

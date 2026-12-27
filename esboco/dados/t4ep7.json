@@ -1,0 +1,89 @@
+{
+"cenas": [
+[
+"Muitos anos depois",
+"Mateus, já idoso, visita Maria Madalena numa caverna na Gália, com o livro pronto e a notícia da morte de Tiago Menor.",
+"cri"
+],
+[
+"A caminho de Betânia",
+"Os discípulos conversam sobre dor, morte e esperança.",
+"cri"
+],
+[
+"Marta vai ao encontro",
+"Marta diz que o irmão não teria morrido se Jesus estivesse ali. Ele responde que é a ressurreição e a vida.",
+"ok",
+"João 11,20-27"
+],
+[
+"Jesus chora",
+"Maria chora aos pés dele, e Jesus chora também.",
+"ok",
+"João 11,32-35"
+],
+[
+"Lázaro, vem para fora",
+"Jesus manda tirar a pedra, agradece ao Pai e chama o amigo, que sai do túmulo.",
+"ok",
+"João 11,38-44"
+],
+[
+"A notícia corre",
+"Um saduceu parte depressa para Jerusalém, e Judas comemora o milagre.",
+"dif",
+"João 11,45-46"
+],
+[
+"A dor de Tomé",
+"Tomé pergunta por que Lázaro e não Ramá. Jesus pede que ele fique.",
+"cri"
+],
+[
+"A conversa a sós",
+"Jesus confia a Lázaro que este foi o último grande sinal e que o sofrimento está perto.",
+"cri"
+],
+[
+"Noite difícil",
+"Os discípulos discutem, e Tiago Menor passa mal.",
+"cri"
+],
+[
+"O poema",
+"De volta ao futuro, Madalena lê para Mateus o que escreveu sobre aquela noite.",
+"cri"
+]
+],
+"temas": [
+[
+"texto",
+"João 11",
+"<p>Em João 11,1-44, Jesus chega quando Lázaro já está há quatro dias no túmulo. Fala com Marta, chora com Maria e chama Lázaro para fora, ainda envolto em faixas.</p>",
+[
+"bib_jo11",
+"tr"
+]
+],
+[
+"serie",
+"A pergunta de Tomé",
+"<p>Ligar este milagre à perda de Ramá é uma criação da série, que dá voz à pergunta de quem não teve o mesmo desfecho.</p>",
+[
+"tr"
+]
+]
+],
+"fontes": {
+"bib_jo11": [
+"Bíblia Online, João 11 (Almeida Corrigida Fiel)",
+"Bíblia · português",
+"https://www.bibliaonline.com.br/acf/jo/11"
+],
+"tr": [
+"Transcrição do episódio 7 da 4ª temporada (Scraps from the Loft)",
+"transcrição · inglês",
+"https://scrapsfromtheloft.com/tv-series/the-chosen-s04e07-the-last-sign-transcript/"
+]
+}
+}

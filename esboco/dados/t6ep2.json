@@ -3,15 +3,16 @@
 ["Caifás e a neta","Caifás consola a neta, reza com ela e a põe para dormir, enquanto a menina diz ter medo dos homens lá fora.","cri"],
 ["Malco traz notícias","Malco informa que os guardas trouxeram Jesus e conta que ele curou sua orelha. Caifás minimiza o fato e reafirma sua profecia.","cri"],
 ["Malco e o sentimento sobrenatural","Malco admite ter sentido algo sobrenatural ao ser curado. Caifás responde com confiança na profecia e na estratégia política.","cri"],
-["Sacerdotes na casa de Caifás","Parentes e outros líderes religiosos discutem como a prisão pode ser vista pelo público e se devem se envolver.","cri"],
+["Anás hesita","A caminho, Anás e os parentes discutem como a prisão vai ser vista e se convém se envolver.","cri"],
 ["Mensagem de Pilatos","Max, oficial romano, transmite a posição de Pilatos, que não toma partido na prisão, e avisa que Roma acompanha o caso de perto.","cri"],
-["Interrogatório de Anás","Anás questiona Jesus sobre seus ensinamentos e seguidores. Jesus responde e recebe um golpe por isso. Os líderes concluem que precisam de um motivo para entregá-lo a Roma.","dif","João 18,19-24"],
-["Pedro, João e Judas","Pedro quer incitar a indignação popular. João fala com Malco e depois confronta Judas, que acredita que a prisão levará Jesus a se revelar como o Messias.","cri"],
+["Caifás pressiona Anás","Caifás quer que Anás, ainda querido por parte do povo, ajude a virar a opinião contra Jesus. Os dois discutem, e Caifás insiste em sua profecia.","cri"],
+["Pedro, João e Judas","Pedro quer provocar a indignação popular, e João discorda. João conversa com Malco e depois confronta Judas, que acredita que a prisão fará Jesus se revelar como o Messias.","cri"],
 ["Malco tira Judas dali","Malco manda Judas sair depressa para que Pedro não o encontre.","cri"],
 ["Maria na estrada","As mulheres, lideradas por Maria, mãe de Jesus, encontram Matias, servo de Nicodemos. Ele diz que Jesus fica detido até o julgamento da manhã, mas Maria sente perigo e segue em frente.","cri"],
+["Interrogatório de Anás","Anás questiona Jesus sobre seus ensinamentos e seguidores. Jesus responde e recebe um golpe. Eles concluem que precisam de um motivo para entregá-lo a Roma.","dif","João 18,19-24"],
 ["Recado aos apóstolos","Matias leva a palavra-código de Maria Madalena à casa de Lázaro e orienta os apóstolos a se esconderem na casa de Febe, em duplas, com Tomé sozinho.","cri"],
-["Malco escolhe João","Malco negocia a entrada de um discípulo em sua casa e escolhe João, e não Pedro.","dif","João 18,15-16"],
-["Encerramento","O episódio termina com música de encerramento, sem diálogo.","cri"]
+["Judas é dispensado","Judas quer acompanhar o que vai acontecer, mas ouve que já foi pago e não é mais necessário.","cri"],
+["Malco escolhe João","Malco aceita levar um discípulo para dentro e escolhe João, não Pedro.","dif","João 18,15-16"]
 ],
 "temas":[
 ["serie","Anás e Caifás na mesma casa","<p>Chattaway explica que a série reorganiza o relato de João. O interrogatório de Anás acontece na casa de Caifás, então Anás não precisa enviar Jesus a Caifás como em João 18. Segundo o texto, o julgamento antes do amanhecer de Marcos e Mateus acontece na casa que Lucas também menciona.</p>",["chatt_s6e2","bib_jo18","bib_lc22"]],

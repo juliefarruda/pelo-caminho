@@ -1,0 +1,76 @@
+{
+"cenas": [
+[
+"Cruzes em Jerusalém",
+"A mulher de Pilatos acorda de um sonho ruim no dia em que rebeldes são crucificados.",
+"cri"
+],
+[
+"Perseguição aos peregrinos",
+"Quintus manda apertar o povo do acampamento.",
+"cri"
+],
+[
+"Tamar e Maria Madalena",
+"Depois de brigarem, as duas contam suas dores e fazem as pazes.",
+"cri"
+],
+[
+"Os enviados de João",
+"Dois discípulos perguntam se Jesus é mesmo aquele que devia vir.",
+"ok",
+"Mateus 11,2-3"
+],
+[
+"Zee e a antiga ordem",
+"Zee enfrenta um antigo companheiro e deixa o passado de rebelde.",
+"cri"
+],
+[
+"A resposta",
+"Depois de curar muita gente, Jesus manda contar a João o que viram e ouviram, e elogia o primo.",
+"ok",
+"Mateus 11,4-11"
+],
+[
+"A cura de Shula e Barnabé",
+"Shula, cega há mais de dez anos, volta a ver, e a perna de Barnabé também é curada.",
+"cri"
+],
+[
+"Éden conta a Simão",
+"Éden revela que perdeu o bebê enquanto ele estava fora, e os dois choram juntos.",
+"cri"
+]
+],
+"temas": [
+[
+"serie",
+"Uma pergunta feita em público",
+"<p>Na série, Jesus faz questão de que todos ouçam a dúvida de João, mostrando que perguntar não é vergonha.</p>",
+[
+"transc"
+]
+],
+[
+"texto",
+"Mateus 11 e Lucas 7: a dúvida de João",
+"<p>Os dois Evangelhos contam que João, preso, mandou perguntar a Jesus se ele era o esperado. Jesus responde citando o que acontecia: cegos veem, surdos ouvem, pobres recebem a boa notícia.</p>",
+[
+"bib_lc7"
+]
+]
+],
+"fontes": {
+"transc": [
+"Transcrição do episódio (Scraps from the Loft)",
+"transcrição · inglês",
+"https://scrapsfromtheloft.com/tv-series/the-chosen-s03e06-intensity-in-tent-city-transcript/"
+],
+"bib_lc7": [
+"Bíblia Online, Lucas 7 (Almeida Corrigida Fiel)",
+"Bíblia · português",
+"https://www.bibliaonline.com.br/acf/lc/7"
+]
+}
+}

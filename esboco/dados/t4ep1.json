@@ -1,0 +1,90 @@
+{
+"cenas": [
+[
+"Maria visita Isabel",
+"Muitos anos antes, a jovem Maria chega à casa de Isabel, que está grávida. Zacarias continua sem voz por ter duvidado do anúncio.",
+"dif",
+"Lucas 1,39-45"
+],
+[
+"O ensaio de Salomé",
+"Herodias obriga a filha a repetir uma dança até a perfeição: quer usá-la contra João Batista, que condenou o casamento dela.",
+"cri"
+],
+[
+"O azeite de Zebedeu",
+"Zebedeu e os filhos levam o primeiro óleo de unção à sinagoga e conseguem a venda.",
+"cri"
+],
+[
+"Judas fala em dinheiro",
+"Lavando roupa com Zelote, Judas defende que o grupo precisa juntar recursos.",
+"cri"
+],
+[
+"Joana desconfia",
+"Joana percebe que algo está sendo armado, vai à prisão e tenta avisar João.",
+"cri"
+],
+[
+"O noivado de Tomé e Ramá",
+"Tomé propõe um noivado especial, já que o pai de Ramá não aceita o casamento.",
+"cri"
+],
+[
+"O banquete",
+"Herodes se encanta com a dança e promete dar o que a moça pedir.",
+"dif",
+"Marcos 6,21-23"
+],
+[
+"A morte de João",
+"João é executado. A cena é intercalada com o seu nascimento e o cântico de Zacarias.",
+"dif",
+"Marcos 6,24-29"
+],
+[
+"A notícia",
+"Jesus chora por João ao saber pelo discípulo Avner. Em Cafarnaum, Joana conta a André, que sai para avisar Jesus.",
+"dif",
+"Mateus 14,12"
+]
+],
+"temas": [
+[
+"texto",
+"O banquete em Marcos 6",
+"<p>Em Marcos 6,17-29, João é preso por condenar o casamento de Herodes com Herodias. A filha dela dança, Herodes faz uma promessa e, a pedido da mãe, manda cortar a cabeça de João. O Evangelho não diz o nome da moça.</p>",
+[
+"bib_mc6",
+"tr"
+]
+],
+[
+"serie",
+"O começo e o fim juntos",
+"<p>A série mostra lado a lado o nascimento de João, contado em Lucas 1, e a sua morte. Os ensaios de Salomé, a investigação de Joana e o caminho da notícia até André são criações da série.</p>",
+[
+"bib_lc1",
+"tr"
+]
+]
+],
+"fontes": {
+"bib_mc6": [
+"Bíblia Online, Marcos 6 (Almeida Corrigida Fiel)",
+"Bíblia · português",
+"https://www.bibliaonline.com.br/acf/mc/6"
+],
+"bib_lc1": [
+"Bíblia Online, Lucas 1 (Almeida Corrigida Fiel)",
+"Bíblia · português",
+"https://www.bibliaonline.com.br/acf/lc/1"
+],
+"tr": [
+"Transcrição do episódio 1 da 4ª temporada (Scraps from the Loft)",
+"transcrição · inglês",
+"https://scrapsfromtheloft.com/tv-series/the-chosen-s04e01-promises-transcript/"
+]
+}
+}
