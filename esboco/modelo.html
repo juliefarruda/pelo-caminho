@@ -140,7 +140,7 @@ a.elo{color:inherit}
 <script>
 const $=s=>document.querySelector(s),trilho=$("#trilho"),linha=$("#linha"),painel=$("#painel"),capa=$("#capa"),corpo=$("#corpo");
 const calmo=matchMedia("(prefers-reduced-motion:reduce)").matches,SAI="cubic-bezier(.22,1,.36,1)";
-const mem=JSON.parse(localStorage.getItem("pelo-caminho")||"null")||{vistos:SERIE.slice(0,6),diario:{}};
+const mem=JSON.parse(localStorage.getItem("pelo-caminho")||"null")||{vistos:[],diario:{}};
 const gravar=()=>localStorage.setItem("pelo-caminho",JSON.stringify(mem));
 const EVANG=FASES.flatMap(f=>f[1]);
 let modo="serie",atual="nicodemos",aberto=false,aba="evangelho";
