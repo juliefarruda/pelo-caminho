@@ -1,0 +1,85 @@
+/* celular: lista vertical compacta, ícones e barra de abas */
+@media (max-width:600px){
+  :root{--i-pess:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'><circle cx='9' cy='8' r='3.500'/><path d='M3 20c0-3.500 2.700-6 6-6s6 2.500 6 6M16 5a3.500 3.500 0 0 1 0 6.500M18 14.500c2 .8 3 2.800 3 5.500'/></svg>");--i-evang:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'><path d='M6 3h12v18H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM4 19a2 2 0 0 1 2-2h12M12 6v7M9.5 8.500h5'/></svg>");--i-fundo:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'><circle cx='11' cy='11' r='6.500'/><path d='M20 20l-4.300-4.300'/></svg>");--i-kard:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'><path d='M12 6c-2-1.500-5-2-9-1.500v14c4-.5 7 0 9 1.500 2-1.500 5-2 9-1.500v-14c-4-.5-7 0-9 1.500zM12 6v14'/></svg>");--i-lug:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'><path d='M12 21s7-6.200 7-11.500a7 7 0 0 0-14 0C5 14.800 12 21 12 21z'/><circle cx='12' cy='9.500' r='2.500'/></svg>");--i-serie:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'><rect x='3' y='4' width='18' height='16' rx='3'/><path d='M10 9l5 3-5 3z'/></svg>");--i-espi:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'><path d='M12 3c1 4-4 5.500-4 10.500a4 4 0 0 0 8 0c0-2-1-3.200-1.800-4C14 12 13 12 12.500 12c1-3 .8-6.500-.5-9z'/></svg>")}
+  body{font-size:.875rem}
+  .app{padding-bottom:calc(66px + env(safe-area-inset-bottom))}
+
+  /* ícone desenhado por máscara: pega a cor do texto */
+  #modos button::before,.app>header .dir .bt::before,#pular::before,.corpo .abas button::before{content:"";width:20px;height:20px;background:currentColor;flex:none;-webkit-mask:var(--ic) center/contain no-repeat;mask:var(--ic) center/contain no-repeat}
+
+  .app>header{padding:calc(8px + env(safe-area-inset-top)) 14px 0}
+  .marca{font-size:1rem}
+  .app>header .dir{gap:6px}
+  .app>header .dir .bt{width:40px;height:40px;padding:0;justify-content:center;font-size:0;gap:0;border-radius:50%}
+  .dir [data-livro=biblia]{--ic:var(--i-evang)}.dir [data-livro=kardec]{--ic:var(--i-kard)}
+
+  .app>header #modos{position:fixed;inset:auto 0 0;margin:0;z-index:3;border-radius:0;background:#fffffff2;backdrop-filter:blur(12px);box-shadow:0 -1px 0 #00000014;padding:5px 6px calc(5px + env(safe-area-inset-bottom));overflow:visible}
+  .app>header #modos button{display:flex;flex-direction:column;align-items:center;gap:2px;min-height:48px;padding:4px 0;font-size:.6875rem;border-radius:12px}
+  #modos .pilula{display:none}
+  #modos button.on{color:var(--preto);background:#efefef}
+  [data-m=serie]{--ic:var(--i-serie)}[data-m=evangelho]{--ic:var(--i-evang)}[data-m=pessoas]{--ic:var(--i-pess)}[data-m=lugares]{--ic:var(--i-lug)}
+
+  /* título e temporadas na mesma linha; só as temporadas que existem */
+  .topo{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;padding:10px 14px 4px}
+  h1{font-size:1.125rem}
+  .topo .sub{font-size:.75rem}
+  .topo .seg{width:auto;max-width:100%;margin:0;overflow-x:auto;scrollbar-width:none}
+  .topo .seg button{padding:6px 13px;min-height:32px;font-size:.8125rem}
+  #partes button:disabled{display:none}
+
+  /* a linha do tempo vira uma lista de cima para baixo */
+  .trilho{display:block;overflow:visible;padding:4px 10px 8px}
+  .linha{display:block;padding:0;width:auto;min-width:0}
+  .linha li{display:grid;grid-template-columns:20px 56px minmax(0,1fr);gap:10px;align-items:center;padding:0 8px;border-radius:14px;cursor:pointer}
+  .linha li.aqui{background:#fff;box-shadow:var(--sombra)}
+  .no{grid-column:1;grid-row:1;flex-direction:column;height:100%;align-self:stretch;position:relative;justify-content:center}
+  .no i{width:11px;height:11px;border-width:2px;position:relative;z-index:1}
+  .aqui .no i{box-shadow:0 0 0 3px #00000017}
+  .no b,.aqui .no b{position:absolute;top:50%;bottom:-50%;left:calc(50% - 1px);width:2px;height:auto;margin:0;flex:none}
+  .quadro{grid-column:2;grid-row:1;height:auto;padding:6px 0;display:block}
+  .quadro button,.aqui .quadro button{width:56px;height:68px;border-radius:10px;box-shadow:var(--sombra);display:block}
+  .rot{grid-column:3;grid-row:1;min-height:0;padding:0}
+  .rot small{font-size:.75rem}
+  .rot strong{font-size:.9375rem}
+  .pe{display:none}
+
+  /* cena aberta */
+  .capa{height:172px}
+  .capa nav{inset:10px 10px auto}
+  .capa .red{width:36px;height:36px}
+  .capa small{font-size:.6875rem;bottom:8px;right:10px}
+  .corpo{padding:14px 16px calc(32px + env(safe-area-inset-bottom))}
+  .corpo h2{font-size:1.25rem}
+  .corpo>.pills{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:6px -16px 8px;padding:0 16px}
+  .corpo .pill{font-size:.75rem;padding:2px 8px}
+  .corpo>.tema{box-shadow:none;background:#f5f5f5;padding:8px 12px;font-size:.8125rem}
+  .acoes{gap:6px;margin-bottom:12px}
+  .acoes .bt{flex:1;justify-content:center;height:36px;padding:0 8px;gap:6px;font-size:.75rem;box-shadow:none;background:#f3f3f3}
+  .acoes .bt[aria-pressed=true]{background:#262626}
+  #pular::before{--ic:var(--i-evang);width:16px;height:16px}
+  .corpo .abas{background:#fff;border-radius:0;padding:0;top:0;box-shadow:0 1px 0 var(--fio);margin:0 -16px 14px}
+  .corpo .abas button{display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 0 8px;font-size:.6875rem;border-radius:0}
+  .corpo .abas button.on{box-shadow:inset 0 -2px 0 var(--preto)}
+  .corpo .abas .pilula{display:none}
+  [data-a=evangelho]{--ic:var(--i-evang)}[data-a=serie]{--ic:var(--i-serie)}[data-a=espirita]{--ic:var(--i-espi)}[data-a=alem]{--ic:var(--i-fundo)}
+  #corpo .verso{font-size:.9375rem}
+  .cit{font-size:1.0625rem}
+  .caixa{padding:10px 12px;margin-top:10px}
+
+  /* pessoas, lugares, Bíblia e Kardec */
+  .guia,.guia[data-tela=lugares]{padding:10px 12px 20px}
+  .guia h1{font-size:1.125rem}
+  .indice,.ficha,.mapa{border-radius:16px}
+  .indice{scrollbar-width:none;scroll-padding:8px;padding:6px;margin-bottom:10px}
+  .indice button>span{width:32px;height:32px}
+  .indice button{gap:8px;padding:5px 8px}
+  .indice small{font-size:.6875rem}
+  .indice[aria-label=Capítulos] button{gap:6px;padding:6px 10px;background:#f3f3f3}
+  .indice[aria-label=Capítulos] button.on{background:#161616}
+  .indice[aria-label=Capítulos] i{width:auto}
+  .miolo-ficha{padding:16px 14px 20px}
+  .miolo-ficha h2{font-size:1.25rem}
+  .destaque{font-size:.9375rem}
+  .quem .moldura{width:128px;margin-inline:auto}
+  .quem figure{width:128px;height:156px}
+}
