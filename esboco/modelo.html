@@ -227,7 +227,7 @@ function preencher(dir){
   if(velha){velha.before(nova);nova.style.zIndex=1;const s=c.z||1.14;const a=dir&&anima(nova,[{opacity:0,transform:`translateX(${dir*60}px) scale(${s+.08})`},{opacity:1,transform:`scale(${s})`}],{duration:460});a?a.finished.finally(()=>velha.remove()):velha.remove()}
   const visto=mem.vistos.includes(atual);
   corpo.innerHTML=`<h2 id="pt">${c.nome}</h2><div class="pills"><span class="pill">${c.ref}</span>${c.ep?`<span class="pill">${c.ep}</span>`:""}</div>
-  <div class="acoes">${SERIE.includes(atual)?`<button class="bt" id="visto" aria-pressed="${visto}"><svg class="i" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.500l4 4 8-9"/></svg><span>${visto?"Já vi":"Marcar como visto"}</span></button>`:""}<button class="bt" id="ouvir" aria-pressed="false"><svg class="i" viewBox="0 0 20 20" aria-hidden="true"><path d="M3.500 8v4h3l4 3.500v-11L6.500 8h-3zM13.500 7.500a3.500 3.500 0 0 1 0 5"/></svg><span>Ouvir</span></button>${SERIE.includes(atual)?`<button class="bt" id="pular">${modo==="serie"?"Ver no Evangelho":"Ver na série"}</button>`:""}</div>
+  <div class="acoes">${SERIE.includes(atual)||/^t[0-9]e/.test(atual)?`<button class="bt" id="visto" aria-pressed="${visto}"><svg class="i" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.500l4 4 8-9"/></svg><span>${visto?"Já vi":"Marcar como visto"}</span></button>`:""}<button class="bt" id="ouvir" aria-pressed="false"><svg class="i" viewBox="0 0 20 20" aria-hidden="true"><path d="M3.500 8v4h3l4 3.500v-11L6.500 8h-3zM13.500 7.500a3.500 3.500 0 0 1 0 5"/></svg><span>Ouvir</span></button>${SERIE.includes(atual)||/^t[0-9]e/.test(atual)?`<button class="bt" id="pular">${modo==="serie"?"Ver no Evangelho":"Ver na série"}</button>`:""}</div>
   <div class="seg abas" role="tablist" aria-label="Sobre a cena">${abas.map(a=>`<button role="tab" data-a="${a}" id="tab-${a}" aria-controls="miolo" tabindex="${a===aba?0:-1}">${NOMES[a]}</button>`).join("")}</div><div id="miolo" role="tabpanel" aria-labelledby="tab-${aba}"></div>`;
   if(atual==="sabado"&&$("#pular"))$("#pular").remove();
   pilula($(".abas"),$(`[data-a=${aba}]`));painel.scrollTop=0;
@@ -300,6 +300,8 @@ document.fonts.ready.then(pilulas);
 <script src="t5.js"></script>
 <script src="t6-dados.js"></script>
 <script src="t6.js"></script>
+<script src="ordem.js"></script>
+<script src="topo.js"></script>
 <script src="voltar.js"></script>
 </body>
 </html>

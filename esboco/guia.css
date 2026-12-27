@@ -70,3 +70,7 @@
 .caps button[aria-pressed=true]{background:#161616;color:#fff}
 .livro sup{color:var(--cinza);margin-right:2px}
 .indice[aria-label=Livros] button{padding-block:6px}
+
+.ano-serie{margin:16px 0 8px;font-size:.8125rem;font-weight:500;color:var(--cinza)}
+.guia-linha{stroke:#161616;stroke-width:1.5}
+@media (max-width:900px){.indice[aria-label=Pessoas] h3{display:block;flex:none;align-self:center;margin:0 4px 0 10px;white-space:nowrap}}

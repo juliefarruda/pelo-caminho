@@ -69,7 +69,7 @@ function usarTemporada(n){temporada=n;SERIE.splice(0,SERIE.length,...TEMPS[n])}
 
 const montarT1=montar;
 montar=novo=>{
-  if(novo==="serie"&&!SERIE.includes(atual))atual=SERIE[0];
+  if(novo==="serie"&&!SERIE.includes(atual)){const n=Object.keys(TEMPS).find(t=>TEMPS[t].includes(atual));if(n)usarTemporada(+n);else atual=SERIE[0]}
   montarT1(novo);
   if(novo!=="serie")return;
   $("#tit").textContent=temporada+"ª temporada";
@@ -91,6 +91,4 @@ abrir=k=>{
   }
   abrirT1(k);
 };
-const preencherT1=preencher;
-preencher=dir=>{preencherT1(dir);if(/^t\de/.test(atual))$("#pular")?.remove()};
 montar(modo);
