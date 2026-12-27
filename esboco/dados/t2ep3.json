@@ -1,0 +1,33 @@
+{
+"cenas":[
+["Cura até tarde da noite","Jesus atende multidões sem parar. Os discípulos se revezam para organizar a fila, e a cena inteira acompanha o pôr do sol até a noite.","dif","Mateus 4,23-25"],
+["Filipe orienta Mateus","Filipe sugere que Mateus estude um salmo de Davi, e diz que estudar sozinho não aproxima ninguém de Deus. Antes é preciso crer.","cri"],
+["Mateus se corta","Mateus corta a mão ao empurrar um homem que furava a fila, e pede um pano para estancar o sangue.","cri"],
+["Fogueira: quem é escolhido","Em volta da fogueira, os discípulos admitem desobediências à lei judaica e têm expectativas diferentes sobre o Messias. Alguns imaginam um guerreiro que expulsaria os romanos.","cri"],
+["Maria Madalena fala de Jesus","Maria Madalena diz que Jesus veio porque ninguém pode ser santo sem Ele.","cri"],
+["Tomé e Pequeno Tiago","Tomé pergunta a Tiago por que Jesus não cura sua paralisia. Tiago admite que nunca tinha perguntado.","cri"],
+["Maria chega de Nazaré","A mãe de Jesus chega para ajudar na festa e é recebida com carinho pelos discípulos.","cri"],
+["Jogo de perguntas no jantar","André propõe um jogo sobre dinheiro e amor. A brincadeira gera risos e desconforto, sobretudo quando o assunto é a riqueza de Mateus.","cri"],
+["Maria lembra o nascimento","Maria conta que cuidou do bebê Jesus quase sozinha, sem parteira. Sente orgulho e tristeza ao vê-lo cada vez mais independente.","dif","Lucas 2,6-7"],
+["Maria Madalena e a Torá","Maria Madalena conta a morte do pai e a raiva que a afastou da família e da fé. Diz que quer reaprender a Torá.","cri"],
+["Ocupação romana e fé","Os discípulos discutem como ser povo escolhido sob domínio romano. Tomé questiona por que Deus permite a ocupação.","cri"],
+["Simão acusa Mateus","Simão acusa Mateus de ter servido a Roma e jura nunca perdoá-lo. A discussão quase vira briga até Big James intervir.","cri"],
+["Jesus volta exausto","Jesus volta cansado, com sangue nas mãos, e se despede dos discípulos, que se sentem envergonhados. Maria lava os pés dele enquanto os outros observam.","dif","Lucas 7,36-38"],
+["Oração da noite","Sozinho, Jesus reza uma oração judaica da noite, pedindo para dormir e acordar em paz.","cri"]
+],
+"temas":[
+["serie","Maria entre os discípulos","<p>Nos Evangelhos, Maria, mãe de Jesus, não acompanha o ministério dele. Ela aparece em Caná, junto aos irmãos que tentam interromper a pregação, e na crucificação. Segundo Peter Chattaway, a série a coloca dentro do grupo de discípulos, o que é invenção dela.</p>",["substack3"]],
+["serie","Mateus e o perdão que Simão nega","<p>Simão jura nunca perdoar Mateus por ter sido cobrador de impostos. Chattaway lembra Zaqueu, que reparou seus abusos logo, e nota que Mateus ainda não fez nenhuma reparação. Por isso, segundo ele, Simão não está totalmente errado. O Tell-Tale TV também destaca a cena de Mateus com Filipe.</p>",["substack3","telltale3"]],
+["texto","O nascimento de Jesus em Lucas 2","<p>Em Lucas 2,6-7, Maria dá à luz em Belém e deita o menino numa manjedoura, porque não havia lugar na hospedaria. O texto não fala de parteira. A série mostra Maria cuidando do parto quase sozinha, uma escolha que Chattaway também comenta.</p>",["bib_lc2","substack3"]],
+["texto","A multidão em Mateus 4,23-25","<p>Estes versículos dão nome ao episódio. Jesus cura todo tipo de doença, e a fama dele se espalha até a Síria. Os doentes, endemoninhados e paralíticos vêm de longe, e uma grande multidão o segue. A série mostra essa fila de curas e a correria dos discípulos para organizá-la.</p>",["bib_mt4"]],
+["texto","Mulher que lava os pés de Jesus","<p>Em Lucas 7,38, uma mulher chora aos pés de Jesus, enxuga-os com os cabelos e os unge com perfume. Na série, quem lava os pés dele é Maria Madalena, depois que Jesus volta exausto. Chattaway observa que o gesto antecipa o lava-pés da Última Ceia.</p>",["bib_lc7","substack3"]],
+["serie","Ser escolhido em volta da fogueira","<p>Na conversa em volta da fogueira, os discípulos confessam desobediências à lei e discutem quem foi escolhido por Jesus. Para o Tell-Tale TV, é o primeiro episódio da temporada em que os personagens ganham passado, dúvidas e convicções próprias.</p>",["telltale3","substack3"]]
+],
+"fontes":{
+"substack3":["Peter T. Chattaway, “The Chosen – season two, episode three” (Substack)","blog · inglês","https://petertchattaway.substack.com/p/the-chosen-season-two-episode-three"],
+"telltale3":["Tell-Tale TV, review de “The Chosen” S2E3 (Matthew 4:24)","crítica · inglês","https://telltaletv.com/2023/09/the-chosen-season-2-episode-3-review-matthew-424/"],
+"bib_mt4":["Bíblia Online, Mateus 4 (Almeida Corrigida Fiel)","Bíblia · português","https://www.bibliaonline.com.br/acf/mt/4"],
+"bib_lc2":["Bíblia Online, Lucas 2 (Almeida Corrigida Fiel)","Bíblia · português","https://www.bibliaonline.com.br/acf/lc/2"],
+"bib_lc7":["Bíblia Online, Lucas 7 (Almeida Corrigida Fiel)","Bíblia · português","https://www.bibliaonline.com.br/acf/lc/7"]
+}
+}

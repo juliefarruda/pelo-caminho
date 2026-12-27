@@ -1,0 +1,33 @@
+{
+"cenas":[
+["Sessão noturna do Sinédrio","Caifás conduz uma reunião à noite, e Nicodemos entra para contestar a legalidade do julgamento. Ozem encerra a sessão e adia a decisão para a manhã seguinte.","dif","Marcos 14,53-65"],
+["Beijo de Judas e prisão","Judas beija Jesus, e a guarda se aproxima. Jesus se identifica e pede que os discípulos sejam poupados.","ok","Mateus 26,47-50; João 18,4-8"],
+["Pedro, Malco e a cura","Pedro corta a orelha do servo do sumo sacerdote, Malco. Jesus o repreende, cura o ferido, e os soldados caem ao chão diante da fala dele.","dif","João 18,4-11; Lucas 22,50-51"],
+["Discípulos reagem com pânico","Os apóstolos se assustam e discutem se devem fugir, se esconder ou seguir a guarda.","dif","Marcos 14,50"],
+["Pedro e João seguem a guarda","Pedro e João acompanham a prisão à distância. Pedro demonstra raiva contra Judas.","dif","Lucas 22,54; João 18,15"],
+["Barnabé, Shula e Jessé","Pedro e João avisam essas pessoas sobre a prisão ilegal, e a notícia começa a se espalhar.","cri"],
+["Discussão no caminho","Os discípulos conversam sobre sofrimento, consolo e bem-aventuranças, e se perdem numa bifurcação da estrada.","cri"],
+["Bloqueio da guarda","Malco organiza um cerco para impedir a formação de multidões, e um guarda discute a autorização para passar.","cri"],
+["Casa de Lázaro","Os discípulos contam a Lázaro e às mulheres o que aconteceu. Discute-se se o grupo deve se dividir, e Maria, mãe de Jesus, parte com as mulheres para Jerusalém.","cri"],
+["Oração pelos inimigos e por Judas","Os apóstolos oram por Jesus, pelas mulheres, por Pedro e João, pelos inimigos e também por Judas.","cri"],
+["Encerramento","O episódio termina com uma música melancólica e o som de correntes.","cri"]
+],
+"temas":[
+["serie","Nicodemos contra o Sinédrio","<p>Na série, Nicodemos interrompe a reunião noturna e contesta o julgamento sozinho, o que deixa o conselho em desordem. O Evangelho de Marcos fala de um julgamento noturno no Sinédrio, mas não menciona Nicodemos nessa cena. Segundo a Pixel Twelve, a cena provoca tumulto no conselho.</p>",["pixel_s6","bib_mc14"]],
+["texto","Marcos 14 e Mateus 26: a prisão","<p>Nos dois Evangelhos, Judas beija Jesus, a multidão o prende, um discípulo corta a orelha de um servo e os discípulos fogem. Em Marcos 14,51-52, um jovem foge deixando o lençol nas mãos dos captores. Chattaway nota que a série mostra esse jovem fugindo, sem nudez.</p>",["bib_mc14","bib_mt26","chatt_s6e1"]],
+["texto","João 18: Malco e a orelha","<p>Em João 18,10-11, o servo cuja orelha Pedro corta é chamado Malco, e Jesus manda guardar a espada. Mateus, Marcos e Lucas não dão esse nome. Chattaway observa que a série mistura a versão de João, em que os guardas caem para trás, com outra tradição, e troca a ordem das falas.</p>",["bib_jo18","chatt_s6e1"]],
+["serie","Anjos aparecem em cena","<p>Segundo Chattaway, é a primeira vez que a série mostra anjos. Eles aparecem escuros e monocromáticos, e o texto questiona de onde vêm e por que correm, em vez de simplesmente aparecer. A Catholic World Report identifica as figuras azuis como legiões de anjos ligadas a Mateus 26,53.</p>",["chatt_s6e1","cwr_s6e1","bib_mt26"]],
+["serie","Cenas refeitas da temporada 5","<p>Chattaway observa que a cena de Nicodemos no Sinédrio é refeita e estendida além do ponto em que a 5ª temporada terminou. A cena do beijo de Judas também é regravada, com outras falas e novos planos.</p>",["chatt_s6e1"]],
+["serie","Maria e a oração pelo traidor","<p>A Catholic World Report destaca que Maria decide ir ao encontro do filho sem hesitar, o que quebra a indecisão dos discípulos. O texto também cita a oração dos discípulos, inclusive por Judas, e vê misericórdia no momento em que Natanael chora por ele.</p>",["cwr_s6e1"]],
+["serie","Recepção da crítica","<p>A Catholic World Report dá nota 4 de 5 ao episódio e o considera fiel às Escrituras, sem distorcê-las. A Pixel Twelve traz um guia informativo, sem avaliação. A Religion Unplugged elogia a temporada, mas não detalha os episódios 1 e 2.</p>",["cwr_s6e1","pixel_s6","rel_s6"]]
+],
+"fontes":{
+"cwr_s6e1":["Nick Olszyk, review do episódio 1 da 6ª temporada (Catholic World Report, 23/11/2026)","crítica · inglês","https://www.catholicworldreport.com/?p=508736"],
+"rel_s6":["Joseph Holmes, review da 6ª temporada (Religion Unplugged, 19/11/2026)","crítica · inglês","https://religionunplugged.com/news/the-chosen-season-6-modern-masterpiece-of-religious-art"],
+"pixel_s6":["Lane Mercer, guia dos três primeiros episódios da 6ª temporada (Pixel Twelve, 16/11/2026)","guia · inglês","https://pixeltwelve.com/articles/the-chosen-season-6-after-arrest-first-three-episodes"],
+"chatt_s6e1":["Peter T. Chattaway, “The Chosen – season six, episode one” (Substack)","blog · inglês","https://petertchattaway.substack.com/p/the-chosen-season-six-episode-one"],
+"bib_jo18":["Bíblia Online, João 18 (Almeida Corrigida Fiel)","Bíblia · português","https://www.bibliaonline.com.br/acf/jo/18"],
+"bib_mt26":["Bíblia Online, Mateus 26 (Almeida Corrigida Fiel)","Bíblia · português","https://www.bibliaonline.com.br/acf/mt/26"],
+"bib_mc14":["Bíblia Online, Marcos 14 (Almeida Corrigida Fiel)","Bíblia · português","https://www.bibliaonline.com.br/acf/mc/14"]
+}
+}

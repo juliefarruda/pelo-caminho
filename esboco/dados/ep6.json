@@ -1,0 +1,29 @@
+{"cenas":[
+["Mercado de Cafarnaum","Um leproso tenta vender suas ferramentas de pedreiro e é mandado embora por ser impuro.","cri"],
+["Conselho em Jerusalém","Nicodemos defende João Batista. Shmuel admite que mandou prender João, e o conselho o repreende.","cri"],
+["Estrada: Jesus manda Simão para casa","Jesus leva a mãe, Maria, em direção a Nazaré e pede que Simão volte antes com os outros.","cri"],
+["Cura do leproso na estrada","O leproso pede misericórdia, Jesus o cura e manda que ele se mostre ao sacerdote. A cena acontece numa estrada vazia, não numa cidade.","dif","Marcos 1,40-45"],
+["Telhado aberto e paralítico curado","Amigos abrem o telhado e descem o paralítico até Jesus, que perdoa seus pecados e manda ele levantar e andar.","dif","Marcos 2,1-12"],
+["Parábola dos servos com lâmpadas","Jesus ensina sobre servos acordados e prontos para abrir a porta quando o patrão voltar.","ok","Lucas 12,35-40"],
+["Ensino sobre oração e esmola","Jesus ensina a orar em segredo e a dar sem se exibir.","ok","Mateus 6,1-6"],
+["Parábola do fariseu e do cobrador de impostos","Jesus conta essa parábola para uma multidão que cresce e fica tensa.","ok","Lucas 18,9-14"],
+["Multidão e a torre que caiu","Jesus responde perguntas sobre uma torre que caiu em Siloé e ensina a multidão.","ok","Lucas 13,1-5"],
+["Posto de Mateus vazio","Mateus fica sozinho, sem clientes, e Gaio é mandado embora por causa de uma confusão no leste da cidade.","cri"],
+["Casa: leitura de Isaías","Jesus pede que Shmuel leia Isaías, e os dois discutem se Deus pode tomar forma humana.","cri"],
+["Mateus duvida do homem da praia","Mateus pergunta se foi enganado sobre o homem que viu na praia, e Simão manda ele para casa.","cri"]
+],
+"temas":[
+["serie|texto","Leproso numa estrada vazia","<p>Nos Evangelhos, o encontro com o leproso acontece numa cidade ou no meio de multidões. Na série, Jesus e poucos seguidores estão numa estrada vazia quando o leproso se aproxima. Chattaway também nota que João aparece segurando uma faca, um detalhe que ele acha um pouco estranho, mas historicamente possível.</p>",["filmchat6"]],
+["texto","Por que o leproso vivia afastado","<p>O livro de Levítico manda que a pessoa com lepra rasgue as roupas, deixe a cabeça descoberta, cubra o lábio e grite “Impuro, impuro”. Enquanto durasse a doença, ela morava sozinha, fora do acampamento. Isso ajuda a entender o peso da solidão dele.</p>",["biblia-lv13"]],
+["texto","Compaixão ou raiva?","<p>Na Bíblia em português, Marcos 1,41 diz que Jesus foi movido de grande compaixão. Chattaway explica que cópias antigas do texto variam, e algumas dizem que Jesus ficou indignado. A série escolheu compaixão, e o título do episódio segue essa escolha.</p>",["biblia-mc1","filmchat6"]],
+["serie","O telhado aberto","<p>Marcos 2,4 diz que os homens “descobriram o telhado” e fizeram um buraco. Na série, eles cavam e arrancam tábuas, e o paralítico desce segurando uma corda, não deitado no leito. Segundo Chattaway, isso deixa estranha a ordem de Jesus para ele levar o leito.</p>",["biblia-mc2","filmchat6"]],
+["serie","Dois milagres no mesmo dia","<p>A série junta a cura do leproso e a do paralítico no mesmo dia. Segundo Chattaway, os Evangelhos colocam a cura do paralítico dias depois, ou depois de atravessar o lago. A série também deixa sem resposta de quem é a casa.</p>",["filmchat6"]],
+["serie","Fariseus e a autoridade de Jesus","<p>Na série, os fariseus ficam de pé e não falam em voz alta, então Jesus responde às objeções deles. Shmuel questiona a autoridade de Jesus, uma pergunta que, segundo Chattaway, os Evangelhos colocam bem mais tarde na vida de Jesus.</p>",["filmchat6"]],
+["serie","A série mistura os Evangelhos","<p>Chattaway lista várias mudanças. A série apresenta essas curas como as primeiras de Jesus, embora Marcos já fale de outras curas antes. Ela também mistura ensinos de Mateus, Marcos e Lucas, e Chattaway questiona detalhes de tempo, como ir a Nazaré e voltar tão rápido.</p>",["filmchat6"]]
+],
+"fontes":{
+"filmchat6":["FilmChat, Peter T. Chattaway: “The Chosen — season one, episode six” (Patheos)","blog · inglês","https://www.patheos.com/blogs/filmchat/?p=65719"],
+"biblia-mc1":["Bíblia Almeida Corrigida Fiel, Marcos 1 (bibliaonline.com.br)","texto bíblico · português","https://www.bibliaonline.com.br/acf/mc/1"],
+"biblia-mc2":["Bíblia Almeida Corrigida Fiel, Marcos 2 (bibliaonline.com.br)","texto bíblico · português","https://www.bibliaonline.com.br/acf/mc/2"],
+"biblia-lv13":["Bíblia Almeida Corrigida Fiel, Levítico 13 (bibliaonline.com.br)","texto bíblico · português","https://www.bibliaonline.com.br/acf/lv/13"]
+}}

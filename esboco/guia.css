@@ -1,0 +1,72 @@
+.no-guia .topo,.no-guia .trilho,.no-guia .pe{display:none}
+.guia[hidden]{display:none}
+.guia{display:grid;gap:16px 24px;padding:24px 32px;height:calc(100dvh - 60px);grid-template-rows:auto minmax(0,1fr);grid-template-columns:268px minmax(0,1fr)}
+.guia[data-tela=lugares]{grid-template-columns:minmax(340px,440px) minmax(0,1fr)}
+.cabeca{grid-column:1/-1}
+.indice,.ficha,.mapa{background:#fff;border-radius:22px;box-shadow:var(--sombra);min-height:0}
+.indice{overflow:auto;padding:8px}
+.indice h3{margin:12px 8px 6px;font-size:.75rem;color:var(--cinza);font-weight:500}
+.indice button{display:flex;align-items:center;gap:11px;width:100%;text-align:left;padding:7px 8px;border-radius:12px}
+.indice button>span{width:42px;height:42px;border-radius:50%;overflow:hidden;flex:none}
+.indice b{font-weight:500;line-height:1.25}.indice small{display:block;color:var(--cinza);font-weight:400;font-size:.8125rem}
+.indice button:hover{background:#f6f6f6}
+.indice button.on{background:#161616;color:#fff}.indice button.on small{color:#c9c9c9}
+.ficha{overflow:auto;overscroll-behavior:contain}
+.quem{display:flex;gap:24px;align-items:center}
+.moldura{width:176px;flex:none}.moldura small{display:block;margin-top:8px;color:var(--cinza);font-size:.75rem;line-height:1.35}
+.inicial{display:grid;place-items:center;width:100%;height:100%;background:#eceaf6;color:#4b4573;font-style:normal;font-weight:500}
+.quem .inicial{font-size:4rem}
+.quem figure{width:176px;height:216px;border-radius:18px;overflow:hidden;flex:none;box-shadow:var(--sombra)}
+@media (max-width:560px){.quem{display:block}.moldura{margin-bottom:14px}}
+.miolo-ficha{padding:22px 26px 30px;max-width:980px}
+.miolo-ficha h2{font-size:1.75rem;line-height:1.2}
+.miolo-ficha h3{margin:22px 0 8px}
+.destaque{font-size:1.125rem;line-height:1.5;max-width:62ch;text-wrap:pretty}
+.destaque+.tema{margin-top:16px}
+.como{margin:-4px 0 14px;font-size:.875rem}
+.lados{margin-top:4px;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:0 28px}
+.tema summary small{display:block;color:var(--cinza);font-weight:400;font-size:.8125rem;margin-top:2px}
+.tema[open] .verso{font-size:1rem;margin-bottom:8px}
+.miniaturas{display:grid;grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:16px}
+.miniaturas button{text-align:left;align-self:start}
+.miniaturas span{display:block;height:120px;border-radius:14px;overflow:hidden;box-shadow:var(--sombra);margin-bottom:8px}
+.miniaturas b{display:block;font-weight:500;line-height:1.25}.miniaturas small{color:var(--cinza)}
+.mapa{padding:10px;overflow:hidden}
+.mapa svg{display:block;width:100%;height:100%;font-family:inherit}
+.agua-f{fill:#dcebf5}.rio{fill:none;stroke:#b9d6ea;stroke-width:3;stroke-linejoin:round}
+.mapa text{font-size:13px}
+.mapa .reg{fill:#8a8a8a;font-size:11px;letter-spacing:.18em}
+.mapa .agua{fill:#3f6c8c;font-size:11px}
+.pin{cursor:pointer;outline:none}
+.pin rect{fill:transparent}
+.pin circle{fill:#fff;stroke:#161616;stroke-width:2.5}
+.pin text{fill:#161616;font-weight:500;paint-order:stroke;stroke:#fff;stroke-width:3px}
+.pin:hover circle,.pin.on circle{fill:#161616}
+.pin.on text{font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.pin:focus-visible circle{stroke:#4343a0;stroke-width:5}
+@media (max-width:900px){
+  .guia,.guia[data-tela=lugares]{display:block;height:auto;padding:20px 18px 32px}
+  .cabeca{margin-bottom:14px}
+  .indice{display:flex;gap:6px;overflow-x:auto;margin-bottom:14px}
+  .indice h3{display:none}.indice button{width:auto;flex:none}
+  .ficha{overflow:visible}
+  .mapa{margin-bottom:14px}.mapa svg{height:auto}
+}
+.livro{max-width:66ch;line-height:1.65;margin:0 0 12px;text-wrap:pretty}
+.livro.item b{font-weight:600}
+.livro.marcado{background:#f1f0e8;border-radius:12px;padding:10px 12px;scroll-margin-top:14px}
+.marco{margin:26px 0 0;font-size:.75rem;letter-spacing:.14em;color:var(--cinza)}
+.sub-livro{font-size:.875rem;letter-spacing:.06em;line-height:1.4;max-width:62ch}
+.elo{text-decoration:underline;text-underline-offset:3px;font-weight:500}
+.indice i{flex:none;width:46px;text-align:center;font-style:normal;font-size:.8125rem;color:var(--cinza)}
+.indice button.on i{color:#c9c9c9}
+.indice[aria-label=Capítulos] b{font-size:.875rem}
+.miolo-ficha .passos{margin-top:28px}
+@media (max-width:900px){.indice[aria-label=Capítulos] b{white-space:nowrap}#modos{max-width:100%;overflow-x:auto}}
+
+.indice i.inicial{width:100%;font-size:1.125rem;color:#4b4573}
+.caps{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 6px}
+.caps button{min-width:36px;height:34px;border-radius:9px;background:#f0f0f0;font-size:.875rem;font-variant-numeric:tabular-nums}
+.caps button[aria-pressed=true]{background:#161616;color:#fff}
+.livro sup{color:var(--cinza);margin-right:2px}
+.indice[aria-label=Livros] button{padding-block:6px}

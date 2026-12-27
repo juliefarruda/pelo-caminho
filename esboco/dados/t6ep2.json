@@ -1,0 +1,33 @@
+{
+"cenas":[
+["Caifás e a neta","Caifás consola a neta, reza com ela e a põe para dormir, enquanto a menina diz ter medo dos homens lá fora.","cri"],
+["Malco traz notícias","Malco informa que os guardas trouxeram Jesus e conta que ele curou sua orelha. Caifás minimiza o fato e reafirma sua profecia.","cri"],
+["Malco e o sentimento sobrenatural","Malco admite ter sentido algo sobrenatural ao ser curado. Caifás responde com confiança na profecia e na estratégia política.","cri"],
+["Sacerdotes na casa de Caifás","Parentes e outros líderes religiosos discutem como a prisão pode ser vista pelo público e se devem se envolver.","cri"],
+["Mensagem de Pilatos","Max, oficial romano, transmite a posição de Pilatos, que não toma partido na prisão, e avisa que Roma acompanha o caso de perto.","cri"],
+["Interrogatório de Anás","Anás questiona Jesus sobre seus ensinamentos e seguidores. Jesus responde e recebe um golpe por isso. Os líderes concluem que precisam de um motivo para entregá-lo a Roma.","dif","João 18,19-24"],
+["Pedro, João e Judas","Pedro quer incitar a indignação popular. João fala com Malco e depois confronta Judas, que acredita que a prisão levará Jesus a se revelar como o Messias.","cri"],
+["Malco tira Judas dali","Malco manda Judas sair depressa para que Pedro não o encontre.","cri"],
+["Maria na estrada","As mulheres, lideradas por Maria, mãe de Jesus, encontram Matias, servo de Nicodemos. Ele diz que Jesus fica detido até o julgamento da manhã, mas Maria sente perigo e segue em frente.","cri"],
+["Recado aos apóstolos","Matias leva a palavra-código de Maria Madalena à casa de Lázaro e orienta os apóstolos a se esconderem na casa de Febe, em duplas, com Tomé sozinho.","cri"],
+["Malco escolhe João","Malco negocia a entrada de um discípulo em sua casa e escolhe João, e não Pedro.","dif","João 18,15-16"],
+["Encerramento","O episódio termina com música de encerramento, sem diálogo.","cri"]
+],
+"temas":[
+["serie","Anás e Caifás na mesma casa","<p>Chattaway explica que a série reorganiza o relato de João. O interrogatório de Anás acontece na casa de Caifás, então Anás não precisa enviar Jesus a Caifás como em João 18. Segundo o texto, o julgamento antes do amanhecer de Marcos e Mateus acontece na casa que Lucas também menciona.</p>",["chatt_s6e2","bib_jo18","bib_lc22"]],
+["texto","João 18: o interrogatório de Anás","<p>Em João 18,19-24, Anás interroga Jesus sobre seus discípulos e sua doutrina. Jesus responde que falou abertamente e manda perguntar aos que o ouviram. Um servo o esbofeteia, e Anás o envia a Caifás. Em 18,15-16, o outro discípulo, conhecido do sumo sacerdote, entra no pátio e leva Pedro para dentro.</p>",["bib_jo18"]],
+["texto","Marcos 14 e Mateus 26: julgamento de madrugada","<p>Marcos 14,53 e Mateus 26,57 colocam o julgamento de Jesus à noite, na casa do sumo sacerdote. Mateus 26,57-68 descreve as falsas acusações e as agressões. Lucas 22,66 fala de uma reunião depois do amanhecer. A série, segundo Chattaway, junta esses relatos num só lugar.</p>",["bib_mc14","bib_mt26","bib_lc22","chatt_s6e2"]],
+["serie","Malco oferece a entrada a João","<p>Segundo Chattaway, Malco oferece a João a entrada para assistir ao julgamento secreto diante da casa de Caifás. O texto também diz que Pedro e João ficam do lado de fora do pátio antes do julgamento começar, e que a série deixa os discípulos mais ativos e corajosos do que nos Evangelhos.</p>",["chatt_s6e2","chatt_notas3"]],
+["serie","Resumo da Pixel Twelve","<p>A Pixel Twelve resume o episódio: Anás interroga Jesus, enquanto as mulheres seguem para Jerusalém. O resumo descreve Jesus em silêncio, mas a transcrição mostra que ele responde ao interrogatório. O texto não faz críticas.</p>",["pixel_s6"]],
+["serie","Mulheres, Matias e a casa de Febe","<p>Chattaway descreve que Matias vai a Betânia, encontra os discípulos na casa de Lázaro e combina o retorno a Jerusalém. A Pixel Twelve diz que as mulheres seguem para a cidade no mesmo episódio.</p>",["chatt_s6e2","pixel_s6"]]
+],
+"fontes":{
+"chatt_s6e2":["Peter T. Chattaway, “The Chosen – season six, episode two” (Substack)","blog · inglês","https://petertchattaway.substack.com/p/the-chosen-season-six-episode-two"],
+"chatt_notas3":["Peter T. Chattaway, “The Chosen Season 6 – notes on three scenes” (Substack, parcialmente pago)","blog · inglês","https://petertchattaway.substack.com/p/the-chosen-season-6-notes-on-three"],
+"pixel_s6":["Lane Mercer, guia dos três primeiros episódios da 6ª temporada (Pixel Twelve, 16/11/2026)","guia · inglês","https://pixeltwelve.com/articles/the-chosen-season-6-after-arrest-first-three-episodes"],
+"bib_jo18":["Bíblia Online, João 18 (Almeida Corrigida Fiel)","Bíblia · português","https://www.bibliaonline.com.br/acf/jo/18"],
+"bib_mt26":["Bíblia Online, Mateus 26 (Almeida Corrigida Fiel)","Bíblia · português","https://www.bibliaonline.com.br/acf/mt/26"],
+"bib_mc14":["Bíblia Online, Marcos 14 (Almeida Corrigida Fiel)","Bíblia · português","https://www.bibliaonline.com.br/acf/mc/14"],
+"bib_lc22":["Bíblia Online, Lucas 22 (Almeida Corrigida Fiel)","Bíblia · português","https://www.bibliaonline.com.br/acf/lc/22"]
+}
+}

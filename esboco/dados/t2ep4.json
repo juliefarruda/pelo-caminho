@@ -1,0 +1,34 @@
+{
+"cenas":[
+["Treino zelota","Simon treina com os colegas zelotes no acampamento, enquanto Atticus, um oficial romano, observa de longe com ironia.","cri"],
+["Missão contra o magistrado","Simon recebe a ordem de matar o magistrado romano Rufus durante a Festa dos Tabernáculos, em Jerusalém.","cri"],
+["Yanni no mercado","Yanni tenta pregar à multidão no mercado de Jerusalém, mas desiste e sai irritado.","cri"],
+["Simon visita Jesse","Simon visita o irmão Jesse na Piscina de Betesda pela primeira vez desde que partiu. Os dois trocam acusações duras.","cri"],
+["Carta de despedida","Simon lembra a carta em que prometeu que, se Jesse ficasse de pé, saberia que o Messias havia chegado.","cri"],
+["Profecia sobre as nações","Na cabana, os discípulos e familiares discutem uma profecia sobre as nações celebrando a festa. Big James pergunta o que isso significaria.","cri"],
+["Checkpoint romano","Atticus repreende o soldado Linus por uma revista malfeita, e o substitui.","cri"],
+["Shmuel alerta sobre falsos profetas","No mercado, Shmuel alerta contra falsos profetas. Alguns discípulos se afastam ao reconhecer um fariseu.","cri"],
+["Plano no restaurante","Honi e Ithran descobrem que Rufus janta num restaurante ao fim do Shabbat e preparam uma ação na troca de guarda.","cri"],
+["Atticus descobre o plano","Atticus descobre o plano e orienta Petronius a manter a rotina de Rufus, para pegar o assassino em flagrante.","cri"],
+["Jesus cura Jesse","Jesus pergunta a Jesse se ele quer ser curado e manda que levante o colchão e ande. Jesse obedece.","dif","João 5,6-9"],
+["Fariseus criticam a cura","Yanni e outros fariseus criticam Jesse por carregar o colchão no Shabbat e prometem denunciar o curandeiro.","dif","João 5,10-16"],
+["Simon vê o irmão andar","Enquanto espera para atacar na Cidade Alta, Simon vê Jesse andando em sua direção. Os irmãos se reconciliam, e Atticus fica confuso.","cri"],
+["Vendedor, tumulto e incêndio","Honi acusa um comerciante de fraude, o tumulto cresce e um incêndio começa.","cri"],
+["Mateus pergunta sobre o Shabbat","Mateus pergunta a Jesus sobre a cura no Shabbat. Jesus responde que às vezes é preciso agitar a água.","dif","João 5,9-16"]
+],
+"temas":[
+["serie","Jesse e a esperança de cura","<p>Jesse ficou paralítico ainda menino, numa queda de uma árvore, e passou décadas esperando cura. O prólogo do episódio, sem diálogo, mostra esses anos com cortes rápidos. Para Chattaway, a história de Jesse é o centro emocional do episódio, e o tanque é o lugar onde ele perde a esperança.</p>",["substack4","telltale4"]],
+["serie","O tanque de Betesda e a magia","<p>Chattaway lê o tanque como crítica à magia e à superstição. Jesus cura Jesse sem que ele precise da água. O versículo João 5,4, sobre o anjo que agitava a água, não aparece nas traduções modernas, e a série só menciona a ideia, que ninguém leva a sério.</p>",["substack4"]],
+["texto","João 5: cura no tanque e no sábado","<p>Em João 5,1-16, um homem está enfermo há 38 anos junto ao tanque de Betesda. Jesus pergunta se ele quer ficar são e o cura. Os judeus criticam porque era sábado e não era lícito carregar o leito. A série repete essa parte, mas acrescenta o irmão Simon e a trama dos zelotes.</p>",["bib_jo5"]],
+["serie","Simão, o zelote","<p>Os Evangelhos citam Simão só nas listas dos doze discípulos. A série o transforma num revolucionário que planeja matar um magistrado romano. Chattaway nota que essa leitura é debatida entre os estudiosos, e a Wikipédia resume o episódio como o encontro dos dois irmãos.</p>",["substack4","wiki_lista"]],
+["serie","Plano de assassinato e liberdade criativa","<p>O Tell-Tale TV critica a liberdade criativa excessiva, sobretudo a trama do assassino, que o crítico não reconhece nas Escrituras. Ele também acha alguns momentos emocionais clichês, embora reconheça que funcionam.</p>",["telltale4"]],
+["serie","Como a crítica recebeu o episódio","<p>O Tell-Tale TV considera o ritmo e a relação entre os irmãos muito bem construídos, e chama o episódio de o melhor da temporada até ali. Já o episódio 3, segundo a mesma crítica, foi o primeiro com desenvolvimento real de personagens.</p>",["telltale4","telltale3"]]
+],
+"fontes":{
+"substack4":["Peter T. Chattaway, “The Chosen – season two, episode four” (Substack)","blog · inglês","https://petertchattaway.substack.com/p/the-chosen-season-two-episode-four"],
+"telltale3":["Tell-Tale TV, review de “The Chosen” S2E3 (Matthew 4:24)","crítica · inglês","https://telltaletv.com/2023/09/the-chosen-season-2-episode-3-review-matthew-424/"],
+"telltale4":["Tell-Tale TV, review de “The Chosen” S2E4 (The Perfect Opportunity)","crítica · inglês","https://telltaletv.com/2023/10/the-chosen-season-2-episode-4-review-the-perfect-opportunity/"],
+"wiki_lista":["Lista de episódios de The Chosen (Wikipédia, em inglês)","enciclopédia · inglês","https://en.wikipedia.org/wiki/List_of_The_Chosen_episodes"],
+"bib_jo5":["Bíblia Online, João 5 (Almeida Corrigida Fiel)","Bíblia · português","https://www.bibliaonline.com.br/acf/jo/5"]
+}
+}

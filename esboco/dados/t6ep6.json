@@ -1,0 +1,156 @@
+{
+ "cenas": [
+  [
+   "Aula sobre a crucificação",
+   "Quintus, rebaixado a centurião, assiste a uma aula sobre como supervisionar execuções. Na demonstração, um pirata é crucificado, e Quintus é avisado de que será o primeiro a agir.",
+   "cri"
+  ],
+  [
+   "Zee levado à casa de Marcos",
+   "Os discípulos levam Zee, gravemente ferido, para a casa de Marcos. O médico Lucas, de Antioquia, cuida dele, e Tomé questiona se é seguro confiar num gentio.",
+   "cri"
+  ],
+  [
+   "Quintus manda flagelar",
+   "Quintus confronta Jesus, diz que vai apreciar a tarefa e ordena que os soldados se revezem no açoite.",
+   "dif",
+   "Mateus 27,26"
+  ],
+  [
+   "Rufus culpa Jesus pelas aves",
+   "Rufus, filho de Simão, culpa Jesus pelas aves soltas no Templo, e Tamar o confronta com firmeza.",
+   "cri",
+   ""
+  ],
+  [
+   "Zombaria dos soldados",
+   "Os soldados vestem Jesus com um manto púrpura, dão-Lhe um cetro e uma coroa, e zombam d'Ele como rei dos judeus.",
+   "ok",
+   "Mateus 27,27-31"
+  ],
+  [
+   "Kafni e a acusação sobre Ramah",
+   "Jesus é levado para fora sob gritos. Kafni o chama de feiticeiro enganador, e uma voz acusa Quintus de ter matado Ramah, uma morte de civil que não aparece nos Evangelhos.",
+   "cri"
+  ],
+  [
+   "Maria e o versículo da infância",
+   "Jesus recita para Maria um versículo que ela Lhe ensinou quando criança, na fuga para o Egito. O trecho fala das asas da manhã e da mão que guia, e corresponde ao Salmo 139,9-10.",
+   "cri"
+  ],
+  [
+   "Simão carrega a cruz",
+   "Quintus obriga Simão a carregar a viga da cruz, com medo de que Jesus morra antes de chegar ao alto. Na série, Simão é apresentado como um homem ligado aos comerciantes do Templo.",
+   "dif",
+   "Mateus 27,32"
+  ],
+  [
+   "Palavras às mulheres de Jerusalém",
+   "Jesus pede às mulheres que chorem por si mesmas e pelos filhos, e não por Ele.",
+   "ok",
+   "Lucas 23,27-31"
+  ],
+  [
+   "Placa na cruz e o filho de Pilatos",
+   "Pilatos manda escrever o motivo da condenação em três línguas. Um filho dele pede outro caminho, mas Pilatos responde que só pode haver um Rei dos Judeus.",
+   "dif",
+   "João 19,19-22"
+  ],
+  [
+   "Rumo ao alto",
+   "Jesus é conduzido para o alto. A cena termina sem mostrar a crucificação, com música ao final.",
+   "ok",
+   "João 19,17"
+  ]
+ ],
+ "temas": [
+  [
+   "serie",
+   "A flagelação e a crueldade dos soldados",
+   "<p>A reportagem do Cinemaholic diz que Jesus é açoitado em público, diante de discípulos e de sua mãe, Maria, e que Quintus é o primeiro a usar o chicote. Depois, os soldados fazem uma paródia de coroação. O SuperPouvoir descreve a mesma cena e acrescenta que Quintus aproveita a oportunidade para exercer poder sobre um homem que despreza.</p>",
+   [
+    "cin6",
+    "sup6"
+   ]
+  ],
+  [
+   "texto",
+   "João 19: Pilatos, a placa e a condenação",
+   "<p>Em João 19,1-16, Pilatos manda açoitar Jesus, os soldados o ridicularizam com a coroa de espinhos e a veste de púrpura, e Pilatos o entrega para ser crucificado. Em 19,19-22, Pilatos manda escrever a placa em hebraico, grego e latim, e recusa mudá-la. A série mantém essa ideia, mas cria um diálogo com o filho de Pilatos.</p>",
+   [
+    "bib_jo19"
+   ]
+  ],
+  [
+   "texto",
+   "Mateus 27: Simão de Cirene",
+   "<p>Em Mateus 27,32, os soldados encontram um cireneu chamado Simão e o obrigam a carregar a cruz de Jesus. O Evangelho não diz mais nada sobre ele naquele momento. A série mantém o gesto, mas o apresenta com outra história.</p>",
+   [
+    "bib_mt27"
+   ]
+  ],
+  [
+   "serie",
+   "Simão de Cirene e sua família",
+   "<p>Peter Chattaway observa que Marcos é o único Evangelho que nomeia os filhos de Simão, Alexandre e Rufo (Marcos 15,21). Ele diz que isso sugere uma comunidade que conhecia a família. A série apresenta um filho adulto chamado Rufo, o que aparece também no episódio 6.</p>",
+   [
+    "substack_simon",
+    "sup6"
+   ]
+  ],
+  [
+   "serie",
+   "Por que a flagelação seria classificação R",
+   "<p>Chattaway, num post sobre o filme The Chosen: Crucifixion, diz que o episódio 6 já seria classificação R se fosse lançado como filme, embora no Canadá o Prime Video o tenha como 13+. Ele também cita que o diretor Dallas Jenkins acha a classificação R apropriada para a cena da crucificação.</p>",
+   [
+    "substack_r"
+   ]
+  ],
+  [
+   "serie",
+   "Da prisão ao Gólgota",
+   "<p>A Wikipédia resume o episódio como a caminhada de Jesus pelas ruas de Jerusalém até cair de exaustão, com Simão de Cirene obrigado a ajudá-lo. O episódio termina com Jesus chegando ao Gólgota com dois criminosos condenados. O SuperPouvoir diz que a crucificação em si será mostrada no filme The Chosen: Crucifixion.</p>",
+   [
+    "wiki_lista",
+    "sup6"
+   ]
+  ]
+ ],
+ "fontes": {
+  "cin6": [
+   "The Cinemaholic, recap da 6ª temporada, episódio 6 (“The Flagellation of Jesus”)",
+   "reportagem · inglês",
+   "https://thecinemaholic.com/the-chosen-s6-ep6-recap/"
+  ],
+  "sup6": [
+   "SuperPouvoir, resumo do episódio 6 da 6ª temporada",
+   "reportagem · francês",
+   "https://www.superpouvoir.com/the-chosen-saison-6-episode-6-resume/"
+  ],
+  "bib_jo19": [
+   "Bíblia Online, João 19 (Almeida Corrigida Fiel)",
+   "Bíblia · português",
+   "https://www.bibliaonline.com.br/acf/jo/19"
+  ],
+  "bib_mt27": [
+   "Bíblia Online, Mateus 27 (Almeida Corrigida Fiel)",
+   "Bíblia · português",
+   "https://www.bibliaonline.com.br/acf/mt/27"
+  ],
+  "substack_simon": [
+   "Peter T. Chattaway, “Simon of Cyrene and his family: three films” (Substack)",
+   "blog · inglês",
+   "https://petertchattaway.substack.com/p/simon-of-cyrene-and-his-family-three"
+  ],
+  "substack_r": [
+   "Peter T. Chattaway, “Will The Chosen Crucifixion be rated R?” (Substack)",
+   "blog · inglês",
+   "https://petertchattaway.substack.com/p/will-the-chosen-crucifixion-be-rated"
+  ],
+  "wiki_lista": [
+   "Lista de episódios de The Chosen (Wikipédia, em inglês)",
+   "enciclopédia · inglês",
+   "https://en.wikipedia.org/wiki/List_of_The_Chosen_episodes"
+  ]
+ }
+}

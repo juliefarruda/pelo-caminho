@@ -1,0 +1,41 @@
+{
+"cenas":[
+["Shabat em família","Uma família judia celebra o Shabat. A avó, os netos e os pais conversam sobre o dia e rezam antes de abençoar o vinho.","cri"],
+["Maria trança cabelos no mercado","No mercado de Cafarnaum, Maria aprende de novo a trançar cabelos e a fazer pão com outras mulheres.","cri","Lucas 8,2"],
+["Maria compra flores","Com pressa, Maria compra flores no mercado e pede desculpas a quem esbarra.","cri"],
+["Mateus pede audiência com Quintus","No palácio romano, Mateus força a passagem pelo guarda Gaio e insiste em falar com Quintus, que ignora os avisos.","cri","Mateus 9,9-11"],
+["Mateus denuncia Simão","Mateus conta a Quintus as dívidas de Simão e desconfia dele. Quintus perdoa as dívidas dos dois irmãos e sugere uma missão especial.","cri"],
+["Simão paga bebidas na taverna","Na taverna O Martelo, Simão paga rodadas e joga com comerciantes. André o avisa que os homens que ele vai trair são parentes deles.","cri"],
+["Simão e André vigiam o porto","À noite, os dois irmãos veem barcos sendo descarregados e concluem que uma tripulação vai navegar no sábado. Discutem a traição.","cri"],
+["Conselho convoca Nicodemos","No conselho judaico, Shmuel conta que a mulher da Ala Vermelha foi curada. Nicodemos pede para investigar em particular antes de qualquer processo formal.","cri"],
+["Nicodemos interroga Maria no mercado","No fim da tarde, Maria diz que foi curada por alguém que a chamou pelo nome e que ainda não é hora de todos saberem. Nicodemos sai sem resposta.","cri","João 3,1-2"],
+["Gaio salva Mateus da multidão","Na rua, a multidão se volta contra Mateus, e Gaio o defende. Mateus admite que o pai o deserdou.","cri"],
+["Simão avisa Eden que vai trabalhar","Em casa, Simão diz que precisa trabalhar naquela noite. Eden deixa, mas avisa que da próxima vez ele vai ouvir.","cri"],
+["Zohara pede um jantar","Zohara pede que Nicodemos conduza um jantar de Shabat para colegas que o admiram. Ele hesita.","cri"],
+["Maria se prepara para o jantar","Maria recebe as velas de Shabat e corre para arrumar a casa e fazer o pão antes do pôr do sol.","cri"],
+["Nicodemos reconhece Maria","Na porta da casa de Maria, Nicodemos diz que a atendeu antes. Maria fica com medo, recusa o nome Lilith e conta de novo a cura.","cri","Lucas 8,2"],
+["Manhã de Shabat com Eden","Na cozinha, Eden confronta Simão pela pesca da noite e pela renda perdida. Ele admite a dificuldade, mas evita explicar.","cri"],
+["Casa de Nicodemos com Zohara","Zohara mostra uma mesa dourada e uma tapeçaria sobre a época dos Macabeus. Conversam sobre a opressão grega e sobre quem hoje impede o culto judaico.","cri"],
+["Convidados chegam à casa de Nicodemos","Os convidados, entre eles a esposa do rabino, cumprimentam Nicodemos com honra. Pedem que ele conduza as bênçãos do Shabat.","cri"],
+["Jantar de Maria","Os convidados brincam sobre a comida e o lugar vazio à mesa. Nicodemos entra, e Jesus chega por último. Jesus pede que Maria conduza as bênçãos e a orienta.","cri"],
+["Simão vai ao mar","Simão vai até a praia para encontrar a tripulação.","dif","Lucas 5,1-11"]
+],
+"temas":[
+["serie","Os jantares de Shabat","<p>Na série, quatro casas se preparam para o Shabat. Maria recebe pela primeira vez há muito tempo; Nicodemos faz um jantar luxuoso e político; Simão sai cedo para pescar, e André vai ao jantar dele com a esposa; Mateus come sozinho. Segundo o FilmChat, Jesus vai ao jantar de Maria com dois discípulos.</p>",["filmchat2","wiki_lista"]],
+["serie","Mateus sozinho","<p>A série mostra Mateus rejeitado pelos romanos e pelos judeus. Ele apanha, o pai o deserdou e ele janta com um cachorro de rua, segundo o FilmChat. A Wikipédia diz que ele pula o jantar da família.</p>",["filmchat2","wiki_lista"]],
+["serie","Maria conduz as orações","<p>Jesus pede que Maria leia as orações do Shabat, tarefa que, segundo o FilmChat, normalmente caberia a um homem. No Evangelho, Maria aparece entre as mulheres que seguiam Jesus, em Lucas 8,2-3.</p>",["filmchat2","bib_lc8"]],
+["texto","O que é o Shabat","<p>Shabat é o dia de descanso do judaísmo, do pôr do sol de sexta até o sábado à noite. A família acende velas, abençoa o vinho (kiddush) e come pão trançado (chalá). Ele está ligado aos Dez Mandamentos, em Êxodo 20,8-11. Segundo o FilmChat, a oração à mulher virtuosa (Provérbios 31) só entrou nas orações de sexta à noite no século 17, e o kiddush pode vir do século 3 ao 5. Ou seja, a série passa uma tradição mais antiga do que ela é.</p>",["wiki_shabbat","filmchat2"]],
+["texto","Jesus e o convite a Zaqueu","<p>Em Lucas 19,1-10, Jesus chama Zaqueu, chefe dos cobradores de impostos, pelo nome e diz que vai à casa dele. Zaqueu promete dar metade dos bens aos pobres e devolver quatro vezes o que tirou de alguém. O FilmChat compara a hesitação de Jesus na porta de Maria com esse convite confiante.</p>",["bib_lc19","filmchat2"]],
+["serie","André e a casa de Simão","<p>Na série, André vai ao jantar de Simão e da esposa Eden. O FilmChat diz que isso faz sentido porque Marcos 1,29 indica que os dois dividiam casa em Cafarnaum.</p>",["filmchat2"]],
+["serie","Simão pesca no sábado","<p>Simão quebra o sábado para pescar e deixa Eden em casa. Ela cobra o sumiço e a renda perdida. Em Lucas 5,1-11 há uma pesca milagrosa, mas o texto não fala em sábado. O FilmChat diz que o episódio termina com Simão na praia da Galileia quando soldados romanos se aproximam.</p>",["filmchat2","bib_lc5"]],
+["texto","Maria não sabe quem a curou","<p>Na série, Maria diz que não sabe quem a curou e que ainda não é hora de todos saberem. O FilmChat compara isso com o cego curado de João 9 e com o segredo que Jesus pede em vários momentos dos Evangelhos.</p>",["filmchat2"]]
+],
+"fontes":{
+"filmchat2":["FilmChat, “Season 1, Episode 2 — ‘Shabbat’” (Peter T. Chattaway, Patheos)","blog · inglês","https://www.patheos.com/blogs/filmchat/?p=64364"],
+"wiki_lista":["Lista de episódios de The Chosen (Wikipédia, em inglês)","enciclopédia · inglês","https://en.wikipedia.org/wiki/List_of_The_Chosen_episodes"],
+"wiki_shabbat":["Shabbat (Wikipédia, em inglês)","enciclopédia · inglês","https://en.wikipedia.org/wiki/Shabbat"],
+"bib_lc8":["Bíblia Online, Lucas 8 (Almeida Corrigida Fiel)","Bíblia · português","https://www.bibliaonline.com.br/acf/lc/8"],
+"bib_lc5":["Bíblia Online, Lucas 5 (Almeida Corrigida Fiel)","Bíblia · português","https://www.bibliaonline.com.br/acf/lc/5"],
+"bib_lc19":["Bíblia Online, Lucas 19 (Almeida Corrigida Fiel)","Bíblia · português","https://www.bibliaonline.com.br/acf/lc/19"]
+}
+}

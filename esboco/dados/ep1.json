@@ -1,0 +1,46 @@
+{
+"cenas":[
+["Pai conforta a filha","Em casa, à noite, uma menina com medo não consegue dormir. O pai a acalma lembrando uma promessa de proteção de Deus.","cri"],
+["Lilith tem uma crise","No Bairro Vermelho, Lilith tem uma crise violenta. Um homem assustado foge e diz que ela tem demônios dentro dela.","cri","Lucas 8,2"],
+["Nicodemos e Quintus na estrada","Perto de Cafarnaum, o oficial romano Quintus para a carruagem de Nicodemos e pede ajuda para cobrar impostos atrasados.","cri","João 3,1-2"],
+["Mateus atravessa o mercado a pé","O motorista se recusa a levar Mateus pelo mercado lotado. Mateus desce e segue a pé, desprezado pelo povo.","cri","Mateus 9,9-11"],
+["Nicodemos discursa na sinagoga","Na sala da Torá, Nicodemos condena a pesca no sábado. Um centurião romano o interrompe e manda que ele vá ao Bairro Vermelho.","cri"],
+["Multidão zomba de Mateus","No mercado, as pessoas xingam Mateus, e um homem pergunta se ele é o Messias. O guarda Gaio o tira dali.","cri"],
+["Nicodemos aceita ajudar Lilith","Na casa de Rivka, Nicodemos concorda, a contragosto, em ajudar Lilith. Ele diz que é uma exceção e não um instrumento de Roma.","cri"],
+["Simão e Jehosaphat apostam","Numa praça cheia, Simão briga com o cunhado Jehosaphat por dinheiro. André entra na briga, e os dois perdem a aposta.","cri"],
+["Simão decide pescar no sábado","Simão e André conversam sobre as dívidas. Simão decide sair para pescar quando começar o sábado, e André discorda.","dif","Lucas 5,1-11"],
+["Exorcismo fracassado de Nicodemos","Na casa de Rivka, Nicodemos tenta expulsar os demônios de Lilith com nomes e poderes sagrados. Os demônios zombam dele, e ele foge com medo.","cri","Marcos 5,1-20"],
+["Simão e Eden em casa","Eden cobra de Simão a briga e as histórias dos irmãos. Eles fazem as pazes, mas Simão esconde os planos de pesca.","cri"],
+["Lilith relembra o pai","No quarto, Lilith se lembra da infância e da oração do pai, que ela repete com medo.","cri"],
+["Nicodemos e Zohara em casa","Zohara briga com Nicodemos pelo exorcismo e pede que ele fique no ensino. Ele admite que só Deus poderia ter expulsado os demônios.","cri"],
+["Taverna de Sol","Sol e os amigos tentam consolar Lilith, que piora. Ela entrega uma lembrança ao sobrinho de Sol e diz que precisa fazer algo.","cri"],
+["Nicodemos na sinagoga","Nicodemos diz ao povo que almas como a de Lilith estão além da ajuda humana.","cri"],
+["Simão propõe acordo a Mateus","Na praia do mar da Galileia, Simão oferece espionar barcos de comerciantes que pescam no sábado, em troca do perdão das dívidas dele e do irmão. André chama isso de traição.","cri"],
+["Cobrança dos irmãos","Na cabine de impostos, Simão alega um acerto com Quintus. Mateus quer confirmar antes de aceitar.","cri"],
+["Frota pescando no sábado","Na praia, Simão conta que não pescou nada e viu uma frota de comerciantes pescando no sábado. Quintus aparece e confirma o acordo.","cri","Lucas 5,4-7"],
+["Lilith é chamada pelo nome","Numa taverna, à noite, Lilith rejeita Sol e tenta sair. Alguém a chama pelo nome de nascimento e repete a oração do pai; ela chora e fica livre.","dif","João 20,16"]
+],
+"temas":[
+["serie","Por que Maria é chamada de Lilith","<p>Na série, os vizinhos chamam Maria Madalena de “Lilith”. Lilith é uma figura da tradição judaica, que dizem ter sido a primeira esposa de Adão. Nos Evangelhos ninguém chama Maria assim, então esse nome é criação da série.</p>",["filmchat1","wiki_lista"]],
+["serie","O passado de Maria","<p>A série mostra Maria como mulher que sofreu abusos e foi marginalizada. O Evangelho de Lucas só diz que ela tinha sido libertada de sete demônios. A ideia de que ela era prostituta vem de uma homilia do papa Gregório I, em 591, e não tem base na Bíblia, segundo a Wikipédia.</p>",["filmchat1","wiki_maria","bib_lc8"]],
+["serie","Eden, a esposa de Simão","<p>O Evangelho não dá nome à esposa de Simão, que depois vira Pedro. A série a chama de Eden e dá a ela irmãos, que viram cunhados de Pedro. Segundo o FilmChat, 1 Coríntios 9,5 sugere que Simão era casado, e o blog elogia a série por mostrar um discípulo casado.</p>",["filmchat1"]],
+["serie","O acordo de Simão com Quintus","<p>Na série, Simão aceita espionar barcos que pescam no sábado para perdoar as dívidas dele e do irmão. Em Lucas 5, ele pesca com Jesus, mas a traição aos colegas é criação da série. O FilmChat diz que Simão mente para Mateus sobre esse acordo.</p>",["filmchat1","wiki_lista","bib_lc5"]],
+["texto","Por que os cobradores de impostos eram malvistos","<p>Mateus era cobrador de impostos, e a série o mostra como traidor do próprio povo. Em Mateus 9,9-11, Jesus chama Mateus, que estava na coletoria, e depois janta com cobradores e pecadores, o que incomoda os fariseus.</p>",["bib_mt9","wiki_lista"]],
+["texto","Quem é Nicodemos","<p>Nicodemos é fariseu e mestre da Lei, uma liderança judaica. Em João 3,1-2 ele vai de noite falar com Jesus e reconhece que Deus está com ele. Na série, ele tenta um exorcismo que não dá certo, e o FilmChat nota que as fórmulas dele não batem com práticas judaicas conhecidas.</p>",["bib_jo3","filmchat1"]],
+["texto","Exorcismo no Evangelho","<p>Em Marcos 5,1-20, Jesus liberta um homem com muitos espíritos impuros. Quando perguntado o nome, o espírito responde “Legião”, e os demônios entram numa manada de porcos que se afoga no mar. Na série, quem tenta é Nicodemos, e falha; no Evangelho, quem expulsa é Jesus.</p>",["bib_mc5"]],
+["texto","“Chamei-te pelo teu nome”","<p>Isaías 43,1 diz que Deus chama o povo pelo nome: “chamei-te pelo teu nome, tu és meu”. Segundo o FilmChat, o episódio começa e termina com esse versículo. Na série, o pai ensina a frase a Maria menina, e Jesus a repete para ela no fim.</p>",["bib_is43","filmchat1"]],
+["texto","Jesus chama Maria pelo nome","<p>Em João 20,16, depois da ressurreição, Jesus chama “Maria!” e ela o reconhece. Na série a cena vem antes, na taverna. A transcrição resumida fala de um “estranho”, mas a Wikipédia e o FilmChat dizem que é Jesus, então as fontes não batem nesse ponto.</p>",["bib_jo20","wiki_lista","filmchat1"]]
+],
+"fontes":{
+"filmchat1":["FilmChat, “The Chosen — season one, episode one” (Peter T. Chattaway, Patheos)","blog · inglês","https://www.patheos.com/blogs/filmchat/?p=63964"],
+"wiki_lista":["Lista de episódios de The Chosen (Wikipédia, em inglês)","enciclopédia · inglês","https://en.wikipedia.org/wiki/List_of_The_Chosen_episodes"],
+"wiki_maria":["Maria Madalena (Wikipédia, em inglês)","enciclopédia · inglês","https://en.wikipedia.org/wiki/Mary_Magdalene"],
+"bib_lc8":["Bíblia Online, Lucas 8 (Almeida Corrigida Fiel)","Bíblia · português","https://www.bibliaonline.com.br/acf/lc/8"],
+"bib_lc5":["Bíblia Online, Lucas 5 (Almeida Corrigida Fiel)","Bíblia · português","https://www.bibliaonline.com.br/acf/lc/5"],
+"bib_mt9":["Bíblia Online, Mateus 9 (Almeida Corrigida Fiel)","Bíblia · português","https://www.bibliaonline.com.br/acf/mt/9"],
+"bib_jo3":["Bíblia Online, João 3 (Almeida Corrigida Fiel)","Bíblia · português","https://www.bibliaonline.com.br/acf/jo/3"],
+"bib_mc5":["Bíblia Online, Marcos 5 (Almeida Corrigida Fiel)","Bíblia · português","https://www.bibliaonline.com.br/acf/mc/5"],
+"bib_is43":["Bíblia Online, Isaías 43 (Almeida Corrigida Fiel)","Bíblia · português","https://www.bibliaonline.com.br/acf/is/43"],
+"bib_jo20":["Bíblia Online, João 20 (Almeida Corrigida Fiel)","Bíblia · português","https://www.bibliaonline.com.br/acf/jo/20"]
+}
+}

@@ -1,0 +1,44 @@
+{
+"cenas":[
+["Shiva de Big James","Depois da morte de Big James, João pede a Simão, Natanael, André, Mateus e Maria que contem o que lembram de Jesus para o livro que ele quer escrever.","cri"],
+["Lembranças do primeiro encontro","Simão conta como conheceu Jesus. As lembranças passam por João Batista e pelo convite de Filipe: “vem, e vê”.","dif","João 1,29-46"],
+["João pensa por onde começar","Enquanto discutem o começo do relato, João cogita começar pelo Gênesis, ou até antes dele.","cri"],
+["Chuva e trovões","Depois da conversa, a noite fica chuvosa e Maria e João lembram de uma frase de Jesus sobre palavras que não vão passar.","cri"],
+["Noite chuvosa sem diálogo","Uma canção acompanha imagens da noite chuvosa, sem falas.","cri"],
+["Campo de Melech em Sicar","João e Big James trabalham para limpar e plantar o campo de Melech, em Sicar, enquanto os outros tentam acompanhar Jesus na cidade.","cri"],
+["Viagem de Ramá, Tomé e Kafni","Ramá guia o caminho. Kafni discute a rota e se opõe à viagem da filha, que sai com um grupo de homens.","cri"],
+["Multidão em Sicar","Mateus faz contas sobre quantos homens ainda precisam ser alcançados. Jesus desaparece da casa, e Simão organiza a busca.","cri"],
+["Busca pelas ruas","Os discípulos procuram Jesus em ruas e mercados e recebem pistas dos moradores.","cri"],
+["Fotina chama os discípulos ao poço","Fotina leva os discípulos ao encontro de Jesus, que está com a mulher samaritana junto ao poço.","dif","João 4,1-42"],
+["Pastor e ovelha perdida","Jesus conta à multidão a parábola da ovelha perdida. Um pastor está presente entre as pessoas.","ok","Lucas 15,3-7"],
+["Kafni conversa com Jesus","Kafni diz que não pode dar fé nem devoção, só honestidade, e pede a Tomé que proteja Ramá. Há uma menção ao episódio de Caná.","cri"],
+["Convite para a casa de Melech","Jesus pede aos discípulos que comprem comida para um jantar com Melech, o samaritano cujo campo foi limpo por João e Big James.","cri"],
+["Melech confessa","No jantar, Melech confessa que quebrou a perna ao fugir a cavalo depois de atacar um judeu na estrada para Jericó. Jesus garante que o homem sobreviveu.","dif","Lucas 10,30-37"],
+["Melech é curado","Na manhã seguinte, Melech acorda curado, e a família comemora. Jesus diz a João que um dia os discípulos farão obras ainda maiores.","cri"],
+["Quem procura encontra","Jesus ensina que quem procura encontra. Os discípulos discutem o que isso significa.","ok","Mateus 7,7"],
+["Plano de João e Big James","João e Big James propõem um roteiro de um mês de ministério. Os outros se recusam a votar e discutem quem lidera.","cri"],
+["Samaritanos cospem nos discípulos","Os samaritanos cospem nos discípulos. João e Big James pedem a Jesus que faça descer fogo do céu.","dif","Lucas 9,51-56"],
+["Filhos do Trovão","Jesus repreende a arrogância dos dois, explica o propósito da missão e lhes dá o apelido de “Filhos do Trovão”.","ok","Marcos 3,17"],
+["Leitura na sinagoga de Sicar","O sacerdote Gérson convida Jesus a ler a Torá. Jesus lê Gênesis, e depois João recita o início do próprio Evangelho, com trovões ao fundo.","dif","João 1,1-5"]
+],
+"temas":[
+["serie","Disputa por posição entre os discípulos","<p>Segundo a análise de Peter Chattaway, Tiago e João tentam definir a agenda do grupo, o que irrita Simão. Chattaway liga essa cena ao retrato dos discípulos nos Evangelhos, que disputam posição entre si.</p>",["chattaway_s2e1"]],
+["serie","O “amor especial” de Jesus por João","<p>O episódio mostra João, já velho, ainda falando do amor especial de Jesus por ele. Chattaway nota que os Evangelhos destacam João entre os três discípulos mais próximos, mas vê nessa insistência um resto da antiga competição.</p>",["chattaway_s2e1"]],
+["texto","Jesus fica dois dias em Samaria","<p>Em João 4,40, Jesus fica dois dias na cidade samaritana de Sicar. Segundo Chattaway, o episódio sugere uma estadia mais longa do que o Evangelho indica.</p>",["bib_jo4","chattaway_s2e1"]],
+["texto","Os “Filhos do Trovão”","<p>Em Marcos 3,17, Jesus dá aos irmãos Tiago e João o apelido de “Boanerges”, que o próprio texto traduz como “filhos do trovão”. A série usa esse apelido como ponto de partida para a cena da arrogância dos dois.</p>",["bib_mc3"]],
+["texto","Os samaritanos em Lucas 9","<p>Em Lucas 9,51-56, uma aldeia samaritana recusa hospitalidade a Jesus, e os discípulos querem que caia fogo do céu. Na série, a hostilidade vem de poucas pessoas que atiram pedras do lado de fora da cidade, e Jesus é bem recebido em toda a cidade. Chattaway considera isso uma inversão do texto.</p>",["bib_lc9","chattaway_s2e1"]],
+["texto","O bom samaritano virado do avesso","<p>A parábola de Lucas 10,25-37 tem um samaritano que ajuda um homem ferido na estrada. Na série, Melech é um dos assaltantes, o que, segundo Chattaway, complica o sentido original da parábola.</p>",["bib_lc10","chattaway_s2e1"]],
+["texto","A ovelha perdida em Lucas 15","<p>Em Lucas 15,3-7, Jesus conta a parábola de um pastor que deixa noventa e nove ovelhas para buscar a que se perdeu, e depois celebra quando a encontra. A série dramatiza a parábola com um pastor entre a multidão, e Chattaway a aproxima da versão de Lucas por causa da ênfase na festa.</p>",["bib_lc15","chattaway_s2e1"]],
+["serie","Anacronismos e a data do Evangelho de João","<p>Chattaway aponta expressões e objetos que não combinam com o século I, como frações decimais e a oração <em>Modeh Ani</em>, que só aparece por escrito no século 16. Ele também nota que o episódio mostra João escrevendo nos anos 40, enquanto a maioria dos estudiosos data o Evangelho de forma bem posterior, talvez nos anos 90.</p>",["chattaway_s2e1"]]
+],
+"fontes":{
+"chattaway_s2e1":["Peter T. Chattaway, “The Chosen – season two, episode one” (Thoughts and Spoilers, Substack)","blog · inglês","https://petertchattaway.substack.com/p/the-chosen-season-two-episode-one"],
+"bib_jo1":["Bíblia Online, João 1 (Almeida Corrigida Fiel)","Bíblia · português","https://www.bibliaonline.com.br/acf/jo/1"],
+"bib_jo4":["Bíblia Online, João 4 (Almeida Corrigida Fiel)","Bíblia · português","https://www.bibliaonline.com.br/acf/jo/4"],
+"bib_mc3":["Bíblia Online, Marcos 3 (Almeida Corrigida Fiel)","Bíblia · português","https://www.bibliaonline.com.br/acf/mc/3"],
+"bib_lc9":["Bíblia Online, Lucas 9 (Almeida Corrigida Fiel)","Bíblia · português","https://www.bibliaonline.com.br/acf/lc/9"],
+"bib_lc10":["Bíblia Online, Lucas 10 (Almeida Corrigida Fiel)","Bíblia · português","https://www.bibliaonline.com.br/acf/lc/10"],
+"bib_lc15":["Bíblia Online, Lucas 15 (Almeida Corrigida Fiel)","Bíblia · português","https://www.bibliaonline.com.br/acf/lc/15"],
+"bib_mt7":["Bíblia Online, Mateus 7 (Almeida Corrigida Fiel)","Bíblia · português","https://www.bibliaonline.com.br/acf/mt/7"]
+}
+}

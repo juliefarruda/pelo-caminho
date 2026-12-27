@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f3f3f3">
+<title>Pelo Caminho</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--fundo:#f3f3f3;--preto:#161616;--cinza:#666;--claro:#d2d2d2;--fio:#e8e8e8;--sombra:0 0 0 1px #00000012,0 1px 2px #0000000d,0 6px 16px -8px #0000001f;
+ --sai:cubic-bezier(.22,1,.36,1);--painel:448px;--h:clamp(170px,28vh,330px);--ha:clamp(250px,43vh,500px);--w:max(158px,calc((100vw - 370px)/7));--wa:306px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font:400 .9375rem/1.45 Geist,"Segoe UI",sans-serif;letter-spacing:-.006em;background:var(--fundo);color:var(--preto);overflow-x:hidden}
+button,textarea{font:inherit;color:inherit;letter-spacing:inherit}
+button{border:0;background:none;cursor:pointer;touch-action:manipulation}
+button:disabled{cursor:default;color:#8b8b8b}
+:focus-visible{outline:2px solid var(--preto);outline-offset:2px}
+h1,h2,h3{font-weight:600;letter-spacing:-.015em;text-wrap:balance}
+svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.sub{color:var(--cinza);font-size:.875rem}
+.bt{background:#fff;box-shadow:var(--sombra);border-radius:10px;height:38px;padding:0 13px;display:inline-flex;align-items:center;gap:8px;font-weight:500;font-size:.875rem;white-space:nowrap;transition:transform .16s var(--sai),background-color .16s}
+.bt:active,.red:active{transform:scale(.96)}
+.bt[aria-pressed=true]{background:#262626;color:#fff}
+.bt svg{width:17px;height:17px}
+
+.app{min-height:100dvh;display:flex;flex-direction:column;transition:padding-right .46s var(--sai)}
+.app>header{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:16px 32px 0}
+.marca{font-weight:600;font-size:1.125rem;letter-spacing:-.025em}
+.dir{display:flex;justify-content:flex-end;gap:8px}
+.seg{display:flex;background:#e7e7e7;border-radius:999px;padding:3px;position:relative}
+.seg button{padding:7px 15px;border-radius:999px;color:#5c5c5c;font-weight:500;font-size:.875rem;white-space:nowrap;position:relative;transition:color .2s}
+.seg button:disabled{color:#8b8b8b}
+.seg .on{color:var(--preto)}
+.pilula{position:absolute;top:3px;bottom:3px;left:0;width:0;border-radius:999px;background:#fff;box-shadow:0 1px 3px #00000026;transition:transform .32s var(--sai),width .32s var(--sai)}
+.topo{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:24px 32px 0}
+h1{font-size:1.625rem;line-height:1.2}
+
+.trilho{flex:1;display:flex;align-items:center;overflow-x:auto;scrollbar-width:none;padding:12px 0}
+.trilho::-webkit-scrollbar{display:none}
+.linha{list-style:none;display:flex;padding:0 32px;min-width:100%}
+.linha li{flex:0 0 var(--w);min-width:0;transition:flex-basis .46s var(--sai)}
+.linha .aqui{flex-basis:var(--wa)}
+.quadro{height:calc(var(--ha) + 14px);display:flex;align-items:flex-end;padding:0 18px 18px 0}
+.quadro button{width:100%;height:var(--h);border-radius:16px;overflow:hidden;background:#ddd;box-shadow:var(--sombra);transition:height .46s var(--sai),box-shadow .46s,border-radius .46s;transform-origin:0 0}
+.aqui .quadro button{height:calc(var(--ha) - 10px);border-radius:22px;box-shadow:0 0 0 4px #fff,0 0 0 5px #00000014,0 22px 40px -16px #00000066}
+.foto{width:100%;height:100%;object-fit:cover;object-position:var(--p);display:block;transform:scale(var(--z,1.14));transition:transform .6s var(--sai)}
+@media (hover:hover){.quadro button:hover .foto{transform:scale(calc(var(--z,1.14) + .07))}}
+.no{display:flex;align-items:center;height:22px}
+.no i{width:18px;height:18px;border-radius:50%;border:2.5px solid #b5b5b5;flex:none;transition:background-color .3s,border-color .3s,box-shadow .3s}
+.no b{height:2.5px;flex:1;background:var(--claro);margin:0 5px;border-radius:2px;transform-origin:0 50%;transition:background-color .3s}
+.vista .no i{border-color:var(--preto)}.vista .no b{background:var(--preto)}
+.aqui .no i{border-color:var(--preto);background:var(--preto);box-shadow:0 0 0 5px #00000017}
+.aqui .no b{margin-left:10px}
+.linha li:last-child .no b{visibility:hidden}
+.rot{padding:11px 16px 0 0;min-height:104px}
+.rot small{display:block;color:var(--cinza);font-size:.8125rem}
+.rot strong{display:block;font-weight:500;line-height:1.25;margin:1px 0 2px}
+.aqui .rot strong{font-weight:600}
+
+.pe{display:flex;justify-content:center;align-items:center;gap:14px;padding:0 32px 26px}
+.red{width:40px;height:40px;border-radius:50%;background:#fff;box-shadow:var(--sombra);display:grid;place-items:center;transition:transform .16s var(--sai),opacity .2s}
+.red:disabled{opacity:.4}
+
+.painel{position:fixed;inset:12px 12px 12px auto;width:calc(var(--painel) - 12px);background:#fff;border-radius:24px;box-shadow:0 0 0 1px #0000000f,0 30px 70px -24px #00000059;overflow:auto;overscroll-behavior:contain;scrollbar-width:none;transform:translateX(calc(100% + 24px));visibility:hidden;transition:transform .26s ease-in,visibility 0s .26s;z-index:5}
+.aberto .painel{transform:none;visibility:visible;transition:transform .46s var(--sai),visibility 0s}
+.capa{position:relative;height:268px;overflow:hidden;background:#ddd}
+.capa .foto{position:absolute;inset:0}
+.capa nav{position:absolute;inset:14px 14px auto;display:flex;gap:8px;z-index:2}
+.capa nav .red{box-shadow:0 2px 8px #00000040}
+.capa nav .red:first-child{margin-right:auto}
+.capa small{position:absolute;right:14px;bottom:12px;z-index:2;background:#000000a6;color:#fff;border-radius:7px;padding:2px 8px;font-size:.75rem}
+.voa{position:fixed;overflow:hidden;z-index:6;pointer-events:none;background:#ddd}
+.corpo{padding:20px 22px 24px}
+.corpo h2{font-size:1.5rem;line-height:1.2}
+.pills{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 14px}
+.pill{border-radius:7px;padding:3px 9px;font-size:.8125rem;font-weight:500;background:#f0f0f0;color:#4c4c4c;white-space:nowrap}
+.pill.ok{background:#e0f7ec;color:#0e6245}.pill.dif{background:#fdf0dc;color:#8a5200}.pill.cri{background:#ebebfb;color:#4343a0}
+.acoes{display:flex;gap:8px;margin-bottom:18px}
+.abas{margin-bottom:18px}.abas button{flex:1;padding-inline:6px}
+.verso{font-size:1.125rem;line-height:1.5;margin-bottom:12px;text-wrap:pretty}
+.verso sup{color:var(--cinza);font-size:.6875rem;margin-right:5px}
+.caixa{background:#f5f5f5;border-radius:14px;padding:13px 15px;margin-top:16px}
+.caixa p{font-weight:500}
+.lin{display:flex;align-items:center;gap:12px;padding:10px 0}
+.lin+.lin{border-top:1px solid var(--fio)}
+.lin div{flex:1;min-width:0}.lin b{font-weight:500;display:block;line-height:1.3}
+h3{font-size:.9375rem;margin:18px 0 8px}
+.cit{font-size:1.25rem;line-height:1.4;font-weight:500;letter-spacing:-.016em;margin-bottom:8px;text-wrap:pretty}
+textarea{display:block;width:100%;min-height:120px;border:0;border-radius:14px;box-shadow:inset 0 0 0 1px #d4d4d4;padding:12px 14px;margin-top:14px;resize:vertical;background:#fff;font-size:1rem}
+textarea::placeholder{color:#707070}
+.salvo{margin-top:8px;min-height:1.4em}
+
+@media (max-width:900px){
+  :root{--h:176px;--ha:268px;--w:148px;--wa:252px}
+  .app>header{grid-template-columns:1fr auto;padding:14px 18px 0}
+  .app>header .seg{grid-row:2;grid-column:1/-1;margin-top:14px}.app>header .seg button{flex:1;padding-inline:4px}
+  .topo{display:block;padding:20px 0 0 18px}
+  .topo .seg{margin-top:12px;width:max-content;max-width:calc(100% - 18px);overflow-x:auto;scrollbar-width:none}
+  .linha{padding:0 18px}
+  .painel{inset:44px 0 0;width:auto;border-radius:24px 24px 0 0;transform:translateY(105%)}
+  .app::after{content:"";position:fixed;inset:0;background:#0006;opacity:0;pointer-events:none;transition:opacity .3s;z-index:4}
+  .aberto .app::after{opacity:1}
+  .corpo{padding-bottom:48px}
+}
+@media (min-width:901px){.aberto .app{padding-right:var(--painel)}}
+@media (prefers-reduced-motion:reduce){*,*::after{transition:none!important}}
+a.elo{color:inherit}
+.caixa>.pill{display:inline-block;margin-bottom:6px}
+</style>
+<link rel="stylesheet" href="modelo.css">
+<link rel="stylesheet" href="guia.css">
+</head>
+<body>
+<div class="app">
+  <header>
+    <div class="marca" translate="no">Pelo Caminho</div>
+    <nav class="seg" id="modos" aria-label="Linhas do tempo"><button data-m="serie">A série</button><button data-m="evangelho">O Evangelho</button><button disabled>Pessoas</button><button disabled>Lugares</button></nav>
+    <div class="dir"></div>
+  </header>
+  <div class="topo"><div><h1 id="tit"></h1><p class="sub" id="subt" aria-live="polite"></p></div><div class="seg" id="partes" role="group"></div></div>
+  <main class="trilho" id="trilho"><ol class="linha" id="linha"></ol></main>
+  <div class="pe">
+    <button class="red" data-ir="-1" aria-label="Cena anterior"><svg class="i" viewBox="0 0 20 20" aria-hidden="true"><path d="M12 5l-5 5 5 5"/></svg></button>
+    <span class="sub">Toque numa cena para abrir</span>
+    <button class="red" data-ir="1" aria-label="Próxima cena"><svg class="i" viewBox="0 0 20 20" aria-hidden="true"><path d="M8 5l5 5-5 5"/></svg></button>
+  </div>
+</div>
+
+<aside class="painel" id="painel" aria-labelledby="pt" inert>
+  <div class="capa" id="capa"><nav aria-label="Navegar entre cenas">
+    <button class="red" id="fechar" aria-label="Fechar"><svg class="i" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15"/></svg></button>
+    <button class="red" data-ir="-1" aria-label="Cena anterior"><svg class="i" viewBox="0 0 20 20" aria-hidden="true"><path d="M12 5l-5 5 5 5"/></svg></button>
+    <button class="red" data-ir="1" aria-label="Próxima cena"><svg class="i" viewBox="0 0 20 20" aria-hidden="true"><path d="M8 5l5 5-5 5"/></svg></button>
+  </nav><small id="pintor"></small></div>
+  <div class="corpo" id="corpo"></div>
+</aside>
+
+<script src="cenas.js"></script>
+<script>
+const $=s=>document.querySelector(s),trilho=$("#trilho"),linha=$("#linha"),painel=$("#painel"),capa=$("#capa"),corpo=$("#corpo");
+const calmo=matchMedia("(prefers-reduced-motion:reduce)").matches,SAI="cubic-bezier(.22,1,.36,1)";
+const mem=JSON.parse(localStorage.getItem("pelo-caminho")||"null")||{vistos:SERIE.slice(0,6),diario:{}};
+const gravar=()=>localStorage.setItem("pelo-caminho",JSON.stringify(mem));
+const EVANG=FASES.flatMap(f=>f[1]);
+let modo="serie",atual="nicodemos",aberto=false,aba="evangelho";
+const lista=()=>modo==="serie"?SERIE:EVANG;
+const li=k=>linha.querySelector(`[data-k="${k}"]`);
+const anima=(el,q,o)=>calmo||!el?null:el.animate(q,{easing:SAI,fill:"backwards",...o});
+const foto=(c,alt="")=>`<img class="foto" src="imagens/${c.img}.jpg" alt="${alt}" style="--p:${c.p};--z:${c.z||1.14}">`;
+
+function pilula(seg,b){
+  let p=seg.querySelector(".pilula");
+  if(!p){p=document.createElement("span");p.className="pilula";seg.prepend(p)}
+  seg.querySelectorAll("button").forEach(x=>{x.classList.toggle("on",x===b);x.hasAttribute("role")?x.setAttribute("aria-selected",x===b):x===b?x.setAttribute("aria-current","true"):x.removeAttribute("aria-current")});
+  if(b){p.style.width=b.offsetWidth+"px";p.style.transform=`translateX(${b.offsetLeft}px)`}
+}
+const pilulas=()=>document.querySelectorAll(".seg").forEach(s=>{const b=s.querySelector(".on");if(b)pilula(s,b)});
+
+let quadro;
+function centrar(k,ms=460){
+  cancelAnimationFrame(quadro);
+  const de=trilho.scrollLeft,t0=performance.now(),el=li(k);
+  const passo=t=>{const x=ms&&!calmo?Math.min(1,(t-t0)/ms):1,e=1-(1-x)**4;
+    trilho.scrollLeft=de+(el.offsetLeft-(trilho.clientWidth-el.offsetWidth)/2-de)*e;
+    if(x<1)quadro=requestAnimationFrame(passo)};
+  passo(t0);
+}
+trilho.addEventListener("pointerdown",()=>cancelAnimationFrame(quadro));
+trilho.addEventListener("wheel",e=>{cancelAnimationFrame(quadro);if(Math.abs(e.deltaY)>Math.abs(e.deltaX)&&trilho.scrollWidth>trilho.clientWidth){trilho.scrollLeft+=e.deltaY;e.preventDefault()}},{passive:false});
+
+function estado(){
+  const l=lista();
+  linha.querySelectorAll("li").forEach(x=>{const k=x.dataset.k;x.classList.toggle("aqui",k===atual);x.classList.toggle("vista",modo==="evangelho"||mem.vistos.includes(k));
+    k===atual?x.querySelector("button").setAttribute("aria-current","true"):x.querySelector("button").removeAttribute("aria-current")});
+  $("#subt").textContent=modo==="serie"?`${mem.vistos.filter(k=>SERIE.includes(k)).length} de ${SERIE.length} episódios vistos`:`${l.length} momentos, em ordem aproximada`;
+  document.querySelectorAll("[data-ir]").forEach(b=>b.disabled=!l[l.indexOf(atual)+ +b.dataset.ir]);
+  if(modo==="evangelho")pilula($("#partes"),$("#partes").querySelectorAll("button")[FASES.findIndex(f=>f[1].includes(atual))]);
+}
+
+function montar(novo){
+  // guarda onde cada pintura estava, para as cenas em comum viajarem até o novo lugar
+  const antes={};linha.querySelectorAll("li").forEach(x=>antes[x.dataset.k]=x.querySelector(".quadro button").getBoundingClientRect());
+  modo=novo;
+  if(!lista().includes(atual))atual=modo==="serie"?"nicodemos":"nascimento";
+  $("#tit").textContent=modo==="serie"?"1ª temporada":"A vida de Jesus";
+  const partes=$("#partes");partes.setAttribute("aria-label",modo==="serie"?"Temporadas":"Fases da vida de Jesus");
+  partes.innerHTML=modo==="serie"?["1ª","2ª","3ª","4ª","5ª","6ª"].map((n,i)=>`<button ${i?"disabled":""}>${n}</button>`).join(""):FASES.map(f=>`<button data-k="${f[1][0]}">${f[0]}</button>`).join("");
+  if(modo==="serie")pilula(partes,partes.querySelector("button"));
+  linha.innerHTML=lista().map((k,i)=>{const c=CENAS[k];return `<li data-k="${k}"><div class="quadro"><button aria-label="Abrir ${c.nome}">${foto(c)}</button></div><div class="no"><i></i><b></b></div><div class="rot"><small>${modo==="serie"?"Episódio "+(i+1):c.lugar}</small><strong>${c.nome}</strong><small>${modo==="serie"&&k==="criancas"?"Criado pela série":c.ref}</small></div></li>`}).join("");
+  pilula($("#modos"),$(`#modos [data-m=${modo}]`));estado();centrar(atual,0);
+  let n=0;
+  linha.querySelectorAll("li").forEach(x=>{
+    const b=x.querySelector(".quadro button"),r=b.getBoundingClientRect(),a=antes[x.dataset.k],[bola,fio]=x.querySelector(".no").children;
+    if(r.right<-300||r.left>innerWidth+300&&!a)return;
+    const d=n++*55;
+    if(a)anima(b,[{transform:`translate(${a.left-r.left}px,${a.top-r.top}px) scale(${a.width/r.width},${a.height/r.height})`},{transform:"none"}],{duration:760});
+    else anima(b,[{opacity:0,transform:"translateY(36px) scale(.94)"},{opacity:1,transform:"none"}],{duration:620,delay:d+60});
+    anima(bola,[{transform:"scale(0)"},{transform:"scale(1)"}],{duration:360,delay:d});
+    anima(fio,[{transform:"scaleX(0)"},{transform:"scaleX(1)"}],{duration:300,delay:d+90});
+    anima(x.querySelector(".rot"),[{opacity:0,transform:"translateY(10px)"},{opacity:1,transform:"none"}],{duration:420,delay:d+160});
+  });
+}
+
+const ABAS={
+ evangelho:c=>c.versos.map(v=>`<p class="verso"><sup>${v[0]}</sup>${v[1]}</p>`).join("")+`<p class="sub">${c.refv||c.ref} · Almeida</p>`+(c.eco?`<div class="caixa"><span class="sub">${c.eco[0]}</span><p>${c.eco[1]}</p></div>`:""),
+ serie:c=>(c.serie||[]).map(s=>`<div class="lin"><div><b>${s[0]}</b><span class="sub">${s[1]}</span></div><span class="pill ${s[2]}">${{ok:"No texto",dif:"Diferente",cri:"Criado"}[s[2]]}</span></div>`).join("")+(c.pessoas?`<h3>Quem está na cena</h3><div class="pills" style="margin:0">${c.pessoas.map(p=>`<span class="pill">${p}</span>`).join("")}</div>`:"")+(c.curio?`<div class="caixa"><span class="sub">Curiosidade</span><p>${c.curio}</p></div>`:""),
+ espirita:c=>`<p class="cit">“${c.kardec[0]}”</p><p class="sub">${c.kardec[1]}</p><div class="caixa"><span class="sub">Em outras palavras</span><p>${c.kardec[2]}</p></div>`,
+ diario:c=>`<p class="cit">${c.pergunta}</p><textarea id="nota" name="nota" autocomplete="off" aria-label="Meu diário" placeholder="Escreva aqui…"></textarea><p class="sub salvo" id="salvo" aria-live="polite"></p>`};
+const NOMES={evangelho:"Evangelho",serie:"Série",espirita:"Espírita",diario:"Diário"};
+let abasDe=c=>Object.keys(ABAS).filter(a=>a==="serie"?c.serie||c.curio:a==="espirita"?c.kardec:true);
+
+function miolo(dir){
+  const c=CENAS[atual],m=$("#miolo");
+  m.innerHTML=ABAS[aba](c);
+  [...m.children].forEach((x,i)=>anima(x,[{opacity:0,transform:dir?`translateX(${dir*22}px)`:"translateY(14px)"},{opacity:1,transform:"none"}],{duration:380,delay:i*45}));
+  if(aba==="diario"){const n=$("#nota");n.value=mem.diario[atual]||"";let t;n.oninput=()=>{mem.diario[atual]=n.value;gravar();clearTimeout(t);t=setTimeout(()=>$("#salvo")&&($("#salvo").textContent="Guardado neste aparelho"),350)}}
+}
+function preencher(dir){
+  const c=CENAS[atual],abas=abasDe(c);if(!abas.includes(aba))aba="evangelho";
+  speechSynthesis?.cancel();
+  const velha=capa.querySelector(".foto");capa.insertAdjacentHTML("afterbegin",foto(c,"Pintura: "+c.nome));
+  const nova=capa.firstElementChild;$("#pintor").textContent=c.pintor;
+  if(velha){velha.before(nova);nova.style.zIndex=1;const s=c.z||1.14;const a=dir&&anima(nova,[{opacity:0,transform:`translateX(${dir*60}px) scale(${s+.08})`},{opacity:1,transform:`scale(${s})`}],{duration:460});a?a.finished.finally(()=>velha.remove()):velha.remove()}
+  const visto=mem.vistos.includes(atual);
+  corpo.innerHTML=`<h2 id="pt">${c.nome}</h2><div class="pills"><span class="pill">${c.ref}</span>${c.ep?`<span class="pill">${c.ep}</span>`:""}</div>
+  <div class="acoes">${SERIE.includes(atual)?`<button class="bt" id="visto" aria-pressed="${visto}"><svg class="i" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.500l4 4 8-9"/></svg><span>${visto?"Já vi":"Marcar como visto"}</span></button>`:""}<button class="bt" id="ouvir" aria-pressed="false"><svg class="i" viewBox="0 0 20 20" aria-hidden="true"><path d="M3.500 8v4h3l4 3.500v-11L6.500 8h-3zM13.500 7.500a3.500 3.500 0 0 1 0 5"/></svg><span>Ouvir</span></button>${SERIE.includes(atual)?`<button class="bt" id="pular">${modo==="serie"?"Ver no Evangelho":"Ver na série"}</button>`:""}</div>
+  <div class="seg abas" role="tablist" aria-label="Sobre a cena">${abas.map(a=>`<button role="tab" data-a="${a}" id="tab-${a}" aria-controls="miolo" tabindex="${a===aba?0:-1}">${NOMES[a]}</button>`).join("")}</div><div id="miolo" role="tabpanel" aria-labelledby="tab-${aba}"></div>`;
+  if(atual==="sabado"&&$("#pular"))$("#pular").remove();
+  pilula($(".abas"),$(`[data-a=${aba}]`));painel.scrollTop=0;
+  [...corpo.children].slice(0,4).forEach((x,i)=>anima(x,[{opacity:0,transform:"translateY(14px)"},{opacity:1,transform:"none"}],{duration:420,delay:(dir?0:140)+i*45}));
+  miolo();
+}
+let voando;
+function abrir(k){
+  const troca=aberto,dir=Math.sign(lista().indexOf(k)-lista().indexOf(atual));
+  if(troca&&k===atual)return;
+  const de=li(k).querySelector(".quadro button").getBoundingClientRect();
+  atual=k;estado();
+  if(troca){preencher(dir);centrar(k);return}
+  aberto=true;painel.inert=false;preencher();document.body.classList.add("aberto");centrar(k);
+  if(!calmo){
+    // a pintura sai da linha e vira a capa do painel
+    const est=getComputedStyle(painel),alto=innerWidth<=900?44:12,larg=painel.offsetWidth,v=document.createElement("div");
+    v.className="voa";v.innerHTML=foto(CENAS[k]);document.body.append(v);capa.style.visibility="hidden";voando=v;
+    v.animate([{left:de.left+"px",top:de.top+"px",width:de.width+"px",height:de.height+"px",borderRadius:"22px"},{left:innerWidth-larg-parseFloat(est.right)+"px",top:alto+"px",width:larg+"px",height:capa.offsetHeight+"px",borderRadius:"24px 24px 0 0"}],{duration:560,easing:SAI,fill:"forwards"}).finished.finally(()=>{capa.style.visibility="";v.remove()});
+  }
+  setTimeout(()=>aberto&&$("#fechar").focus({preventScroll:true}),calmo?0:580);
+}
+function fechar(){
+  if(!aberto)return;aberto=false;speechSynthesis?.cancel();voando?.remove();capa.style.visibility="";
+  document.body.classList.remove("aberto");painel.inert=true;centrar(atual);li(atual).querySelector("button").focus({preventScroll:true});
+}
+function ir(d){const k=lista()[lista().indexOf(atual)+d];if(!k)return;if(aberto)abrir(k);else{atual=k;estado();centrar(k)}}
+
+linha.onclick=e=>{const x=e.target.closest(".quadro button, .rot");if(x)abrir(x.closest("li").dataset.k)};
+$("#modos").onclick=e=>{const m=e.target.dataset.m;if(m&&m!==modo){fechar();montar(m)}};
+$("#partes").onclick=e=>{const k=e.target.dataset.k;if(!k)return;if(aberto)abrir(k);else{atual=k;estado();centrar(k,620)}};
+document.querySelectorAll("[data-ir]").forEach(b=>b.onclick=()=>ir(+b.dataset.ir));
+$("#fechar").onclick=fechar;
+corpo.onclick=e=>{
+  const b=e.target.closest("button");if(!b)return;
+  if(b.dataset.a){const o=abasDe(CENAS[atual]),d=Math.sign(o.indexOf(b.dataset.a)-o.indexOf(aba));if(!d)return;aba=b.dataset.a;pilula($(".abas"),b);corpo.querySelectorAll("[role=tab]").forEach(x=>x.tabIndex=x===b?0:-1);$("#miolo").setAttribute("aria-labelledby",b.id);miolo(d)}
+  else if(b.id==="visto"){const v=!mem.vistos.includes(atual);mem.vistos=v?[...mem.vistos,atual]:mem.vistos.filter(k=>k!==atual);gravar();b.setAttribute("aria-pressed",v);b.lastElementChild.textContent=v?"Já vi":"Marcar como visto";estado();
+    if(v&&modo==="serie")anima(li(atual).querySelector(".no b"),[{transform:"scaleX(0)"},{transform:"scaleX(1)"}],{duration:600})}
+  else if(b.id==="pular"){montar(modo==="serie"?"evangelho":"serie");preencher()}
+  else if(b.id==="ouvir"){const f=on=>{b.setAttribute("aria-pressed",on);b.lastElementChild.textContent=on?"Parar":"Ouvir"};
+    if(b.getAttribute("aria-pressed")==="true"){speechSynthesis.cancel();f(false);return}
+    const u=new SpeechSynthesisUtterance(CENAS[atual].versos.map(v=>v[1]).join(" "));u.lang="pt-BR";u.rate=.92;u.onend=u.onerror=()=>f(false);speechSynthesis.speak(u);f(true)}
+};
+addEventListener("keydown",e=>{
+  if(e.key==="Escape")return fechar();
+  const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(!d||e.target.matches("textarea"))return;
+  e.preventDefault();
+  if(e.target.matches("[role=tab]")){const x=d>0?e.target.nextElementSibling:e.target.previousElementSibling;if(x?.matches("[role=tab]")){x.focus();x.click()}}else ir(d);
+});
+document.addEventListener("click",e=>{if(aberto&&innerWidth<=900&&!e.composedPath().includes(painel)&&!e.composedPath().includes(linha))fechar()});
+addEventListener("resize",()=>{pilulas();centrar(atual,0)});
+montar("serie");
+document.fonts.ready.then(pilulas);
+</script>
+<script src="evangelhos.js"></script>
+<script src="dados.js"></script>
+<script src="modelo.js"></script>
+<script src="guia.js"></script>
+<script src="datas.js"></script>
+<script src="kardec.js"></script>
+<script src="kardec-tela.js"></script>
+<script src="biblia-tela.js"></script>
+<script src="t2-dados.js"></script>
+<script src="t2.js"></script>
+<script src="t6-dados.js"></script>
+<script src="t6.js"></script>
+</body>
+</html>

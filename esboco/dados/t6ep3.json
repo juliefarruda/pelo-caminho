@@ -1,0 +1,32 @@
+{
+"cenas":[
+["Flashback no templo","Maria e José discutem o custo do cordeiro para a purificação e a consagração do bebê Jesus. Como não têm como pagar o cordeiro, pensam em levar pombinhas.","dif","Lucas 2,22-24"],
+["Reencontro com Rachel","Em flashback, Maria e José reencontram Rachel e o filho dela, Samuel, perto do templo. As duas se animam por terem bebês da mesma idade.","cri"],
+["Mulheres buscam Jesus","No presente, Verônica pede que as pessoas protestem contra a prisão de Jesus. Joanna se finge de nobre romana embriagada, convence um guarda a deixá-las passar, e o grupo se separa para procurar Jesus pela cidade.","cri"],
+["Caifás prepara a audiência","Na casa de Caifás, o sumo sacerdote organiza a reunião, escolhe as testemunhas e fala da sua “missão divina” com ar de humildade.","dif","Mateus 26,57-59"],
+["Maria e Joanna na cidade","Maria passa mal ao pensar em ver o filho preso. As duas seguem em frente com dificuldade pelas ruas de Jerusalém.","cri"],
+["Pedro no pátio e o Pai-Nosso","No pátio da casa de Caifás, Pedro é reconhecido como seguidor de Jesus e nega. Depois, reza o Pai-Nosso.","dif","Mateus 26,69-75"],
+["Discípulos na casa de Febe","Os apóstolos, entre eles Zee, percebem que Tomé não voltou e decidem esperar.","cri"],
+["Dunash e Shimon investigam","Dunash e Shimon acham estranha a mudança rápida de postura de Caifás e decidem investigar.","cri"],
+["Audiência noturna","Testemunhas acusam Jesus de quebrar o sábado, de se apresentar como Messias e de causar prejuízo no mercado do templo. Judas interrompe e fala sobre a destruição do templo. Caifás decide entregar Jesus a Pilatos e prender os seguidores.","dif","Marcos 14,55-64"],
+["Pedro nega pela terceira vez","Pedro nega conhecer Jesus pela terceira vez, e o galo canta. Zebadias ordena as prisões.","ok","Mateus 26,69-75"],
+["Pedro e Judas se acusam","Pedro e Judas trocam acusações de traição. Judas diz que Jesus pediu que ele agisse depressa e segue para o templo para “corrigir” a situação.","dif","João 13,27"],
+["Nicodemos e Yussif se preparam","Na casa de Nicodemos, os dois revisam os argumentos para mostrar que o julgamento é ilegal.","cri"]
+],
+"temas":[
+["serie","Silêncio diante de acusações em parte verdadeiras","<p>Para Peter Chattaway, a série faz Jesus calar diante de acusações que, em boa parte, são verdadeiras. No Evangelho, o silêncio acontece diante de acusações falsas. Isso muda o sentido do silêncio. O crítico também nota que o episódio mostra só parte do julgamento que Marcos e Mateus narram, e o restante fica para o episódio seguinte.</p>",["substack3"]],
+["serie","Acusações inventadas a partir de cenas anteriores","<p>Os Evangelhos não dizem quais foram as falsas acusações. A série criou as acusações com base em episódios anteriores: curas no sábado, a fala em Nazaré e as mesas derrubadas no templo. Chattaway nota que Yanni distorce uma fala de Jesus sobre o templo e que Shimon tenta defender Jesus.</p>",["substack3"]],
+["texto","Marcos 14: o julgamento diante do Sinédrio","<p>Em Marcos 14,55-64, o conselho procura testemunhas contra Jesus. Algumas falam sobre o templo, e o sumo sacerdote pergunta se ele é o Cristo. A série usa a acusação sobre o templo, mas, segundo Chattaway, adia para o episódio seguinte a confissão de Jesus como Messias.</p>",["bib_mc14","substack3"]],
+["texto","Mateus 26: a negação de Pedro","<p>Em Mateus 26,69-75, Pedro nega três vezes conhecer Jesus, e logo em seguida o galo canta. A série mantém essa sequência, mas acrescenta a cena do Pai-Nosso no pátio, que não aparece nesse trecho.</p>",["bib_mt26"]],
+["texto","Lucas 2: a oferta no templo","<p>Em Lucas 2,22-24, Maria e José levam o menino a Jerusalém para a purificação e a apresentação, e oferecem um par de rolas ou dois pombinhos. A série mostra essa cena em flashback e acrescenta a discussão sobre o custo do cordeiro.</p>",["bib_lc2"]],
+["serie","Judas e Pedro se confrontam","<p>Segundo a sinopse do Pog Design, Pedro confronta Judas, que se justifica dizendo que queria forçar Jesus a agir como Messias ou expô-lo como falso. Em João 13,27, Jesus diz a Judas que faça depressa o que tem de fazer. A série usa essa fala para explicar a ação de Judas.</p>",["pog3","bib_jo13"]]
+],
+"fontes":{
+"substack3":["Peter T. Chattaway, “The Chosen – season six, episode three” (Substack)","blog · inglês","https://petertchattaway.substack.com/p/the-chosen-season-six-episode-three"],
+"pog3":["Pog Design, “The Chosen (S06E03): 4:00am - 5:00am Summary”","sinopse · inglês","https://www.pogdesign.co.uk/cat/The-Chosen/Season-6/Episode-3"],
+"bib_lc2":["Bíblia Online, Lucas 2 (Almeida Corrigida Fiel)","Bíblia · português","https://www.bibliaonline.com.br/acf/lc/2"],
+"bib_mc14":["Bíblia Online, Marcos 14 (Almeida Corrigida Fiel)","Bíblia · português","https://www.bibliaonline.com.br/acf/mc/14"],
+"bib_mt26":["Bíblia Online, Mateus 26 (Almeida Corrigida Fiel)","Bíblia · português","https://www.bibliaonline.com.br/acf/mt/26"],
+"bib_jo13":["Bíblia Online, João 13 (Almeida Corrigida Fiel)","Bíblia · português","https://www.bibliaonline.com.br/acf/jo/13"]
+}
+}

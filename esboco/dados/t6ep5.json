@@ -1,0 +1,30 @@
+{
+"cenas":[
+["Férias e o pedido de Cláudia","Pilatos propõe a Cláudia uma viagem à beira-mar. Ela pede que ele se afaste do caso de Jesus e lembra o sonho que teve, mas a cena do sonho não aparece.","cri"],
+["Caifás fica do lado de fora","Caifás não entra na casa de Pilatos, por causa da impureza ritual da Páscoa, e Jesus é levado até o governador.","ok","João 18,28"],
+["Acusações e envio a Herodes","Pilatos ouve as acusações de que Jesus se diz rei e incita contra os impostos a César. Ao saber que Jesus é da Galileia, envia-o a Herodes Antipas.","ok","Lucas 23,2-7"],
+["Discípulos escondidos na casa de Febe","Tamar corre para avisar os discípulos escondidos na casa de Febe. Eles discutem como atrasar o processo até o pôr do sol do sábado, inclusive com a ideia de provocar tumulto.","cri"],
+["Herodes zomba de Jesus","Herodes exige um sinal, ridiculariza Jesus, o veste com um manto e o devolve a Pilatos.","ok","Lucas 23,8-11"],
+["Atticus e a pergunta sobre a verdade","Atticus relembra a noite em que viu Jesus andar sobre as águas. Diante de Pilatos, Jesus diz que seu reino não é deste mundo, e Pilatos pergunta o que é a verdade.","dif","João 18,33-38"],
+["Barrabás é escolhido","A multidão pede a libertação de Barrabás e grita que não tem rei senão César. Pilatos lava as mãos e entrega Jesus para ser crucificado.","ok","Mateus 27,15-26"],
+["Zee ferido no tumulto","Na confusão, Zee é atingido por uma faca. Os discípulos tentam socorrê-lo, e Jesus é levado para ser açoitado.","cri"],
+["Preparativos do açoite","Soldados comentam as execuções de três condenados e a libertação de Barrabás. Quintus fica sabendo que Jesus será açoitado antes da crucificação.","dif","Marcos 15,15"],
+["Música final","O episódio termina com uma música, sem diálogo.","cri"]
+],
+"temas":[
+["serie","Pilatos cede à multidão","<p>Pilatos prefere não se envolver, mas cede à pressão da multidão. Para a reportagem do SuperPouvoir, ele teme ser acusado de deslealdade a César, e lava as mãos mesmo com Atticus aconselhando a ceder. A série mostra o governador tentando se livrar do caso, mandando Jesus a Herodes, e acaba na mesma situação.</p>",["cin5","sup5"]],
+["texto","Mateus 27: Barrabás e a multidão","<p>Em Mateus 27,15-26, o povo pode escolher um preso para soltar na festa, e a escolha recai sobre Barrabás. Pilatos lava as mãos e declara-se inocente do sangue de Jesus.</p>",["bib_mt27"]],
+["texto","Lucas 23: Pilatos envia Jesus a Herodes","<p>Em Lucas 23,6-12, Pilatos descobre que Jesus é galileu e o envia a Herodes Antipas, que estava em Jerusalém. Herodes esperava ver um sinal e o trata com desprezo. A série segue esse ponto, mas amplia a zombaria.</p>",["bib_lc23"]],
+["serie","Herodes e a zombaria","<p>Na série, Herodes se recusa a assumir a sentença e trata o julgamento com deboche, devolvendo Jesus a Pilatos. A reportagem do Cinemaholic destaca esse momento. Herodes aparece também no resumo da Wikipédia, que o cita como parte da sinopse do episódio.</p>",["cin5","wiki_lista"]],
+["serie","Cláudia, a promessa quebrada","<p>Cláudia assiste impotente quando o marido quebra a promessa que acabara de fazer. A reportagem do SuperPouvoir descreve esse momento como o centro emocional da cena de Pilatos, ao lado da pressão de Caifás e de Kafni.</p>",["sup5"]],
+["serie","A multidão e a crueldade da cena","<p>Os apresentadores do podcast Following The Chosen comentam as cenas de zombaria e violência, e a forma como a multidão entende mal o caráter de Jesus. Eles comparam a expectativa pública com a convicção pessoal, e destacam a calma de Jesus diante das acusações.</p>",["omny5","cin5"]]
+],
+"fontes":{
+"cin5":["The Cinemaholic, recap da 6ª temporada, episódio 5 (“Jesus is Sentenced to the Cross”)","reportagem · inglês","https://thecinemaholic.com/the-chosen-s6-ep5-recap/"],
+"sup5":["SuperPouvoir, artigo sobre o episódio 5 da 6ª temporada","reportagem · francês","https://www.superpouvoir.com/?p=212463"],
+"omny5":["Following The Chosen (podcast), “Exploring Injustice and Truth”, temporada 6, episódio 5","podcast · inglês","https://omny.fm/shows/following-the-chosen/exploring-injustice-and-truth-season-6-ep-5"],
+"bib_mt27":["Bíblia Online, Mateus 27 (Almeida Corrigida Fiel)","Bíblia · português","https://www.bibliaonline.com.br/acf/mt/27"],
+"bib_lc23":["Bíblia Online, Lucas 23 (Almeida Corrigida Fiel)","Bíblia · português","https://www.bibliaonline.com.br/acf/lc/23"],
+"wiki_lista":["Lista de episódios de The Chosen (Wikipédia, em inglês)","enciclopédia · inglês","https://en.wikipedia.org/wiki/List_of_The_Chosen_episodes"]
+}
+}

@@ -1,0 +1,211 @@
+{
+ "cenas": [
+  [
+   "Jesus some em Jerusalém",
+   "Maria e José procuram o filho de 12 anos e o encontram no templo, ensinando. Os estudiosos ficam admirados.",
+   "ok",
+   "Lucas 2,41-50"
+  ],
+  [
+   "A volta para casa",
+   "A família deixa a cidade. José brinca com o menino pela travessura, e uma canção fecha a lembrança.",
+   "cri"
+  ],
+  [
+   "Maria chega a Caná",
+   "Ela vem mais cedo de Nazaré para ajudar a amiga Dinah a preparar o casamento do filho, Asher.",
+   "cri"
+  ],
+  [
+   "João Batista e Nicodemos",
+   "Numa cela, os dois discutem sobre Moisés. Nicodemos busca explicação para a cura de Maria Madalena, e João diz que os sinais começaram.",
+   "cri",
+   "cita Provérbios 30,4"
+  ],
+  [
+   "Simão conta a Eden",
+   "Ele narra a pesca e o chamado. Ela se alegra: alguém finalmente viu nele o que ela sempre viu.",
+   "cri"
+  ],
+  [
+   "Lembranças do casamento",
+   "Simão e Eden riem das recordações do próprio casamento antes de ele partir.",
+   "cri"
+  ],
+  [
+   "O vinho sai da vinha",
+   "Ramah e Tomé carregam as talhas de vinho numa carroça. Tomé teme que não aguentem a viagem.",
+   "cri"
+  ],
+  [
+   "A preocupação de Dinah",
+   "A família da noiva é rica, e Abner, o pai, olha a de Dinah com desdém.",
+   "cri"
+  ],
+  [
+   "Os discípulos na estrada",
+   "Jesus os surpreende com uma chuva de figos. Os dois Tiagos viram “Tiago Maior” e “Tiago Menor”.",
+   "cri"
+  ],
+  [
+   "A tenda torta",
+   "Maria e Dinah se desentendem sobre a decoração da tenda do casamento. Abner chega cedo e quer decidir os lugares.",
+   "cri"
+  ],
+  [
+   "“Doze irmãos”",
+   "A caminho, Jesus diz a Maria Madalena que em breve ela terá doze irmãos.",
+   "cri"
+  ],
+  [
+   "O vinho é abençoado",
+   "Tomé e Ramah chegam, e o vinho é recebido com uma bênção.",
+   "cri"
+  ],
+  [
+   "Jesus chega à festa",
+   "Ele entra com a mãe e os seguidores. Tadeu aparece como novo companheiro.",
+   "cri"
+  ],
+  [
+   "A mesa de Abner",
+   "Abner faz pouco da outra família, mas elogia o vinho. Os pais pensam em pôr água nele e desistem.",
+   "cri"
+  ],
+  [
+   "A mesa dos discípulos",
+   "Tadeu conta que conheceu Jesus numa obra em Betsaida. O grupo pergunta por que os milagres ainda são discretos.",
+   "cri"
+  ],
+  [
+   "A dança e o pedido",
+   "No meio da dança, Maria avisa que o vinho acabou. Jesus responde que sua hora não chegou, e ela diz aos serventes que obedeçam.",
+   "ok",
+   "João 2,3-5"
+  ],
+  [
+   "As talhas de pedra",
+   "Jesus manda enchê-las de água até a borda. Tomé duvida, e é convidado a aprender outro jeito de contar e medir.",
+   "ok",
+   "João 2,6-7"
+  ],
+  [
+   "O melhor vinho",
+   "O mestre do banquete prova, elogia e brinda aos noivos.",
+   "ok",
+   "João 2,8-10"
+  ],
+  [
+   "O convite",
+   "Tomé e Ramah tentam entender o que viram. Jesus os convida a encontrá-lo na Samaria em doze dias.",
+   "cri"
+  ]
+ ],
+ "temas": [
+  [
+   "serie",
+   "João Batista na cela, com Nicodemos",
+   "<p>A conversa é inventada. Nos Evangelhos, quem manda prender João é Herodes Antipas, o governante da Galileia. A série mostra a prisão nas mãos dos romanos.</p><p>Os dois falam de um enigma de Provérbios 30,4, que pergunta o nome de quem fez tudo e o nome do filho dele. Nicodemos entende que o “filho” é o povo de Israel. A série sugere que é Jesus.</p>",
+   [
+    "film"
+   ]
+  ],
+  [
+   "serie",
+   "A tenda do casamento",
+   "<p>É a <i>chupá</i>, a cobertura sob a qual os noivos se casam. Ela lembra proteção e a aliança de Deus com o povo.</p><p><b>Aqui as fontes não combinam:</b> Chattaway observa que a chupá como a série mostra só aparece por volta do século XVI. No tempo de Jesus, falava-se de uma tenda onde o casal consumava a união.</p>",
+   [
+    "cross",
+    "film"
+   ]
+  ],
+  [
+   "serie",
+   "A dança e as canções",
+   "<p>A dança remete a Miriam, que dançou com as mulheres depois da travessia do mar (Êxodo 15,20-21). A canção em hebraico vem de Jeremias 33, que fala da alegria de noivo e noiva.</p>",
+   [
+    "cross",
+    "film"
+   ]
+  ],
+  [
+   "serie",
+   "A bênção do vinho",
+   "<p>Dinah reza antes de provar o vinho. É a mesma bênção judaica que aparece no episódio 2.</p>",
+   [
+    "cross"
+   ]
+  ],
+  [
+   "serie",
+   "“Mãe” no lugar de “mulher”",
+   "<p>Em João 2,4, Jesus chama Maria de “mulher”. Na série, ele a chama de mãe.</p>",
+   [
+    "film"
+   ]
+  ],
+  [
+   "texto",
+   "Por que “o primeiro sinal”, se já houve outros?",
+   "<p>João chama Caná de primeiro sinal, mas a série já tinha mostrado a cura de Maria Madalena e a pesca. A solução dela é separar os milagres reservados dos sinais feitos em público.</p>",
+   [
+    "film"
+   ]
+  ],
+  [
+   "texto",
+   "Onde ficava Caná",
+   "<p>Ninguém sabe com certeza. Os dois lugares mais citados ficam ao norte de Nazaré: Khirbet Qana, uma aldeia abandonada, e Kefr Kenna, onde há uma igreja. Chattaway conta cinco candidatos.</p>",
+   [
+    "opus",
+    "film"
+   ]
+  ],
+  [
+   "texto",
+   "As talhas de pedra",
+   "<p>Serviam para a purificação, o costume de lavar-se conforme a lei. Um peregrino do século VI escreveu que ainda eram mostradas em Caná.</p>",
+   [
+    "opus"
+   ]
+  ],
+  [
+   "leituras",
+   "Leitura católica: Maria intercede",
+   "<p>Maria percebe a falta, pede ao filho e diz aos serventes que façam o que ele mandar. A fartura de vinho é sinal do amor de Deus, e a “hora” de Jesus aponta para a cruz.</p>",
+   [
+    "opus"
+   ]
+  ],
+  [
+   "leituras",
+   "Leitura espírita: uma parábola",
+   "<p>Kardec nota que só João conta o caso e que os convidados parecem não ter se espantado. Ele considera a hipótese de uma ação de fluidos, como no magnetismo, que desse à água o sabor do vinho, mas a acha pouco provável, porque a cor da água continuaria a mesma.</p><p>Para ele, o mais razoável é que Jesus tenha usado o vinho e a água num ensinamento, depois contado como fato.</p>",
+   [
+    "genese"
+   ]
+  ]
+ ],
+ "fontes": {
+  "film": [
+   "FilmChat, de Peter Chattaway",
+   "Crítico de cinema · inglês",
+   "https://www.patheos.com/blogs/filmchat/?p=65414"
+  ],
+  "cross": [
+   "Explaining The Chosen, de Holly Eastburg",
+   "Costumes judaicos · inglês",
+   "https://blogs.crossmap.com/2022/01/16/explaining-the-chosen-season-1-episode-5-the-wedding-gift"
+  ],
+  "opus": [
+   "Bodas em Caná da Galileia, Opus Dei",
+   "Leitura católica · português",
+   "https://opusdei.org/pt-br/article/bodas-em-cana-da-galileia/"
+  ],
+  "genese": [
+   "A Gênese, de Allan Kardec (cap. XV, item 47)",
+   "Leitura espírita · português",
+   "https://www.searadomestre.com.br/download/ge.pdf"
+  ]
+ }
+}

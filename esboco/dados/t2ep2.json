@@ -1,0 +1,30 @@
+{
+"cenas":[
+["Obra em Cesareia de Filipe","Nathanael discute com o capataz Leontes sobre a água do mar necessária ao cimento. A estrutura desaba, e Nathanael perde a comissão romana.","cri"],
+["Lenha em Bashan","Simão, João e Tomé juntam lenha. Surge um estranho à procura de Jesus. Simão desconfia dele até André reconhecer Filipe, velho amigo de Betsaida.","cri"],
+["Filipe ensina Mateus a afiar a lâmina","No acampamento, Filipe ensina Mateus a afiar uma lâmina e diz que o passado não o define, porque Jesus o escolheu.","cri"],
+["Lenha úmida e a profecia","Mateus encontra lenha úmida. Filipe, André e os outros recitam a profecia de Ezequiel sobre armas que viram lenha.","cri"],
+["Nathanael no bar e sob a figueira","Nathanael diz ao barman que se sente um homem morto. Sob uma figueira, reza salmos, pergunta a Deus se Ele o vê e queima seus desenhos.","cri"],
+["Filipe leva a mensagem de João Batista","À noite, Filipe leva a Jesus a mensagem de João Batista. Jesus responde com duas palavras: “Siga-me”.","dif","João 1,43"],
+["Simão quer uma estrutura para o grupo","Simão pede que Mateus pare de anotar tudo e quer uma estrutura para as decisões do grupo. Jesus diz que ela virá só quando Ele não estiver mais com eles.","cri"],
+["Maria Madalena oferece ensinar Ramá","Maria pede a Mateus um tablete de escrita para ensinar Ramá a ler e estudar a Torá.","cri"],
+["Filipe encontra Nathanael","Filipe encontra Nathanael deitado e o convida a conhecer Jesus de Nazaré. Nathanael zomba de Nazaré, mas aceita ir.","dif","João 1,45-46"],
+["Jesus reconhece Nathanael","Jesus chama Nathanael de verdadeiro israelita, sem engano, e diz que o viu sob a figueira. Nathanael o reconhece como Filho de Deus e Rei de Israel.","ok","João 1,47-49"],
+["João chega da Síria","João chega com a notícia de multidões à espera de Jesus, muitas delas com doenças.","cri"],
+["Pergunta sobre a construção","Jesus pergunta a Nathanael se ele pode começar a construir amanhã.","cri"]
+],
+"temas":[
+["serie","Nathanael, um personagem criado para a série","<p>Segundo Peter Chattaway, a história de fundo de Nathanael, um arquiteto que sofre um revés profissional, é inventada, e o conteúdo da oração dele também. Chattaway observa que o episódio dá forma específica a uma oração que o Evangelho de João não descreve.</p>",["chattaway_s2e2"]],
+["texto","O chamado de Filipe","<p>Em João 1,43, Jesus encontra Filipe na Galileia e diz: “Segue-me”. Na série, a chamada vem por meio de uma mensagem de João Batista, o que é uma mudança do texto.</p>",["bib_jo1","chattaway_s2e2"]],
+["texto","“Vem, e vê”","<p>Em João 1,45-46, Filipe fala a Natanael sobre Jesus de Nazaré, e Natanael duvida que algo bom possa vir de lá. Filipe responde com o convite “vem, e vê”, que o episódio usa como cena central.</p>",["bib_jo1"]],
+["serie","Filipe, ex-discípulo de João Batista","<p>O episódio apresenta Filipe como ex-discípulo de João Batista, algo que os Evangelhos não dizem. Chattaway especula se ele poderia ser o discípulo anônimo de João 1,35-42.</p>",["bib_jo1","chattaway_s2e2"]],
+["serie","De onde são Simão e André","<p>João 1,44 diz que Filipe era de Betsaida, cidade de André e de Pedro. A série faz Simão e André crescerem em Cafarnaum. Chattaway nota que Marcos 1,29 mostra os dois em Cafarnaum e sugere que eles se mudaram.</p>",["bib_jo1","chattaway_s2e2"]],
+["serie","Escrever os ensinamentos ou criar uma estrutura","<p>Mateus quer registrar por escrito os ensinamentos de Jesus, e Simão quer criar uma estrutura para decidir em grupo. Chattaway vê ambiguidade: Jesus aceita a diversidade de vozes, mas também prevê uma liderança mais definida.</p>",["chattaway_s2e2"]],
+["serie","Herodes e João Batista","<p>Chattaway diz que não há evidência de que João Batista tenha criticado a matança de crianças ou o casamento de Herodes. Ele lembra que Herodes, o Grande, morreu quando João ainda era bebê, e que os Evangelhos não dizem que Herodias era sobrinha dos dois maridos.</p>",["chattaway_s2e2"]],
+["serie","Cesareia de Filipe e o domínio romano","<p>Segundo Chattaway, Cesareia de Filipe não era tecnicamente romana, pois ficou sob a jurisdição de Filipe até depois de 34 d.C. Mesmo assim, era culturalmente mais romana que judaica, e o episódio a retrata assim.</p>",["chattaway_s2e2"]]
+],
+"fontes":{
+"chattaway_s2e2":["Peter T. Chattaway, “The Chosen – season two, episode two” (Thoughts and Spoilers, Substack)","blog · inglês","https://petertchattaway.substack.com/p/the-chosen-season-two-episode-two"],
+"bib_jo1":["Bíblia Online, João 1 (Almeida Corrigida Fiel)","Bíblia · português","https://www.bibliaonline.com.br/acf/jo/1"]
+}
+}

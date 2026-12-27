@@ -1,0 +1,197 @@
+{
+ "cenas": [
+  [
+   "Planejamento da defesa",
+   "Nicodemos, Yussif e Matthias definem a estratégia para provar que o julgamento é ilegal. Matthias sai em busca de discípulos que possam testemunhar.",
+   "cri"
+  ],
+  [
+   "Esposas do Sinédrio",
+   "Shoshana e Batya conversam sobre objetos religiosos e sobre uma votação no Sinédrio que permitiria a mulheres de maridos desaparecidos se casarem de novo.",
+   "cri"
+  ],
+  [
+   "Zohara confronta Nicodemos",
+   "Em casa, Zohara cobra o marido, que está isolado há meses. Ela diz que o banqueiro Hersh encontrou uma quantia desaparecida desde a viagem a Cafarnaum, e Nicodemos desconversa.",
+   "cri"
+  ],
+  [
+   "Esconderijo dos discípulos",
+   "Mateus, Natanael, Filipe e os outros esperam notícias. Tomé chega e conta que viu Judas reunir gente diante da casa do sumo sacerdote. Zee decide ir proteger as mulheres e sai depois de uma briga com Big James.",
+   "cri"
+  ],
+  [
+   "Oficial romano",
+   "Um funcionário romano comenta a neutralidade do governador e minimiza o caso, sem ver nada de excepcional no processo.",
+   "cri"
+  ],
+  [
+   "Caifás profetiza",
+   "No Sinédrio, Nicodemos cita o Salmo 2 e alerta contra conspirar contra o ungido de Deus. Caifás responde com a ideia de que um homem deve morrer pela nação.",
+   "dif",
+   "João 11,49-50"
+  ],
+  [
+   "Interrogatório de Jesus",
+   "Sob juramento, Jesus afirma ser o Cristo. O conselho o condena à morte por blasfêmia.",
+   "ok",
+   "Marcos 14,61-64"
+  ],
+  [
+   "Judas tenta entrar no Sinédrio",
+   "Judas é barrado, implora a um centurião romano que intervenha e depois diz ao oficial que o julgamento é uma farsa.",
+   "cri",
+   ""
+  ],
+  [
+   "Matthias e o avô",
+   "Matthias conta ao avô que viu Lázaro sair do túmulo. Nicodemos se sente culpado por ter ignorado sinais antes e passa mal, com sintomas de infarto.",
+   "cri"
+  ],
+  [
+   "Judas devolve as moedas",
+   "Depois da sentença, Judas é retirado à força. Em seguida, joga as moedas de volta aos sacerdotes, diz ter pecado ao trair sangue inocente e recusa o dinheiro.",
+   "ok",
+   "Mateus 27,3-5"
+  ],
+  [
+   "Zee tenta sair",
+   "André e os outros tentam impedir Zee de sair. Big James é afastado, e os dois vão buscar informações sobre Jesus.",
+   "cri"
+  ],
+  [
+   "Irmã de Judas",
+   "A irmã de Judas procura o irmão e encontra Yussif e Matthias, que também querem localizá-lo.",
+   "cri"
+  ],
+  [
+   "Café da manhã com Jesus",
+   "Em flashback, Jesus faz uma refeição cedo com Pedro e Judas e relembra a missão em que os discípulos foram enviados em duplas.",
+   "dif",
+   "Marcos 6,7"
+  ],
+  [
+   "Pedro avisa Eden",
+   "Pedro avisa Eden que seguidores e familiares estão sendo procurados. Decidem ir ao templo verificar a situação. A série mostra que Jesus não quer que os seguidores lutem por ele.",
+   "dif",
+   "Mateus 26,52"
+  ],
+  [
+   "Zohara e Nicodemos",
+   "Zohara exige a verdade. Nicodemos confessa que deu dinheiro a Jesus por medo de responder ao chamado para segui-lo. Ela cita a história de Hagar e diz que ainda o ama, mas não consegue perdoá-lo com facilidade. A cena termina com Nicodemos passando mal.",
+   "cri"
+  ],
+  [
+   "A morte de Judas",
+   "Desesperado com o que fez, Judas sai da cidade e tira a própria vida.",
+   "ok",
+   "Mateus 27,5"
+  ]
+ ],
+ "temas": [
+  [
+   "serie",
+   "Nicodemos defende Jesus no Sinédrio",
+   "<p>Chattaway conta que, no episódio 4, Nicodemos tenta defender Jesus, mas a sentença já parece decidida. Caifás pergunta diretamente se Jesus é o Messias. Quando Jesus responde que sim, o conselho o condena por blasfêmia. A sinopse da Wikipédia também resume o episódio com a ida de Nicodemos para trazer uma testemunha de defesa, que chega tarde.</p>",
+   [
+    "substack4",
+    "wiki_lista"
+   ]
+  ],
+  [
+   "serie",
+   "Judas: a devolução das moedas e a morte",
+   "<p>Mateus 27,5 conta em uma frase que Judas joga as moedas no templo, sai e se enforca. A série segue esse caminho. A cena não tem falas, por isso não aparece na transcrição; ela está descrita na Wikipédia e na crítica de Chattaway. Os Atos dos Apóstolos contam essa morte de outro jeito (Atos 1,18-19) e dão ao lugar o nome de Aceldama, campo de sangue.</p>",
+   [
+    "wiki_lista",
+    "substack4",
+    "bib_mt27"
+   ]
+  ],
+  [
+   "texto",
+   "João 11: o homem que morre pelo povo",
+   "<p>Em João 11,49-50, Caifás diz que convém que um homem morra pelo povo. A série usa essa fala como argumento no Sinédrio, em paralelo com a defesa de Nicodemos.</p>",
+   [
+    "bib_jo11"
+   ]
+  ],
+  [
+   "texto",
+   "Marcos 14: a pergunta sobre ser o Cristo",
+   "<p>Em Marcos 14,61-64, o sumo sacerdote pergunta se Jesus é o Cristo, Jesus responde, e o conselho ouve a blasfêmia. A série segue essa sequência e por isso o trecho foi marcado como fiel ao texto.</p>",
+   [
+    "bib_mc14"
+   ]
+  ],
+  [
+   "texto",
+   "Mateus 27: Judas devolve as moedas",
+   "<p>Em Mateus 27,3-5, Judas devolve as trinta moedas, diz que pecou ao trair sangue inocente e sai. Os sacerdotes respondem que o problema é dele. A série mantém essa devolução e a fala de Judas.</p>",
+   [
+    "bib_mt27"
+   ]
+  ],
+  [
+   "serie",
+   "Harmonização dos Evangelhos",
+   "<p>Chattaway observa que os três Evangelhos sinóticos concordam que houve julgamento religioso antes de Pilatos, mas divergem sobre o horário. Em Marcos e Mateus, o julgamento é de madrugada; em Lucas, só começa depois do amanhecer. A série trata isso como dois julgamentos e cria uma conclusão híbrida. Para o crítico, a solução funciona no drama, mas enfraquece como harmonização.</p>",
+   [
+    "substack4"
+   ]
+  ],
+  [
+   "texto",
+   "Mateus 26: a espada e a defesa de Jesus",
+   "<p>Em Mateus 26,52, Jesus manda Pedro guardar a espada e diz que quem usa a espada morrerá por ela. A série mostra o grupo querendo agir e Jesus não querendo luta, o que se aproxima dessa fala.</p>",
+   [
+    "bib_mt26"
+   ]
+  ],
+  [
+   "texto",
+   "Marcos 6: os discípulos enviados dois a dois",
+   "<p>Em Marcos 6,7, Jesus chama os doze e começa a enviá-los dois a dois. O flashback do café da manhã, na série, relembra essa missão.</p>",
+   [
+    "bib_mc6"
+   ]
+  ]
+ ],
+ "fontes": {
+  "substack4": [
+   "Peter T. Chattaway, “The Chosen – season six, episode four” (Substack)",
+   "blog · inglês",
+   "https://petertchattaway.substack.com/p/the-chosen-season-six-episode-four"
+  ],
+  "wiki_lista": [
+   "Lista de episódios de The Chosen (Wikipédia, em inglês)",
+   "enciclopédia · inglês",
+   "https://en.wikipedia.org/wiki/List_of_The_Chosen_episodes"
+  ],
+  "bib_jo11": [
+   "Bíblia Online, João 11 (Almeida Corrigida Fiel)",
+   "Bíblia · português",
+   "https://www.bibliaonline.com.br/acf/jo/11"
+  ],
+  "bib_mc14": [
+   "Bíblia Online, Marcos 14 (Almeida Corrigida Fiel)",
+   "Bíblia · português",
+   "https://www.bibliaonline.com.br/acf/mc/14"
+  ],
+  "bib_mc6": [
+   "Bíblia Online, Marcos 6 (Almeida Corrigida Fiel)",
+   "Bíblia · português",
+   "https://www.bibliaonline.com.br/acf/mc/6"
+  ],
+  "bib_mt26": [
+   "Bíblia Online, Mateus 26 (Almeida Corrigida Fiel)",
+   "Bíblia · português",
+   "https://www.bibliaonline.com.br/acf/mt/26"
+  ],
+  "bib_mt27": [
+   "Bíblia Online, Mateus 27 (Almeida Corrigida Fiel)",
+   "Bíblia · português",
+   "https://www.bibliaonline.com.br/acf/mt/27"
+  ]
+ }
+}

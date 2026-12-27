@@ -1,0 +1,26 @@
+{"cenas":[
+["Deserto antigo: serpente de bronze","Num flashback, Moisés ergue uma serpente de bronze num poste para curar o povo.","cri"],
+["Casa de Nicodemos: nasce um neto","Zohara anuncia o nascimento de um neto e quer voltar para a cerimônia de circuncisão (bris), mas Nicodemos não quer sair de seus estudos.","cri"],
+["Quintus cobra Nicodemos","Quintus quer saber quando e onde Nicodemos vai encontrar o pregador, e Nicodemos mantém sua posição.","cri"],
+["Encontro noturno com Jesus","Nicodemos vai de noite e ouve Jesus falar de nascer de novo. Ele recusa o convite para seguir Jesus.","dif","João 3,1-21"],
+["Mateus é chamado na coletoria","Jesus chama Mateus enquanto ele trabalha, e Mateus o segue na hora.","ok","Mateus 9,9"],
+["Mateus recebe o pedido do jantar","Jesus pede que Mateus receba um jantar naquela mesma noite.","dif","Marcos 2,15-17"],
+["Casa de Simão planeja o encontro","Simão, Jesus e André combinam o encontro secreto de Nicodemos enquanto a sogra de Simão está doente.","cri"],
+["Pais de Mateus recusam o presente","Gaio leva a chave e o cão de Mateus aos pais, Alfeu e Elisheva. Eles recusam e pedem para saber se Jesus voltar.","cri"]
+],
+"temas":[
+["texto","A serpente de bronze","<p>Segundo Chattaway, Jesus compara a si mesmo com a serpente de bronze que Moisés ergueu no deserto. Essa imagem vem do Antigo Testamento e aparece na conversa de João 3, que a série adapta.</p>",["filmchat7","biblia-jo3"]],
+["serie|texto","Nicodemos diz não","<p>Na série, Nicodemos é o primeiro personagem a recusar um convite de Jesus, segundo Chattaway. Ele aparece sozinho, sem grupo, e a conversa é mais informal, com uma piada sobre a mãe já falecida. O texto de João 3 não diz onde aconteceu o encontro: Chattaway acha que João parece situá-lo em Jerusalém, e a série o põe em Cafarnaum.</p>",["filmchat7","biblia-jo3"]],
+["serie","O nome de Mateus","<p>A série chama Mateus de “Mateus, filho de Alfeu”. Chattaway diz que esse endereço não aparece nos Evangelhos. Em Mateus 9,9 ele se chama Mateus, e em Marcos 2,14 aparece como “Levi, filho de Alfeu”. Nos dois textos, é o cobrador de impostos que Jesus chama.</p>",["filmchat7","biblia-mt9","biblia-mc2"]],
+["serie","O jantar na mesma noite","<p>Na série, Jesus pede que Mateus faça um jantar naquela mesma noite. Chattaway diz que os Evangelhos falam de um jantar na casa de Mateus ou de Levi, mas não dizem que foi na noite do chamado. Ele lembra também a história de Zaqueu, em Lucas 19, que tem um tom parecido.</p>",["filmchat7","biblia-mc2"]],
+["serie","A sogra doente","<p>Segundo Chattaway, em Marcos Simão conta logo a Jesus que a sogra está doente. Na série, Simão esconde a doença de Jesus. Em Lucas 4,38-39, a sogra de Simão está com febre alta e Jesus a cura.</p>",["filmchat7","biblia-lc4"]],
+["serie","Sem milagres, mas com “leis da natureza”","<p>O episódio não tem milagres. Chattaway critica a expressão “leis da natureza”, que ele considera anacrônica para a época de Jesus.</p>",["filmchat7"]],
+["texto","Como os diálogos chegaram até nós","<p>Na série, João aparece anotando a conversa de Nicodemos com Jesus. Chattaway contrasta isso com a visão de muitos estudiosos, para quem os autores dos Evangelhos compuseram boa parte dos diálogos.</p>",["filmchat7"]]
+],
+"fontes":{
+"filmchat7":["FilmChat, Peter T. Chattaway: “The Chosen — season one, episode seven” (Patheos)","blog · inglês","https://www.patheos.com/blogs/filmchat/?p=66322"],
+"biblia-jo3":["Bíblia Almeida Corrigida Fiel, João 3 (bibliaonline.com.br)","texto bíblico · português","https://www.bibliaonline.com.br/acf/jo/3"],
+"biblia-mt9":["Bíblia Almeida Corrigida Fiel, Mateus 9 (bibliaonline.com.br)","texto bíblico · português","https://www.bibliaonline.com.br/acf/mt/9"],
+"biblia-mc2":["Bíblia Almeida Corrigida Fiel, Marcos 2 (bibliaonline.com.br)","texto bíblico · português","https://www.bibliaonline.com.br/acf/mc/2"],
+"biblia-lc4":["Bíblia Almeida Corrigida Fiel, Lucas 4 (bibliaonline.com.br)","texto bíblico · português","https://www.bibliaonline.com.br/acf/lc/4"]
+}}

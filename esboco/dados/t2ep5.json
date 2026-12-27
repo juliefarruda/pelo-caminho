@@ -1,0 +1,29 @@
+{
+"cenas":[
+["Maria foge de um soldado romano","Maria recita um salmo enquanto colhe frutas, vê um cavaleiro romano e corre. Ela se assusta e some do grupo.","cri"],
+["Shmuel e Yanni pressionam Jesse","Em Jerusalém, Shmuel e Yanni questionam Jesse sobre o homem que o curou. Atticus descobre que o irmão de Jesse acredita que Jesus é o Messias.","cri"],
+["Simão, o zelote, encontra Caleb","Simão, o zelote, procura Jesus e encontra Caleb, um homem possuído que pede para ser morto. Simão se recusa.","dif","Marcos 5,1-20"],
+["João e Jesus conversam","Às margens do Jordão, Jesus e o primo João conversam. João diz que vai enfrentar Herodes por causa do casamento dele, e Jesus diz que prepara um grande sermão.","dif","Marcos 6,17-18"],
+["Caleb chama Maria de Lilith","O demônio dentro de Caleb chama Maria de “Lilith”. Maria se mantém firme, e Jesus expulsa o demônio.","dif","Marcos 5,1-20"],
+["Jesus e Simão no rio","Jesus joga no rio a adaga de Simão e diz que o quer ao seu lado.","cri"],
+["Sinédrio encerra o inquérito","Shmuel fica sabendo que Nicodemos encerrou a investigação. Yanni propõe colocar as escolas de Shammai e Hillel uma contra a outra.","cri"],
+["Jesus se despede de João","Jesus pede que João ouça bem a voz de Deus antes de ir a Jerusalém.","cri"],
+["Maria na taverna de Jericó","Abalada, Maria vai a uma taverna em Jericó. Lá, Jetro a recebe como “Lilly”, e ela oferece pagar a conta.","cri"],
+["Acampamento procura Maria","Ramá percebe que Maria sumiu. Jesus manda Simão e Mateus procurá-la e lembra Mateus do salmo.","cri"]
+],
+"temas":[
+["serie","Simão, o zelote, e Caleb","<p>Na série, Simão, o zelote, procura Jesus e encontra Caleb, um homem possuído. Os zelotes eram um grupo judeu que lutava contra Roma, e a série mostra Simão armado. Os Evangelhos não contam essa cena com Caleb: a história é criação da série. Segundo Peter Chattaway, a cena lembra o homem geraseno de Marcos 5, mas com mudanças.</p>",["chattaway_ep5","wiki_lista"]],
+["texto","Jesus e João: primos e profetas","<p>Em Mateus 11,2-6, João Batista, preso, manda perguntar a Jesus se ele é o que devia vir. No episódio, os dois conversam como primos. Segundo Chattaway, a série alude ao relato de Lucas sobre o parentesco deles. Ele acha que a série mostra João mais preocupado com a própria imagem radical do que com a causa.</p>",["bib_mt11","chattaway_ep5"]],
+["texto","A pomba no batismo de Jesus","<p>Em Mateus 3,13-17, depois que João batiza Jesus no Jordão, o Espírito desce como pomba e uma voz fala do céu. O episódio é sobre o Espírito, mas, segundo Chattaway, a série nunca mostra essa pomba. Ele também nota que a série não mostra João batizando ninguém.</p>",["bib_mt3","chattaway_ep5"]],
+["serie","A recaída de Maria Madalena","<p>Na série, Maria foge do acampamento depois de ver um soldado romano e volta a jogar numa taverna de Jericó. Chattaway nota que ela recai no jogo e na antiga vida. A recaída mostra que a mudança de Maria não é em linha reta. Os Evangelhos não contam essa recaída.</p>",["chattaway_ep5","wiki_lista"]],
+["leituras","Discernir a voz do Espírito","<p>A Catholic Weekly lê o episódio como uma história sobre ouvir o Espírito e entender o que Deus pede e quando. Para o site, a história de Maria é o destaque: ela foi perdoada e curada, mas ainda sente o peso do passado. A crítica também acha cansativo o desprezo dos colegas por Mateus.</p>",["catholic_ep5"]],
+["leituras","Erros de época e de história","<p>Peter Chattaway aponta problemas de época no episódio. A palavra “catacumbas” não se aplica a sepulturas judaicas dessa época, e aparecem objetos modernos, como botões de pressão. Ele também nota que o Sinédrio é apresentado sob a liderança de Shammai, e que a série perde a chance de mostrar Gamaliel, uma voz mais moderada.</p>",["chattaway_ep5"]]
+],
+"fontes":{
+"chattaway_ep5":["Peter T. Chattaway, “The Chosen – season two, episode five” (Substack; o mesmo autor do blog FilmChat)","blog · inglês","https://petertchattaway.substack.com/p/the-chosen-season-two-episode-five"],
+"catholic_ep5":["Review: The Chosen, season 2 episode 5 (Catholic Weekly)","crítica · inglês","https://catholicweekly.com.au/review-the-chosen-season-2-episode-5/"],
+"wiki_lista":["Lista de episódios de The Chosen (Wikipédia, em inglês)","enciclopédia · inglês","https://en.wikipedia.org/wiki/List_of_The_Chosen_episodes"],
+"bib_mt3":["Bíblia Online, Mateus 3 (Almeida Corrigida Fiel)","Bíblia · português","https://www.bibliaonline.com.br/acf/mt/3"],
+"bib_mt11":["Bíblia Online, Mateus 11 (Almeida Corrigida Fiel)","Bíblia · português","https://www.bibliaonline.com.br/acf/mt/11"]
+}
+}

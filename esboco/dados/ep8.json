@@ -1,0 +1,30 @@
+{"cenas":[
+["Poço de Jacó, em Siquém","Jacó e os filhos cavam um poço, e um homem local, Yassib, zomba do Deus deles.","cri"],
+["Foteine tira água sozinha ao meio-dia","Foteine (Photina) vai ao poço no calor do meio-dia, sozinha, porque é evitada pelas outras mulheres.","dif","João 4,6"],
+["Pedido de divórcio","Photina pede divórcio ao marido, Neriah. Ele recusa e queima o documento.","cri"],
+["Jantar na casa de Mateus","Mateus recebe cobradores de impostos e pecadores. Os fariseus reclamam, e Jesus responde.","ok","Marcos 2,15-17"],
+["Gaio tenta fazer Mateus desistir","Gaio pede que Mateus não deixe o posto, e Mateus recusa.","cri"],
+["Zohara e Nicodemos","Zohara convence Nicodemos a aceitar uma honra e voltar a Jerusalém.","cri"],
+["Quintus repreende Gaio","Quintus culpa Gaio por uma debandada que atrasou um enviado de Herodes, e depois fica sabendo que Mateus saiu para seguir Jesus.","cri"],
+["Casa de Simão: cura de Dasha","Jesus cura a febre de Dasha, sogra de Simão, sem que ninguém peça.","dif","Lucas 4,38-39"],
+["Sinagoga: pedido contra falso profeta","Shmuel quer pedir a Jerusalém que investigue Jesus, e Nicodemos o repreende.","cri"],
+["Caminho para Samaria","Jesus manda o grupo seguir para Samaria, apesar dos protestos.","ok","João 4,4"],
+["Poço de Sicar: conversa com Photina","Jesus pede água, fala de água viva, lembra os maridos dela e revela que é o Messias.","dif","João 4,7-26"],
+["Photina corre para a cidade","Ela volta à cidade gritando a novidade, e Jesus diz aos discípulos que os campos estão prontos para a colheita.","dif","João 4,28-38"]
+],
+"temas":[
+["texto","Samaritanos e judeus: a rivalidade","<p>O artigo do Crossmap explica que judeus e samaritanos tinham uma rivalidade antiga, em parte por causa de origem mista e de práticas religiosas diferentes. Ele cita a parábola do bom samaritano, em Lucas 10,30-37, para mostrar essa divisão. Isso ajuda a entender por que a conversa no poço chamava atenção.</p>",["crossmap8"]],
+["texto","O poço de Jacó","<p>O Crossmap diz que o poço de Jacó é um lugar antigo e bem conservado perto de Sicar. Ele cita Gênesis 33,18-20, que fala de Jacó se estabelecendo perto de Siquém. João 4,6 diz que Jesus descansou nesse poço por volta da hora sexta, ou seja, perto do meio-dia.</p>",["crossmap8","biblia-jo4"]],
+["serie","Photina sozinha ao meio-dia","<p>No Evangelho, a mulher não tem nome. Na série, ela se chama Foteine (Photina) e é evitada pelas outras mulheres, por isso vai ao poço no calor do meio-dia, segundo o Crossmap. Chattaway diz que a história dos maridos dela foi inventada pela série, e não vem de João.</p>",["crossmap8","biblia-jo4","filmchat8"]],
+["serie","O certificado de divórcio","<p>Na série, Photina pede divórcio, mas pela lei da época só o homem podia dar o divórcio. O marido, Neriah, recusa e queima o documento. O Crossmap liga a cena a Deuteronômio 24,1-4, lei sobre divórcio, e diz que o diálogo foi criado pelos roteiristas.</p>",["crossmap8"]],
+["serie","O que Jesus sabe sobre ela","<p>Segundo Chattaway, a série inventa o passado da mulher e faz Jesus pedir desculpas pela forma como falou com ela. Ele também nota que Jesus diz “eu conheço Jacó”, frase que não está em João 4. Ao mesmo tempo, a série mantém os dois dias que Jesus passa na cidade.</p>",["filmchat8","biblia-jo4"]],
+["serie","A direção da viagem","<p>João 4,3 diz que Jesus saiu da Judeia rumo à Galileia. Na série, o grupo segue para o lado oposto, e Jesus diz que ir por Samaria leva três dias em vez de seis. Chattaway checa essa conta com estimativas de mapas e aponta um problema com viagem em dia de sábado.</p>",["filmchat8"]],
+["serie","A sogra de Simão depois do jantar","<p>Na série, a cura da sogra de Simão vem depois do jantar na casa de Mateus. Chattaway diz que os três Evangelhos sinóticos colocam a cura antes. Na série, Jesus cura a mulher sem que ninguém peça, e Simão fica surpreso. Em Lucas 4,38-39, a febre alta é curada da mesma forma.</p>",["filmchat8","biblia-lc4"]],
+["texto","Quando Jesus se revela","<p>No fim da conversa no poço (João 4,7-26), Jesus revela que é o Messias. A série mostra essa revelação com Jesus falando diretamente com Photina.</p>",["biblia-jo4"]]
+],
+"fontes":{
+"filmchat8":["FilmChat, Peter T. Chattaway: “The Chosen — season one, episode eight” (Patheos)","blog · inglês","https://www.patheos.com/blogs/filmchat/?p=66709"],
+"crossmap8":["Explaining The Chosen: Season 1, Episode 8: I Am He (Crossmap)","blog · inglês","https://blogs.crossmap.com/2022/05/08/explaining-the-chosen-season-1-episode-8-i-am-he"],
+"biblia-jo4":["Bíblia Almeida Corrigida Fiel, João 4 (bibliaonline.com.br)","texto bíblico · português","https://www.bibliaonline.com.br/acf/jo/4"],
+"biblia-lc4":["Bíblia Almeida Corrigida Fiel, Lucas 4 (bibliaonline.com.br)","texto bíblico · português","https://www.bibliaonline.com.br/acf/lc/4"]
+}}

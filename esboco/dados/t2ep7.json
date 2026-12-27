@@ -1,0 +1,37 @@
+{
+"cenas":[
+["Atticus traz notícias de Jesus","No escritório de Quintus, em Cafarnaum, Atticus chega com notícias de Jesus, e os dois trocam provocações.","cri"],
+["Simão e André perdem a aposta","Na praia, Simão e André perdem um concurso de arremesso para Tiago e João, e precisam ir pescar.","cri"],
+["Jesus fala aos seus seguidores","No acampamento, Jesus diz que o sermão que se aproxima precisa falar com cada ouvinte, e não apenas com a multidão.","dif","Mateus 5,1-2"],
+["Shmuel busca Yussif","Na casa de estudo de Cafarnaum, Shmuel volta de Jerusalém e pergunta em particular sobre Tâmar e a cura do leproso.","cri"],
+["Briga na praia sobre Maria","Simão e André discutem a ausência de Maria, o deserto de Wadi Kelt e se Jesus corre perigo.","cri"],
+["Shmuel procura notícias de Jesus","Na base romana, Shmuel pede notícias de Jesus, mas um oficial o dispensa e diz que Jesus logo estará preso.","cri"],
+["Atticus e Gaio na estrada","Atticus e Gaio conversam sobre a política instável de Jotapata e sobre os boatos a respeito de Jesus.","cri"],
+["Jesus se entrega a Gaio","No acampamento perto de Jotapata, Gaio e seus soldados chegam. Jesus se entrega sem resistência, se despede da mãe e promete voltar.","cri"],
+["Discípulos discutem o resgate","Depois da prisão, os discípulos brigam sobre resgatar Jesus, e André e Filipe saem para procurá-lo.","cri"],
+["Testemunhos em Jotapata","André e Filipe encontram Tâmar e Ethan, o paralítico curado, que dão testemunho a peregrinos desconfiados.","cri"],
+["Quintus interroga Jesus","No escritório romano de Jotapata, Quintus pergunta sobre os feitos de Jesus, exige o fim das multidões e que ele pare de atrair seus cobradores de impostos. Depois o solta com um aviso.","cri"],
+["Madai e Lamech encontram Shmuel","Madai e Lamech acham Shmuel e Yanni, e descrevem a cura feita no sábado.","cri"],
+["Aviso de Yussif","Disfarçado de visitante, Yussif avisa André, Tâmar e Ethan que Shmuel os procura, e eles concordam em se separar.","cri"],
+["Noite no acampamento: o Pai-Nosso","Jesus volta, pede que os discípulos sigam sem ele e ensina a oração. Depois acorda Mateus para organizar o sermão.","dif","Mateus 6,9-13"]
+],
+"temas":[
+["serie","Quintus solta Jesus","<p>Na série, o romano Quintus manda prender Jesus e depois o solta, por achar que ele não é uma ameaça. Essa prisão não aparece nos Evangelhos, e a série a cria para mostrar a pressão de Roma. A resenha de Peter Chattaway aponta problemas de cronologia nessa sequência.</p>",["wiki_lista","chattaway_s2e7"]],
+["serie","Erros de história e de viagem","<p>Chattaway critica o episódio por mostrar a cohors urbana, uma unidade romana recente demais para o tempo de serviço que a série sugere. Ele também nota que as viagens entre Cafarnaum e Jotapata, feitas no mesmo dia, não são possíveis. São críticas de história, não de fé, mas mostram que o roteiro não cuidou do calendário.</p>",["chattaway_s2e7"]],
+["texto","O Pai-Nosso em Lucas e em Mateus","<p>Em Lucas 11,1-4, um discípulo pede: “Senhor, ensina-nos a orar”, e Jesus ensina uma oração curta. Mateus 6,9-13 traz uma versão mais longa, dentro do Sermão do Monte. Chattaway diz que a série usa o cenário de Lucas e a versão mais longa de Mateus.</p>",["bib_lc11","bib_mt6","chattaway_s2e7"]],
+["texto","Espadas entre os discípulos","<p>Em Lucas 22,35-38, Jesus pede que quem tem espada a venda e compre outra, e os discípulos mostram duas espadas. Em Marcos 14,47, um dos presentes puxa a espada no Getsêmani e corta a orelha de um servo do sumo sacerdote. A série mostra os discípulos armados, e Chattaway liga essa cena a essas passagens.</p>",["bib_lc22","bib_mc14","chattaway_s2e7"]],
+["texto","Os magos do Oriente","<p>Em Mateus 2,1-2, magos vindos do Oriente chegam a Jerusalém perguntando pelo rei dos judeus. Na série, Jesus também fala de visitantes do Oriente. Chattaway observa que “Extremo Oriente” é um termo errado para eles, que vinham da Pérsia.</p>",["bib_mt2","chattaway_s2e7"]],
+["texto","Ensinar com autoridade","<p>Ao fim do sermão, em Mateus 7,28-29, a multidão fica admirada porque Jesus ensina com autoridade, diferente dos mestres da Lei. O sermão começa em Mateus 5,1-2, com Jesus subindo o monte. O episódio 7 da série prepara essa cena: Jesus e os discípulos discutem o que dizer à multidão.</p>",["bib_mt5","bib_mt7"]]
+],
+"fontes":{
+"wiki_lista":["Lista de episódios de The Chosen (Wikipédia, em inglês)","enciclopédia · inglês","https://en.wikipedia.org/wiki/List_of_The_Chosen_episodes"],
+"chattaway_s2e7":["Peter T. Chattaway, “The Chosen – season two, episode seven” (Substack; não achei o post correspondente no FilmChat)","blog · inglês","https://petertchattaway.substack.com/p/the-chosen-season-two-episode-seven"],
+"bib_mt2":["Bíblia Online, Mateus 2 (Almeida Corrigida Fiel)","Bíblia · português","https://www.bibliaonline.com.br/acf/mt/2"],
+"bib_mt5":["Bíblia Online, Mateus 5 (Almeida Corrigida Fiel)","Bíblia · português","https://www.bibliaonline.com.br/acf/mt/5"],
+"bib_mt6":["Bíblia Online, Mateus 6 (Almeida Corrigida Fiel)","Bíblia · português","https://www.bibliaonline.com.br/acf/mt/6"],
+"bib_mt7":["Bíblia Online, Mateus 7 (Almeida Corrigida Fiel)","Bíblia · português","https://www.bibliaonline.com.br/acf/mt/7"],
+"bib_lc11":["Bíblia Online, Lucas 11 (Almeida Corrigida Fiel)","Bíblia · português","https://www.bibliaonline.com.br/acf/lc/11"],
+"bib_lc22":["Bíblia Online, Lucas 22 (Almeida Corrigida Fiel)","Bíblia · português","https://www.bibliaonline.com.br/acf/lc/22"],
+"bib_mc14":["Bíblia Online, Marcos 14 (Almeida Corrigida Fiel)","Bíblia · português","https://www.bibliaonline.com.br/acf/mc/14"]
+}
+}

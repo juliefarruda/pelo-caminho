@@ -1,0 +1,158 @@
+{
+ "cenas": [
+  [
+   "Oração à noite",
+   "Jesus reza junto ao fogo, pedindo que o Pai fale por meio dele. A série criou essa cena; ela não é contada nos Evangelhos.",
+   "cri"
+  ],
+  [
+   "Abigail acha o acampamento",
+   "Abigail brinca sozinha perto de um riacho e encontra o acampamento de Jesus. Ela vê as ferramentas e a comida, mas não leva nada.",
+   "cri"
+  ],
+  [
+   "Casa de Abigail",
+   "A mãe de Abigail fala de uma vizinha em dificuldade e pede que a menina vá vê-la. Abigail pede para brincar com Joshua no dia seguinte.",
+   "cri"
+  ],
+  [
+   "Joshua e a bênção do pão",
+   "Abigail volta com o amigo Joshua, que é tímido. Jesus responde perguntas sobre o trabalho dele e sobre o Pai, e as crianças fazem uma bênção sobre o pão.",
+   "cri"
+  ],
+  [
+   "Ensino do Shema e do Pai-Nosso",
+   "Com mais crianças no grupo, Jesus ensina o Shema e o Pai-Nosso enquanto trabalham com madeira. Ele diz que cada pessoa tem um propósito maior que o próprio trabalho.",
+   "dif",
+   "Mateus 6,9-13"
+  ],
+  [
+   "História das ursas",
+   "Jesus conta às crianças a história de duas ursas que atacam um grupo de jovens.",
+   "cri"
+  ],
+  [
+   "Justiça e pacificadores",
+   "Um menino que foi castigado por revidar um valentão se defende. Jesus fala de vingança, de Davi e Saul e de quem faz a paz.",
+   "dif",
+   "Mateus 5,9"
+  ],
+  [
+   "Crianças debatem quem é Jesus",
+   "Longe de Jesus, as crianças discutem se ele é profeta, foragido ou fabricante de armas. Combinam manter a presença dele em segredo.",
+   "cri"
+  ],
+  [
+   "Jesus explica sua ausência",
+   "Jesus conta que esteve ajudando uma mulher que sofria e que escolheu essa mulher e outras pessoas para viajarem com ele.",
+   "cri"
+  ],
+  [
+   "Abigail pergunta o motivo",
+   "Abigail pergunta por que Jesus está ali. Ele lê um trecho de Isaías sobre boas notícias para os pobres e liberdade para os oprimidos.",
+   "dif",
+   "Lucas 4,18-19"
+  ],
+  [
+   "Despedida e presente",
+   "Jesus deixa um presente e um recado para Abigail: ele não veio só para os ricos.",
+   "cri"
+  ]
+ ],
+ "temas": [
+  [
+   "serie",
+   "Abigail e as crianças são criação da série",
+   "<p>O grupo de Abigail não existe nos Evangelhos. Peter Chattaway, no FilmChat, diz que o episódio não conta uma história específica dos Evangelhos, mas usa ensinamentos que aparecem neles. A reportagem da Fox News diz que esses encontros não estão nos Evangelhos.</p>",
+   [
+    "chattaway_ep3",
+    "fox_ep3"
+   ]
+  ],
+  [
+   "serie",
+   "A história das ursas",
+   "<p>Jesus conta às crianças a história de duas ursas que atacam jovens. Essa história não é dos Evangelhos: está no Antigo Testamento, no livro de 2 Reis, capítulo 2, versículos 23 e 24. Nela, o profeta Eliseu é zombado por rapazes e depois aparecem as ursas. A série usa a história para ensinar as crianças.</p>",
+   [
+    "biblia_2rs2",
+    "chattaway_ep3"
+   ]
+  ],
+  [
+   "texto",
+   "Carpinteiro ou artesão",
+   "<p>No episódio, Jesus diz que trabalha com madeira, e a palavra costuma ser traduzida como carpinteiro. O grego usa a palavra tekton, que pode significar carpinteiro, construtor ou artesão. Os estudiosos discutem qual é o sentido certo. Peter Chattaway comenta esse debate no FilmChat.</p>",
+   [
+    "chattaway_ep3"
+   ]
+  ],
+  [
+   "serie",
+   "Pai-Nosso e Shema ensinados às crianças",
+   "<p>O Shema é a oração judaica central, que vem do livro de Deuteronômio. Nos Evangelhos, Jesus fala dele como o maior mandamento, e o Pai-Nosso é ensinado em Mateus. Na série, Jesus ensina as duas coisas às crianças. Chattaway nota que o Pai-Nosso aparece em inglês antigo, e que a oração do Shema antes de dormir é uma prática de mestres judeus posterior à época de Jesus.</p>",
+   [
+    "chattaway_ep3"
+   ]
+  ],
+  [
+   "serie",
+   "Vingança, olho por olho e pacificadores",
+   "<p>Na série, um menino castigado por revidar um valentão se defende, e Jesus fala de não se vingar. Mateus, capítulo 5, versículos 38 e 39, fala de não revidar o mal com mal, e o versículo 9 chama de felizes os pacificadores. A cena com o menino é da série, mas os ensinamentos são do Evangelho. Chattaway destaca o tema de não se vingar.</p>",
+   [
+    "biblia_mt5",
+    "chattaway_ep3"
+   ]
+  ],
+  [
+   "serie",
+   "Jesus não é um guerreiro",
+   "<p>As crianças se perguntam quem é Jesus, e ele avisa que o Messias não vai chegar como um guerreiro. A Fox News diz que o episódio rejeita uma expectativa popular entre os mestres judeus sobre como o Messias chegaria. Essa ideia é do episódio e aparece como advertência às crianças.</p>",
+   [
+    "fox_ep3"
+   ]
+  ],
+  [
+   "texto",
+   "Isaías e a missão de Jesus",
+   "<p>Quando Abigail pergunta por que Jesus está ali, ele lê um trecho do profeta Isaías sobre boas notícias para os pobres e liberdade para os presos. Esse trecho aparece no Evangelho de Lucas, quando Jesus lê Isaías em uma sinagoga. Isaías 61,1-2 é a passagem original.</p>",
+   [
+    "biblia_lc4"
+   ]
+  ],
+  [
+   "texto",
+   "Jesus e as crianças nos Evangelhos",
+   "<p>A Fox News diz que o episódio se apoia em passagens bíblicas sobre Jesus e as crianças, como Marcos 10,13-16. Nessa passagem, Jesus recebe as crianças e diz que o Reino de Deus pertence a quem é como elas. A série cria cenas novas, mas usa essa ideia central.</p>",
+   [
+    "fox_ep3"
+   ]
+  ]
+ ],
+ "fontes": {
+  "chattaway_ep3": [
+   "Peter T. Chattaway, FilmChat, The Chosen season one, episode three (Patheos)",
+   "blog · inglês",
+   "https://www.patheos.com/blogs/filmchat/2020/06/the-chosen-season-one-episode-three.html"
+  ],
+  "fox_ep3": [
+   "Kelsey Koberg, Fox News, Jesus through the eyes of children (The Chosen)",
+   "reportagem · inglês",
+   "https://www.foxnews.com/entertainment/jesus-through-the-eyes-of-children-the-chosen-portrays-jesus-young-followers"
+  ],
+  "biblia_mt5": [
+   "Bíblia Online, Mateus 5 (NVI)",
+   "Bíblia · português",
+   "https://www.bibliaonline.com.br/nvi/mt/5"
+  ],
+  "biblia_lc4": [
+   "Bíblia Online, Lucas 4 (NVI)",
+   "Bíblia · português",
+   "https://www.bibliaonline.com.br/nvi/lc/4"
+  ],
+  "biblia_2rs2": [
+   "Bíblia Online, 2 Reis 2 (NVI)",
+   "Bíblia · português",
+   "https://www.bibliaonline.com.br/nvi/2rs/2"
+  ]
+ }
+}
